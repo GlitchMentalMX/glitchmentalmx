@@ -508,7 +508,7 @@ const faqSchema = {
     padding: 8px 14px; transition: 0.15s;
   }
   .dia-opt input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 1px; }
-  .dia-opt input:checked + span { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .dia-opt input:checked + span { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
   .dia-q.missing .dia-q-text { color: var(--accent); }
   .dia-q.missing .dia-opt span { border-color: rgba(0, 102, 255, 0.5); }
 
@@ -517,7 +517,7 @@ const faqSchema = {
   }
 
   .dia-btn {
-    background: var(--accent); border: none; border-radius: 999px;
+    background: var(--accent-fill); border: none; border-radius: 999px;
     box-shadow: rgba(0, 102, 255, 0.3) 0px 4px 15px; color: #fff; cursor: pointer;
     font-family: var(--font-body); font-size: 1em; font-weight: 800; letter-spacing: 1px;
     padding: 17px; text-transform: uppercase; width: 100%; margin-top: 8px;
@@ -533,7 +533,7 @@ const faqSchema = {
   .dia-score-row { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
   #dia-score-num { font-family: var(--font-mono); font-size: 1.1em; font-weight: 700; color: var(--accent); flex-shrink: 0; }
   .fill-track { background: rgba(255, 255, 255, 0.08); border-radius: 999px; height: 6px; overflow: hidden; width: 100%; }
-  .fill-track > div { background: var(--accent); border-radius: 999px; height: 100%; transition: width 1s; width: 0%; }
+  .fill-track > div { background: var(--accent-fill); border-radius: 999px; height: 100%; transition: width 1s; width: 0%; }
 
   #dia-headline { font-size: 1.15em; font-weight: 700; margin: 0 0 10px; color: #fff; }
   #dia-desc { color: rgba(255, 255, 255, 0.7); font-size: 0.92em; line-height: 1.75; margin: 0; }
@@ -555,7 +555,7 @@ const faqSchema = {
     transition: 0.15s;
   }
   .chip-btn.wa:hover { background: #25d366; border-color: #25d366; color: #fff; }
-  .chip-btn.copied { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chip-btn.copied { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
 
   .dia-reset-link {
     display: block; background: none; border: none; cursor: pointer;

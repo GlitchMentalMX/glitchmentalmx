@@ -580,7 +580,7 @@ const softwareAppSchema = {
   :global(.search-loading) { position: relative; width: 100%; height: 18px; margin: 22px 0 10px; overflow: hidden; }
   :global(.search-loading::after) {
     content: ''; position: absolute; left: 50%; top: 8px; width: 0; height: 2px; border-radius: 999px;
-    background: var(--accent); transform: translateX(-50%);
+    background: var(--accent-fill); transform: translateX(-50%);
     animation: glitchLoading 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   }
   @keyframes glitchLoading { 0% { width: 0; opacity: 0.35; } 50% { width: 70%; opacity: 1; } 100% { width: 0; opacity: 0.35; } }

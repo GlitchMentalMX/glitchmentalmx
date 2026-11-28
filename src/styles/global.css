@@ -6,6 +6,7 @@
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --accent: #0066ff;
+  --accent-fill: #0066ff; /* relleno de botones/chips con texto blanco; no cambia en oscuro */
   --accent-ink: #ffffff;
 
   --bg: #fbfbfa;
@@ -46,7 +47,7 @@
   --text-faint: #6b7180;
   --border: #23262f;
   --border-strong: #363b47;
-  --accent: #0066ff;
+  --accent: #4d94ff; /* texto/enlaces: 6.55:1 sobre #0a0b0f (antes #0066ff, 4.07:1) */
   --accent-soft: rgba(51, 128, 255, 0.14);
   --accent-line: rgba(51, 128, 255, 0.4);
   --prose-link-line: rgba(107, 163, 255, 0.75);
@@ -71,6 +72,7 @@
     --text-muted: #9aa1b1;
     --text-faint: #6b7180;
     --border: #23262f;
+    --accent: #4d94ff;
     --accent-soft: rgba(51, 128, 255, 0.14);
     --accent-line: rgba(51, 128, 255, 0.4);
     --prose-link-line: rgba(107, 163, 255, 0.75);
@@ -180,7 +182,7 @@ h1, h2, h3, h4 {
   border: 0;
 }
 
-::selection { background: var(--accent); color: #fff; }
+::selection { background: var(--accent-fill); color: #fff; }
 
 /* prose: long-form article & migrated content pages */
 .prose {
@@ -236,7 +238,7 @@ h1, h2, h3, h4 {
   width: 44px;
   height: 3px;
   margin: 0 auto 1.3em;
-  background: var(--accent);
+  background: var(--accent-fill);
   border-radius: 3px;
 }
 .prose blockquote::after {
@@ -245,7 +247,7 @@ h1, h2, h3, h4 {
   width: 44px;
   height: 3px;
   margin: 1.3em auto 0;
-  background: var(--accent);
+  background: var(--accent-fill);
   border-radius: 3px;
 }
 .prose blockquote p { margin: 0; }
@@ -291,7 +293,7 @@ h1, h2, h3, h4 {
 }
 .btn:active { transform: scale(0.98); }
 .btn-primary {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #fff;
 }
 .btn-primary:hover { background: #0052cc; }
@@ -301,7 +303,7 @@ h1, h2, h3, h4 {
   color: var(--text);
 }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
-.btn.copied { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.copied { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
 
 .tag {
   display: inline-block;

@@ -335,7 +335,7 @@ const current = Astro.url.pathname;
     padding: 0;
     border-radius: 999px;
     border: 1.5px solid var(--accent);
-    background: var(--accent);
+    background: var(--accent-fill);
     color: #fff;
     font: inherit;
     font-size: 0.85rem;
@@ -353,7 +353,7 @@ const current = Astro.url.pathname;
       color: var(--accent);
     }
     :global([data-theme='dark']) .share-btn { color: #6ba3ff; border-color: #3380ff; }
-    .share-btn:hover { transform: none; background: var(--accent); color: #fff; }
+    .share-btn:hover { transform: none; background: var(--accent-fill); color: #fff; }
     :global([data-theme='dark']) .share-btn:hover { color: #fff; border-color: var(--accent); }
     .share-label { display: inline; }
   }
