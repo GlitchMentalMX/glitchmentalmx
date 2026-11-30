@@ -11,7 +11,8 @@ noIndex: true
 
 _Ensayo mensual sobre tecnología y cultura digital._
 
-* [Noviembre 2026 — Delegación silenciosa **Nuevo**  ↗ ](https://drive.google.com/file/d/1ZjuCF5ZB6u0b_MME4n4_MaCKhvjjshnw/view?usp=sharing)
+* [Diciembre 2026 — El Regalo Sin Nadie Detrás **Nuevo**  ↗ ](https://drive.google.com/file/d/10lxg4a4_4KJQaPw5vI_VAnAjM_VT2inY/view?usp=sharing)
+* [Noviembre 2026 — Delegación silenciosa ↗ ](https://drive.google.com/file/d/1ZjuCF5ZB6u0b_MME4n4_MaCKhvjjshnw/view?usp=sharing)
 * [Octubre 2026 — Muse: el agente de Meta que ya vive en tu WhatsApp ↗ ](https://drive.google.com/file/d/1znGnST-dKKcLp8-hAjGQotQZrJK-GqvX/view?usp=sharing)
 * [Septiembre 2026 — Los Foros y el Vacío: quién está regulando la IA de tus hijos ↗ ](https://drive.google.com/file/d/1qjFD7m4g580mtH8uR5waYPs0Q5hIlpLp/view?usp=sharing)
 * [Agosto 2026 — Los Arquitectos del Apocalipsis piden que alguien los detenga ↗ ](https://drive.google.com/file/d/1C1rXlhhHtJITtsp7laf-fvFvDzocK8Tv/view?usp=sharing)
