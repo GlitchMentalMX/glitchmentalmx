@@ -28,7 +28,8 @@ _Ensayo mensual sobre tecnología y cultura digital._
 
 _Versión ejecutiva — ranking mensual de tecnologías._
 
-* [Noviembre 2026 ↗  · **Nuevo** ](https://drive.google.com/file/d/1vjgCY1FHdON6o7XrG4rSbZdbrzQFuP5y/view?usp=sharing)
+* [Diciembre 2026 ↗  · **Nuevo** ](https://drive.google.com/file/d/1j6--lyCm_9p9_RncuELnXBxa7_uMJCCw/view?usp=sharing)
+* [Noviembre 2026 ↗](https://drive.google.com/file/d/1vjgCY1FHdON6o7XrG4rSbZdbrzQFuP5y/view?usp=sharing)
 * [Octubre 2026 ↗](https://drive.google.com/file/d/1VozsMWh96peMc0D5ITEMQa91vyzXNoKd/view?usp=sharing)
 * [Septiembre 2026 ↗](https://drive.google.com/file/d/1IC-j9K-J28KSVTfbOrGOfmTMxYcvaqbc/view?usp=sharing)
 * [Agosto 2026 ↗](https://drive.google.com/file/d/1qJlPltrp1rgbl7FWZpV7zJeVbSVLbT6K/view?usp=sharing)
