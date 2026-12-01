@@ -7,7 +7,7 @@ updatedDate: ''
 description: Spotify Wrapped corta en noviembre, lo filtras tú y lo distribuyes tú. Qué muestra, qué deja fuera y cómo funciona la campaña.
 heroImage: /images/uploads/spotify2.jpeg
 heroImageAlt: Mujer revisa su celular sobre un mueble de nogal junto a un vinilo naranja y audífonos, ocultando CDs detrás de libros con luz cálida de tarde
-draft: true
+draft: false
 ---
 
 Cada diciembre llega **Spotify Wrapped**, un balance anual que Spotify presenta como un reflejo tuyo, aunque su sala de prensa habla de una campaña global de marketing que lo acompaña. No es un espejo: es **una edición de tu año** que tú filtras y tú repartes.
