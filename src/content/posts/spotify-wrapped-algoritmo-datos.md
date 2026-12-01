@@ -5,8 +5,8 @@ category: Cultura Digital
 pubDate: 2026-11-30T07:33
 updatedDate: ''
 description: Spotify Wrapped corta en noviembre, lo filtras tú y lo distribuyes tú. Qué muestra, qué deja fuera y cómo funciona la campaña.
-heroImage: /images/uploads/spotify-wrapped.webp
-heroImageAlt: Mujer comparte su resumen musical anual en redes sociales desde su celular, con sus canciones favoritas destacadas.
+heroImage: /images/uploads/spotify2.jpeg
+heroImageAlt: Mujer revisa su celular sobre un mueble de nogal junto a un vinilo naranja y audífonos, ocultando CDs detrás de libros con luz cálida de tarde
 draft: true
 ---
 
