@@ -258,6 +258,30 @@ if (kind === 'posts') {
   }
 }
 const mostrarFuentes = fuentesCitadas.length >= 1;
+// Presentación compacta: una entrada por medio (en orden de primera aparición),
+// con varios enlaces numerados si el medio se cita más de una vez.
+const NOMBRES_MEDIO: Record<string, string> = {
+  'newsroom.spotify.com': 'Spotify Newsroom',
+  'support.spotify.com': 'Spotify Support',
+  'spotify.com': 'Spotify',
+  'techcrunch.com': 'TechCrunch',
+  'axios.com': 'Axios',
+  'fortune.com': 'Fortune',
+  'aol.com': 'AOL',
+  'abc7news.com': 'ABC7',
+  'eprints.lse.ac.uk': 'LSE',
+  'garrigues.com': 'Garrigues',
+  'diputados.gob.mx': 'Cámara de Diputados',
+};
+const fuentesPorMedio: Array<{ nombre: string; enlaces: Array<{ url: string }> }> = [];
+for (const f of fuentesCitadas.slice(0, 25)) {
+  let g = fuentesPorMedio.find((x) => x.clave === f.host);
+  if (!g) {
+    g = { clave: f.host, nombre: NOMBRES_MEDIO[f.host] || (f.texto && f.texto.length <= 32 ? f.texto : f.host), enlaces: [] } as any;
+    fuentesPorMedio.push(g as any);
+  }
+  g!.enlaces.push({ url: f.url });
+}
 const articleURL = new URL(`/articulos/${post.id}/`, Astro.site).toString();
 
 // ---------------------------------------------------------------------------
@@ -417,7 +441,7 @@ const articleSchema =
         isPartOf: { '@type': 'WebSite', name: 'glitchMentalMX', url: Astro.site?.toString() },
         articleSection: category,
         ...(fuentesCitadas.length
-          ? { citation: fuentesCitadas.slice(0, 15).map((f) => ({ '@type': 'CreativeWork', name: f.texto || f.host, url: f.url })) }
+          ? { citation: fuentesCitadas.slice(0, 25).map((f) => ({ '@type': 'CreativeWork', name: f.texto || f.host, url: f.url })) }
           : {}),
       }
     : {
@@ -936,12 +960,17 @@ if (toolKinds.includes(kind) && herramienta) {
 
     {mostrarFuentes && (
       <section class="fuentes-citadas container" aria-labelledby="fuentes-citadas-titulo">
-        <h2 id="fuentes-citadas-titulo">Fuentes citadas en este artículo</h2>
-        <ul>
-          {fuentesCitadas.slice(0, 15).map((f) => (
-            <li><a href={f.url} rel="noopener" target="_blank">{f.texto || f.host}</a> <span class="fuente-host">· {f.host}</span></li>
+        <h2 id="fuentes-citadas-titulo">Fuentes citadas</h2>
+        <p>
+          {fuentesPorMedio.map((g, i) => (
+            <>
+              {i > 0 && <span class="fuente-sep" aria-hidden="true"> · </span>}
+              {g.enlaces.length === 1
+                ? <a href={g.enlaces[0].url} rel="noopener" target="_blank">{g.nombre}</a>
+                : <>{g.nombre} {g.enlaces.map((e, j) => (<>{j > 0 && ' '}<a href={e.url} rel="noopener" target="_blank" aria-label={`${g.nombre}, enlace ${j + 1}`}>[{j + 1}]</a></>))}</>}
+            </>
           ))}
-        </ul>
+        </p>
       </section>
     )}
 
@@ -1295,12 +1324,11 @@ if (toolKinds.includes(kind) && herramienta) {
   .sigue-debate li a { color: var(--accent); font-weight: 500; text-decoration: none; }
   .sigue-debate li a:hover { text-decoration: underline; }
 
-  .fuentes-citadas { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border, rgba(127,127,127,0.25)); }
-  .fuentes-citadas h2 { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin: 0 0 10px; }
-  .fuentes-citadas ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 0.9rem; }
+  .fuentes-citadas { max-width: var(--measure); margin: 32px auto 0; padding: 20px 24px 0; border-top: 1px solid var(--border, rgba(127,127,127,0.25)); }
+  .fuentes-citadas h2 { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin: 0 0 8px; }
+  .fuentes-citadas p { margin: 0; font-size: 0.88rem; line-height: 1.7; color: var(--text-muted); }
   .fuentes-citadas a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
   .fuentes-citadas a:hover { color: var(--text); }
-  .fuente-host { color: var(--text-muted); opacity: 0.7; font-size: 0.8rem; }
   .related-insight {
     max-width: var(--measure);
     margin: 18px auto 0;
