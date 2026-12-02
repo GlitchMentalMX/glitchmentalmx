@@ -50,7 +50,6 @@
   "capcut": { "nombre": "CapCut Pro", "precioUSD": 19.99, "periodo": "mensual", "empresa": "ByteDance Ltd." },
   "descript": { "nombre": "Descript Creator", "precioUSD": 35, "periodo": "mensual", "empresa": "Descript, Inc." },
   "photoroom": { "nombre": "Photoroom Pro", "precioUSD": 12.99, "periodo": "mensual", "empresa": "Photoroom SAS" },
-  "remove-bg": { "nombre": "remove.bg Subscription (40 créditos)", "precioUSD": 9, "periodo": "mensual", "empresa": "Kaleido AI GmbH (Canva)" },
   "krea-ai": { "nombre": "Krea Basic", "precioUSD": 9, "periodo": "mensual", "empresa": "Krea AI, Inc." },
   "recraft-ai": { "nombre": "Recraft Basic", "precioUSD": 12, "periodo": "mensual", "empresa": "Recraft Ltd." },
   "playground-ai": { "nombre": "Playground Pro", "precioUSD": 15, "periodo": "mensual", "empresa": "Playground AI Inc." },

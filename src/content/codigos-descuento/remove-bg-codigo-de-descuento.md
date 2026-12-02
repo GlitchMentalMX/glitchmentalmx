@@ -4,34 +4,36 @@ description: "Verificamos en remove.bg/pricing si existe un código de descuento
 herramienta: "remove.bg"
 herramientaId: "remove-bg"
 empresa: "Kaleido AI GmbH (Canva)"
-sitioOficial: "https://www.remove.bg/pricing"
+sitioOficial: "https://www.canva.com/features/background-remover/"
 veredicto: "rojo"
-fraseCorta: "No existe ningún código de descuento verificable, y el sitio independiente de remove.bg dejará de estar disponible el 1 de diciembre de 2026 al migrar a Canva."
-fuenteVerificacion: "Página oficial de precios y centro de ayuda de remove.bg (remove.bg/pricing, remove.bg/faq), consultados el 04/10/2026."
+fraseCorta: "No existe ningún código de descuento verificable, y remove.bg ya cerró como sitio independiente: desde el 1 de diciembre de 2026 su función vive dentro de Canva."
+fuenteVerificacion: "remove.bg/pricing y remove.bg/faq, que hoy redirigen automáticamente a canva.com; artículo oficial «remove.bg officially migrated to Canva» en el centro de ayuda de Canva, consultado el 02/12/2026."
 pubDate: 2026-08-30
-updatedDate: 2026-10-04
+updatedDate: 2026-12-02
 heroImage: /images/codigos-descuento/remove-bg.png
 heroImageAlt: remove.bg — Códigos de descuento
 ---
 
-## ¿Existe un código de descuento real para remove.bg?
+## remove.bg ya cerró: no hay sitio propio donde buscar un código
 
-No. remove.bg, operado por Kaleido AI GmbH (propiedad de Canva), no publica códigos de descuento, y hoy tampoco muestra en su página de precios un descuento verificable: ofrece una compra puntual (3 créditos por $3) y una suscripción de 40 créditos por $9 al mes (la página no indica la moneda), sin opción de pago anual a la vista. Una versión anterior de esta página mostraba un ahorro de alrededor de 10% por facturación anual en planes Lite, Pro y Volume+; hoy ya no aparece. No encontré tarifa dedicada para estudiantes ni para organizaciones sin fines de lucro.
+Confirmado el 02/12/2026: remove.bg dejó de existir como sitio independiente. Entrar hoy a remove.bg/pricing o remove.bg/faq redirige automáticamente a páginas de Canva, y el centro de ayuda de Canva lo dice de forma oficial: *"As of 1 December 2026, remove.bg's background removal functionality has migrated to Canva"*. El cierre anunciado para el 1 de diciembre de 2026 se cumplió en la fecha, sin posponerse.
 
-## Lo importante hoy: remove.bg se muda a Canva
+Esto significa que la pregunta de esta ficha —¿hay un código de descuento real para remove.bg?— ya no tiene un producto vigente al que aplicarle un código: no existe una suscripción de remove.bg que descontar, porque remove.bg como producto de pago independiente no existe. Lo que queda es la función Background Remover dentro de los planes de pago de Canva, con sus propias promociones (si las hay), no las de remove.bg.
 
-La propia página de remove.bg avisa que la herramienta para quitar fondos se traslada a Canva y que el sitio independiente dejará de estar disponible el 1 de diciembre de 2026 a las 9:00 (hora de Europa central, CET). La página de precios también indica que los créditos caducan en esa fecha. Antes de pagar algo, revisa en remove.bg/faq qué pasa con tu suscripción y tus créditos; el camino que propone la empresa es usar la función dentro de Canva.
+Para quien ya tenía cuenta: según Canva, las suscripciones mensuales corrieron hasta el 1 de diciembre de 2026 y terminaron solas; las anuales se reembolsaron de forma proporcional al método de pago original; los créditos sin consumir caducaron ese mismo día. El programa de afiliados de remove.bg también terminó.
 
-## Por qué desconfiar de los "códigos remove.bg" que circulan en sitios de cupones
+## Por qué desconfiar de los "códigos remove.bg" que sigan circulando en sitios de cupones
 
-Múltiples sitios de cupones anuncian códigos como "SAVE30", "WELCOME30" o "FRIDAY50" con descuentos de hasta 50%. Ninguno de esos códigos está confirmado por remove.bg, y su centro de ayuda no documenta ninguna promoción pública de ese tamaño — en la página oficial de precios de hoy no hay ningún descuento verificable. Si un código promete un descuento mucho mayor, no viene de remove.bg.
+Múltiples sitios de cupones anunciaban códigos como "SAVE30", "WELCOME30" o "FRIDAY50". Ninguno estuvo nunca confirmado por remove.bg, y ahora son doblemente inútiles: ni el descuento estaba documentado antes, ni hay ya un checkout de remove.bg donde aplicarlo. Si ves uno de estos códigos ofrecido hoy, es obsoleto.
+
+**Qué recomendamos hoy:** si buscas quitar fondos de imágenes con descuento, revisa directamente las promociones vigentes de Canva para su plan de pago, no busques "código remove.bg". Mantenemos esta ficha publicada por transparencia histórica, pero ya no describe un producto vigente.
 
 ¿Buscas cuánto cuesta remove.bg hoy en pesos? [Revisa el precio actualizado →](/articulos/cuanto-cuesta-remove-bg-hoy/)
 
 ¿remove.bg tiene prueba gratis sin pedir tarjeta? [Verifícalo aquí →](/articulos/remove-bg-prueba-gratis-sin-tarjeta/)
 
-<a href="https://www.remove.bg/pricing" target="_blank" rel="noopener noreferrer">Revisa el precio oficial de remove.bg →</a>
+<a href="https://www.canva.com/features/background-remover/" target="_blank" rel="noopener noreferrer">Ve la función Background Remover en Canva →</a>
 
 <p class="otros-precios"><a href="/codigos-descuento-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 02/12/2026]
