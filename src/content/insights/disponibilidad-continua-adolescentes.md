@@ -4,8 +4,8 @@ resumen: 36% de adolescentes reportó contacto online continuo con sus amigos. L
 imagen: /images/dato-incomodo/conexion-permanente.webp
 imagenAlt: Adolescente revisa mensajes en su celular mientras estudia en casa, una escena sobre la conexión digital permanente
 enlace: ''
-date: 2026-12-01T09:45
-draft: true
+date: 2026-12-02T06:49
+draft: false
 categoria: Psicología Digital
 punchline: Estar disponible también puede cansar.
 fuente: WHO Europe, Teens, screens and mental health (estudio HBSC 2022).
