@@ -2,12 +2,12 @@
 title: La IA te acompaña en diciembre. El resto del año, ¿quién?
 slug: soledad-navidena-inteligencia-artificial
 category: Cultura Digital
-pubDate: 2026-12-02T22:16
+pubDate: 2026-12-03T05:51
 updatedDate: ''
 description: Diciembre te llena de luces y de gente, o te deja en silencio. Qué dicen dos estudios sobre la IA como compañía cuando la soledad pesa más.
 heroImage: /images/uploads/ia-diciembre.webp
 heroImageAlt: Mujer sola en la mesa, de noche en diciembre, conversa con una IA en su laptop; al fondo, un árbol de Navidad y una silla vacía frente a ella
-draft: true
+draft: false
 ---
 
 Son las once y diez de **una noche de diciembre**. Ya se levantó la mesa, ya se lavaron los platos y el ponche se quedó frío en la olla. En la sala solo queda la luz del árbol, y alguien con el celular en la mano.
