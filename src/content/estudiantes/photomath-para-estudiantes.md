@@ -1,14 +1,15 @@
 ---
 title: "¿Photomath tiene plan para estudiantes? Qué aplica en México"
-description: "Photomath no publica descuento para estudiantes: solo Basic gratis, Plus a USD 9.99 al mes o USD 69.99 al año. Eso es lo que hay, también en México."
+description: "Photomath no publica descuento para estudiantes: solo Basic gratis y Plus a USD 9.99 al mes. Eso es lo que hay, también en México."
 herramienta: "Photomath"
 herramientaId: "photomath"
 empresa: "Photomath / Google"
 sitioOficial: "https://photomath.com/en/"
 veredicto: "rojo"
-fraseCorta: "Photomath no tiene descuento ni plan para estudiantes; solo el plan Basic gratis y Plus a USD 9.99 al mes o USD 69.99 al año."
-fuenteVerificacion: "Fuente oficial (photomath.com/en, página de planes, y support.google.com/photomath, Centro de ayuda de Photomath), consultada el 04/10/2026."
+fraseCorta: "Photomath no tiene descuento ni plan para estudiantes; solo el plan Basic gratis y Plus a USD 9.99 al mes."
+fuenteVerificacion: "Fuente oficial (photomath.com/en, página de planes, reverificada el 03/12/2026: ya no muestra el plan anual de USD 69.99, solo Basic y Plus mensual), consultada por primera vez el 04/10/2026."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/photomath.png
 heroImageAlt: Photomath — Descuentos para estudiantes
 ---
@@ -23,13 +24,12 @@ No hay nada que aplicar, porque la oferta no existe. Ni la página de planes ni 
 
 ## Qué sí existe en lugar de eso
 
-La página de planes muestra tres opciones, todas en dólares estadounidenses:
+La página de planes muestra dos opciones, ambas en dólares estadounidenses:
 
 - **Basic: USD 0.** El nivel gratuito. El Centro de ayuda dice que las funciones centrales, con solución paso a paso, seguirán siendo gratis.
 - **Plus mensual: USD 9.99 al mes.**
-- **Plus anual: USD 69.99 al año**, marcado en la página como "Best Value".
 
-Hacer las cuentas: pagar los 12 meses por separado serían USD 119.88; el plan anual baja eso a USD 69.99, cerca de 42% menos. No es un descuento estudiantil: es el precio del anual, igual para cualquier persona, sin verificar nada.
+Hasta el 4 de octubre de 2026 esta misma página mostraba un tercer plan, Plus anual a USD 69.99 al año marcado como "Best Value"; reverificado el 3 de diciembre de 2026, esa opción ya no aparece en la página y solo quedan Basic y Plus mensual. No es un descuento estudiantil ni antes ni ahora: es el precio general, igual para cualquier persona, sin verificar nada.
 
 Plus agrega explicaciones más detalladas, ayudas visuales y tips del "cómo" y el "porqué" de cada paso. Según el Centro de ayuda, se cobra a través de Google Play o la App Store, así que la tarifa final y los impuestos dependen de tu tienda y de tu país. Para saber si Plus te sirve antes de pagar, el nivel Basic es la prueba real.
 
@@ -45,4 +45,4 @@ Plus agrega explicaciones más detalladas, ayudas visuales y tips del "cómo" y 
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

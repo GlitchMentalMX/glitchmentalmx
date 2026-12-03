@@ -7,8 +7,9 @@ empresa: "Duolingo, Inc."
 sitioOficial: "https://www.duolingo.com/super"
 veredicto: "rojo"
 fraseCorta: "Duolingo no tiene descuento para estudiantes: solo prueba de 1 semana, plan Family de hasta 6 cuentas y la versión gratis."
-fuenteVerificacion: "Fuente oficial (duolingo.com: página Super, Help Center 'Super Duolingo', 'Family Plan' y 'promo code'; schools.duolingo.com), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (duolingo.com: página Super, Help Center 'Super Duolingo', 'Family Plan' y 'promo code'; schools.duolingo.com), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: la página de Super sigue sin mencionar estudiantes, mismo esquema (prueba de 1 semana, Family hasta 6 cuentas), sin cambio."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/duolingo.png
 heroImageAlt: Duolingo — Descuentos para estudiantes
 ---
@@ -43,4 +44,4 @@ Un detalle poco obvio: si estás inscrito en una "clase de Duolingo", la opción
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

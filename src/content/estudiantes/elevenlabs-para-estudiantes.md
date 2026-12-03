@@ -1,28 +1,26 @@
 ---
 title: "¿ElevenLabs es gratis para estudiantes? Qué aplica en México"
-description: "ElevenLabs regala 3 meses de acceso a ElevenCreative, ElevenAgents y ElevenAPI a universitarios de EE.UU., Canadá, UE, Australia y Reino Unido, sin México. ElevenReader Ultra: sin confirmar."
+description: "ElevenLabs ya no anuncia el plan de 3 meses en ElevenCreative, ElevenAgents y ElevenAPI; hoy solo queda 1 año gratis de ElevenReader Ultra, sin confirmar México."
 herramienta: "ElevenLabs"
 herramientaId: "elevenlabs"
 empresa: "ElevenLabs"
 sitioOficial: "https://elevenlabs.io/students"
 veredicto: "amarillo"
-fraseCorta: "El plan gratis para estudiantes de ElevenLabs (ElevenCreative, ElevenAgents y ElevenAPI) excluye a México; solo el año de ElevenReader Ultra queda abierto, sin confirmar."
-fuenteVerificacion: "Fuente oficial (elevenlabs.io/students, blog \"Introducing ElevenLabs for Students\", elevenreader.io/students y help.elevenlabs.io), consultada el 04/10/2026 y reverificada el 03/11/2026: la oferta nombra tres productos (ElevenCreative, ElevenAgents, ElevenAPI), no un \"plan Creator\"."
+fraseCorta: "La oferta de 3 meses en ElevenCreative, ElevenAgents y ElevenAPI ya no aparece en la página oficial; solo queda el año gratis de ElevenReader Ultra, sin confirmar México."
+fuenteVerificacion: "Fuente oficial (elevenlabs.io/students y elevenreader.io/students), consultada el 03/12/2026: la página activa de estudiantes ya no lista el plan de 3 meses en ElevenCreative, ElevenAgents y ElevenAPI que describía el blog \"Introducing ElevenLabs for Students\" (publicado 25/09/2026, actualizado 03/11/2026); hoy ofrece Impact Program x Professors, Startup Grants, Hackathons & Events y el año gratis de ElevenReader Ultra."
 pubDate: 2026-10-04
-updatedDate: 2026-11-03
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/elevenlabs.png
 heroImageAlt: ElevenLabs — Descuentos para estudiantes
 ---
 
 ## ¿ElevenLabs tiene descuento o plan gratis para estudiantes?
 
-Sí, con dos ofertas distintas y no igual de abiertas. La primera es acceso gratis por 3 meses a tres productos de ElevenLabs —ElevenCreative, ElevenAgents y ElevenAPI—, para generar voz, música, efectos, imagen, video y agentes de IA. La segunda es un año gratis de ElevenReader Ultra, la app de lectura en voz alta, que no es la plataforma de creación. La página oficial de estudiantes lista ambas.
+Menos de lo que anunció. La página oficial para estudiantes presentó en septiembre de 2026 acceso gratis por 3 meses a tres productos —ElevenCreative, ElevenAgents y ElevenAPI—, para generar voz, música, efectos, imagen, video y agentes de IA. Hoy esa oferta ya no aparece en la página activa, aunque el blog original (actualizado el 3 de noviembre) todavía la describe. Lo que sí sigue en pie, con duración y requisito claros, es un año gratis de ElevenReader Ultra, la app de lectura en voz alta; no es la plataforma de creación. El resto de la página son programas selectivos, no un descuento que reclames solo.
 
 ## ¿Aplica en México?
 
-Para el plan de 3 meses, no. El anuncio oficial de ElevenLabs for Students dice que está disponible para universitarios de 18 años o más en EE.UU., Canadá, la UE de los 27, Australia y el Reino Unido, y promete más países después. México no está en esa lista.
-
-Para ElevenReader Ultra, la empresa no especifica si aplica en México. Dice que la elegibilidad depende del dominio y del país de tu escuela, y que tu institución debe estar en una lista de instituciones elegibles, pero no publica esa lista. Si tu universidad aún no está, hay un formulario para pedir acceso a nombre de la institución. No hay garantía de respuesta.
+La oferta de 3 meses ya no está publicada, así que no hay país que confirmarle. Para ElevenReader Ultra, la empresa sigue sin especificar si aplica en México: dice que la elegibilidad depende del dominio y del país de tu escuela, y que tu institución debe estar en una lista de instituciones elegibles que no publica. Si tu universidad aún no está, hay un formulario para pedir acceso a nombre de la institución. No hay garantía de respuesta.
 
 ## Cómo reclamarlo (ElevenReader Ultra)
 
@@ -34,9 +32,16 @@ Debes tener 18 años o más. Si ya tienes un plan de pago de ElevenReader, no se
 
 El artículo de ayuda de ElevenLabs también menciona descuentos para educadores, personas ciegas o con discapacidad visual, y organizaciones sin fines de lucro, pero esos no son para estudiantes.
 
+## Qué más ofrece la página (no son descuentos)
+
+- **Impact Program x Professors.** Apoyo curricular y créditos, pero se activa nominando o compartiendo la página con un profesor, no reclamándolo tú solo.
+- **Startup Grants.** Créditos para estudiantes que están construyendo una empresa, sujetos a postular y ser aceptado.
+- **Hackathons & Events.** Créditos y premios en especie, pero solo si organizas o participas en un hackatón presencial en campus.
+- **Próximas ofertas.** La página anuncia futuros "packs para estudiantes" sin fecha ni detalles; solo invita a seguir su cuenta de X.
+
 ## Qué pasa cuando termina
 
-Al terminar el año gratis de ElevenReader, el plan se renueva solo al precio anual normal del siguiente ciclo escolar, a menos que canceles antes. Sobre los 3 meses de acceso a ElevenCreative, ElevenAgents y ElevenAPI, la página no explica qué ocurre después de ese plazo, así que no te prometo nada. Antes de reclamar cualquiera de las dos, ubica en tu cuenta dónde se cancela la renovación.
+Al terminar el año gratis de ElevenReader, el plan se renueva solo al precio anual normal del siguiente ciclo escolar, a menos que canceles antes. Antes de reclamarlo, ubica en tu cuenta dónde se cancela la renovación.
 
 ¿Buscas cuánto cuesta ElevenLabs? [Revisa el precio actualizado →](/articulos/cuanto-cuesta-elevenlabs-hoy/)
 
@@ -48,4 +53,4 @@ Al terminar el año gratis de ElevenReader, el plan se renueva solo al precio an
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 03/11/2026]
+[Última actualización: 03/12/2026]

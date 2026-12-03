@@ -7,8 +7,9 @@ empresa: "Anthropic"
 sitioOficial: "https://claude.com/solutions/education"
 veredicto: "rojo"
 fraseCorta: "No hay plan ni descuento para estudiantes individuales; Claude for Education se contrata por universidad y no hay lista pública de México."
-fuenteVerificacion: "Fuente oficial (claude.com/pricing; claude.com/solutions/education; claude.com/programs/campus; anthropic.com/news/introducing-claude-for-education), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (claude.com/pricing; claude.com/solutions/education; claude.com/programs/campus; anthropic.com/news/introducing-claude-for-education), consultada el 04/10/2026 y reverificada el 03/12/2026: la página de educación ahora lista nueve universidades (antes tres), todas de EE.UU., Reino Unido o Canadá, sin ninguna mexicana."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/claude.png
 heroImageAlt: Claude — Descuentos para estudiantes
 ---
@@ -19,7 +20,7 @@ No para estudiantes por cuenta propia. En claude.com/pricing los planes individu
 
 ## ¿Aplica en México?
 
-No hay oferta individual a la cual aplicar, así que la pregunta se vuelve institucional: la página no publica países ni universidades elegibles. Las únicas instituciones que Anthropic nombra en su anuncio de Claude for Education son Northeastern University, la London School of Economics y Champlain College, ninguna mexicana. Que tu escuela esté o no en el programa, la empresa no lo dice públicamente.
+No hay oferta individual a la cual aplicar, así que la pregunta se vuelve institucional: la página no publica países ni universidades elegibles. Hoy la página de educación de Claude muestra los logotipos de nueve universidades —Northeastern University, la London School of Economics, Champlain College, University of San Francisco, Northumbria Newcastle, Syracuse University, Dartmouth College, University of Virginia y University of Pittsburgh—, todas de Estados Unidos, Reino Unido o Canadá y ninguna mexicana. Que tu escuela esté o no en el programa, la empresa no lo dice públicamente.
 
 ## Qué sí existe en lugar de eso
 
@@ -41,4 +42,4 @@ Claude for Teachers es otra cosa: está hecho para docentes de primaria y secund
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

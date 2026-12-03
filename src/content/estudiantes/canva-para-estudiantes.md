@@ -7,8 +7,9 @@ empresa: "Canva"
 sitioOficial: "https://www.canva.com/education/students/"
 veredicto: "amarillo"
 fraseCorta: "Canva Pro gratis es para primaria y secundaria por invitación del maestro; en universidad depende de que tu escuela contrate Campus."
-fuenteVerificacion: "Fuente oficial (canva.com/education/students y canva.com/education/eligibility-guidelines), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (canva.com/education/students y canva.com/education/eligibility-guidelines), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: mismo esquema (K-12 por invitación del maestro, universidad vía Canva for Campus), sin cambio."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/canva.png
 heroImageAlt: Canva — Descuentos para estudiantes
 ---
@@ -47,4 +48,4 @@ En Canva Education el acceso dura mientras tu maestro y su escuela sigan siendo 
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

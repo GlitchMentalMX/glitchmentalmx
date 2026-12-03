@@ -7,9 +7,10 @@ empresa: "Discord"
 sitioOficial: "https://support.discord.com/hc/en-us/articles/41334348698135-Unidays-x-Discord-Nitro"
 veredicto: "amarillo"
 fraseCorta: "Discord da 1 mes de Nitro gratis vía UNiDAYS hasta el 09/07/2027, con tarjeta y cobro mensual después; no confirma México."
-fuenteVerificacion: "Fuente oficial (support.discord.com: artículo 'Unidays x Discord Nitro', actualizado el 25/09/2026, y discord.com/nitro), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (support.discord.com: artículo 'Unidays x Discord Nitro', y discord.com/nitro), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: mismo plazo (vence 09/07/2027), mismas condiciones; UNiDAYS sí tiene sitio para México (myunidays.com/MX), pero la página del socio Discord en esa región da error 404, lo que refuerza que no está confirmado para México."
 pubDate: 2026-10-04
 vigenteHasta: 2027-07-09
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/discord.png
 heroImageAlt: Discord — Descuentos para estudiantes
 ---
@@ -20,7 +21,7 @@ Sí, pero es una prueba, no un descuento: 1 mes de Discord Nitro gratis para est
 
 ## ¿Aplica en México?
 
-La empresa no lo confirma. El artículo oficial excluye solo a Siria, Rusia, Turquía, Irán, Corea del Norte y cuatro zonas de Ucrania, así que México no está vetado. Pero tampoco lo nombra: al describir a UNiDAYS cita Estados Unidos, Reino Unido, Australia, Canadá, Francia, Alemania, Italia, Nueva Zelanda y España. Si en el proceso ves "Unknown Gift Code", Discord dice que no eres elegible.
+La empresa no lo confirma, y hay una señal en contra. El artículo oficial excluye solo a Siria, Rusia, Turquía, Irán, Corea del Norte y cuatro zonas de Ucrania, así que México no está vetado por nombre. Pero al describir a UNiDAYS cita Estados Unidos, Reino Unido, Australia, Canadá, Francia, Alemania, Italia, Nueva Zelanda y España, sin México. Revisamos directamente el sitio de UNiDAYS para México (myunidays.com/MX): existe, pero la página del socio Discord ahí da error "página no encontrada" (404), mientras que otras marcas (como Apple Music) sí aparecen. Eso no es una confirmación oficial de que México esté excluido, pero sí es consistente con que la oferta de Discord no está activa en el catálogo mexicano de UNiDAYS. Si en el proceso ves "Unknown Gift Code", Discord dice que no eres elegible.
 
 ## Cómo reclamarlo
 
@@ -46,4 +47,4 @@ Aquí está el truco. Al activarlo se hace una retención temporal sobre tu mét
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

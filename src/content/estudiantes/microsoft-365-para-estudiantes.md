@@ -7,8 +7,9 @@ empresa: "Microsoft"
 sitioOficial: "https://www.microsoft.com/es-mx/microsoft-365/college-student-pricing"
 veredicto: "verde"
 fraseCorta: "Microsoft 365 Personal tiene 50% de descuento para estudiantes de educación superior, publicado en su sitio de México; se renueva solo."
-fuenteVerificacion: "Fuente oficial (microsoft.com/es-mx, páginas \"Descuento para estudiantes de Microsoft 365\" y \"Microsoft Education para estudiantes\"), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (microsoft.com/es-mx, páginas \"Descuento para estudiantes de Microsoft 365\" y \"Microsoft Education para estudiantes\"), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: la página ya muestra el precio con descuento (MXN$91.99/mes) y confirma que la versión global de \"12 meses gratis\" reportada en prensa para EE.UU./Malasia no aplica en el sitio de México, que sigue en 50%."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/microsoft-365.png
 heroImageAlt: Microsoft 365 — Descuentos para estudiantes
 ---
@@ -34,7 +35,7 @@ La página aclara un detalle útil: si estás en un plan familiar bajo la cuenta
 
 El descuento no es de un solo mes: Microsoft dice que es un precio especial para quien comprobó su estatus durante el último año, te recuerda que vuelvas a verificarte y entonces lo continúa. No hay fecha límite publicada. Si dejas de cumplir, el precio sube al mensual completo vigente en ese momento.
 
-La suscripción se renueva sola y pide pago desde el inicio. Pagas cada mes lo mismo que el primer mes, y si el precio cambia te avisan antes; para evitar cargos tienes que cancelar en tu cuenta Microsoft. Las páginas que consulté no muestran el monto en pesos; mira el precio en el checkout antes de pagar.
+La suscripción se renueva sola y pide pago desde el inicio. Pagas cada mes lo mismo que el primer mes (MXN$91.99, según la página hoy), y si el precio cambia te avisan antes; para evitar cargos tienes que cancelar en tu cuenta Microsoft.
 
 ¿Buscas cuánto cuesta Microsoft 365? [Revisa el precio actualizado →](/articulos/cuanto-cuesta-microsoft-365-hoy/)
 
@@ -48,4 +49,4 @@ La suscripción se renueva sola y pide pago desde el inicio. Pagas cada mes lo m
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

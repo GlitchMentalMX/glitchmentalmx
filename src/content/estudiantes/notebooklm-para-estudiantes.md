@@ -1,14 +1,15 @@
 ---
 title: "NotebookLM para estudiantes: qué desbloquea la oferta de Google en México"
-description: "NotebookLM ya es gratis; la oferta estudiantil de Google AI Plus lo sube a 200 chats al día y 100 fuentes por cuaderno, con tarjeta y cobro de MXN 99."
+description: "NotebookLM ya es gratis; la oferta estudiantil de Google AI Plus sube cuadernos y fuentes (200 y 100) y duplica el cómputo, con tarjeta y cobro de MXN 99."
 herramienta: "NotebookLM"
 herramientaId: "notebooklm"
 empresa: "Google"
 sitioOficial: "https://gemini.google/mx/students/?hl=es-419"
 veredicto: "amarillo"
 fraseCorta: "Google AI Plus gratis por 1 año sube NotebookLM al nivel Plus, pero pide forma de pago y cobra MXN 99 al mes si no cancelas."
-fuenteVerificacion: "Fuente oficial (gemini.google/mx/students; support.google.com/notebooklm, \"Cómo actualizar Gemini Notebook\"; notebook.google/plans), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (gemini.google/mx/students; support.google.com/notebooklm, artículos 'Upgrade Gemini Notebook' y 'Manage your Gemini Notebook usage limits'), consultada el 03/12/2026."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 vigenteHasta: 2026-12-31
 heroImage: /images/estudiantes/notebooklm.png
 heroImageAlt: NotebookLM — Descuentos para estudiantes
@@ -26,17 +27,15 @@ Sí, con condiciones. Google publica una página de estudiantes para México, co
 
 ## Qué te desbloquea frente al plan estándar
 
-Según la tabla de límites del centro de ayuda (sujetos a cambios):
+Google cambió cómo mide el uso desde el 2 de septiembre de 2026: ya no hay topes fijos por función (ni chats, ni resúmenes de audio o video, ni informes, ni Deep Research con una cifra diaria publicada). Según el centro de ayuda, ahora el consumo es "basado en cómputo": depende de la complejidad de cada prompt, la longitud del chat, el número de fuentes y las funciones que uses, con una cuota que se renueva cada 5 horas y un tope semanal. Lo que sí publica la tabla de comparación del centro de ayuda, con cifras concretas:
 
-- Cuadernos: 200 por usuario, contra 100.
-- Fuentes: 100 por cuaderno, contra 50.
-- Chats: 200 al día, contra 50.
-- Resúmenes en audio y en video: 6 al día, contra 3.
-- Informes, tarjetas, cuestionarios y mapas mentales: 20 al día, contra 10.
-- Deep Research: 3 al día, contra 10 al mes.
-- Acceso anticipado a funciones nuevas.
+- Cuadernos: 200 por usuario, contra 100 en el plan sin suscripción.
+- Fuentes por cuaderno (sin contar notas): 100, contra 50.
+- Acceso anticipado a funciones nuevas: "con antelación", contra el ritmo estándar.
 
-No incluye todo: las 300 fuentes por cuaderno y la opción de quitar la marca de agua visible son de Pro. Y si tu universidad te da una cuenta de Workspace for Education, el centro de ayuda indica que puede traer acceso ampliado; pregunta antes de pagar.
+Sobre el cómputo en sí, el centro de ayuda solo da la proporción: el plan AI Plus da el doble del límite del plan gratuito (AI Pro da 4 veces más, y AI Ultra, de 5 a 20 veces más), sin publicar una cifra exacta de prompts o generaciones.
+
+No incluye todo: quitar la marca de agua visible no está ni en Plus, según la misma tabla; esa función queda para niveles superiores. Y si tu universidad te da una cuenta de Workspace for Education, el centro de ayuda indica que puede traer acceso ampliado; pregunta antes de pagar.
 
 ## Cómo reclamarlo
 
@@ -56,4 +55,4 @@ Después del año, Google AI Plus cobra MXN 99 al mes de forma automática, a me
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

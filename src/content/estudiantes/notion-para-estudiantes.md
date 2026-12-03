@@ -1,21 +1,22 @@
 ---
 title: "¿Notion es gratis para estudiantes? Qué aplica en México"
-description: "Notion regala Plus (1 miembro) a estudiantes con correo escolar, sin fecha de fin. La empresa no dice si aplica en México: depende de tu escuela."
+description: "Notion regala su Education Plan (1 miembro) a estudiantes con correo escolar, sin fecha de fin. La empresa no dice si aplica en México: depende de tu escuela."
 herramienta: "Notion"
 herramientaId: "notion"
 empresa: "Notion"
 sitioOficial: "https://www.notion.com/product/notion-for-education"
 veredicto: "amarillo"
-fraseCorta: "Plus gratis con correo escolar y re-verificación anual; Notion no especifica si aplica en México, depende de que tu escuela esté en WHED."
-fuenteVerificacion: "Fuente oficial (notion.com, páginas \"Notion for Education\", \"Notion for students & education\" y notion.com/pricing), consultada el 04/10/2026."
+fraseCorta: "Education Plan gratis con correo escolar y re-verificación anual; Notion no especifica si aplica en México, depende de que tu escuela esté en WHED."
+fuenteVerificacion: "Fuente oficial (notion.com, páginas \"Notion for Education\", \"Notion for students & education\" y notion.com/pricing), consultada el 04/10/2026 y reverificada el 03/12/2026: Notion renombró el beneficio de \"Plus gratis\" a un \"Education Plan\" propio; condiciones de elegibilidad (correo escolar, universidad acreditada, re-verificación anual) sin cambio."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/notion.png
 heroImageAlt: Notion — Descuentos para estudiantes
 ---
 
 ## ¿Notion tiene descuento o plan gratis para estudiantes?
 
-Sí: Notion da el plan Plus gratis, limitado a un solo miembro por espacio de trabajo, a estudiantes y docentes de universidades acreditadas. No es una prueba. La ayuda oficial dice que no tiene fecha de fin, aunque hay que re-verificar tu estatus una vez al año con el correo escolar. No es para prepa ni secundaria: la página excluye explícitamente a estudiantes de educación básica y media.
+Sí: Notion da un Education Plan gratis (antes lo llamaba "Plus gratis"; el beneficio es el mismo, solo cambió el nombre), limitado a un solo miembro por espacio de trabajo, a estudiantes y docentes de universidades acreditadas. No es una prueba. La ayuda oficial dice que no tiene fecha de fin, aunque hay que re-verificar tu estatus una vez al año con el correo escolar. No es para prepa ni secundaria: la página excluye explícitamente a estudiantes de educación básica y media.
 
 ## ¿Aplica en México?
 
@@ -35,7 +36,7 @@ Lo que desbloquea frente al plan Free, según la ayuda oficial: edición de hist
 
 No pide tarjeta ni se renueva a un cobro: si ya no puedes verificarte con un correo escolar válido, por ejemplo al egresar y que tu institución te dé de baja el correo, tu espacio, con todo su contenido, pasa al plan Free. No pierdes tus páginas, pierdes las funciones de Plus.
 
-Ojo con la IA: el plan educativo es el plan Plus, y Notion dice que en Free y Plus la IA es solo una prueba limitada. No esperes Notion AI completo por ser estudiante.
+Ojo con la IA: el Education Plan no promete IA aparte, y Notion dice que en Free y Plus la IA es solo una prueba limitada. No esperes Notion AI completo por ser estudiante.
 
 ¿Buscas cuánto cuesta Notion? [Revisa el precio actualizado →](/articulos/cuanto-cuesta-notion-hoy/)
 
@@ -49,4 +50,4 @@ Ojo con la IA: el plan educativo es el plan Plus, y Notion dice que en Free y Pl
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

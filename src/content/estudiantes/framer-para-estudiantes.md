@@ -1,14 +1,15 @@
 ---
 title: "¿Framer es gratis para estudiantes? Qué aplica en México"
-description: "Framer da el plan Basic gratis a estudiantes inscritos, con 1,000 créditos de IA al mes y solo para uso personal. La empresa no menciona países."
+description: "Framer da el plan Basic gratis a estudiantes inscritos, con 1,000 créditos de IA al mes y solo para uso personal, pero pausó las solicitudes nuevas."
 herramienta: "Framer"
 herramientaId: "framer"
 empresa: "Framer B.V."
 sitioOficial: "https://www.framer.com/education/students/"
 veredicto: "amarillo"
-fraseCorta: "Framer regala el plan Basic a estudiantes con credencial escolar, pero la empresa no especifica países y exige uso personal, no comercial."
-fuenteVerificacion: "Fuente oficial (framer.com/education/students, página \"Students get Framer for free\"), consultada el 04/10/2026."
+fraseCorta: "Framer regala el plan Basic a estudiantes con credencial escolar, pero pausó las solicitudes nuevas ('reabren pronto') y no especifica países."
+fuenteVerificacion: "Fuente oficial (framer.com/education/students, página \"Students get Framer for free\"), consultada el 03/12/2026."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/framer.png
 heroImageAlt: Framer — Descuentos para estudiantes
 ---
@@ -23,7 +24,7 @@ La empresa no especifica si aplica en México. La página de estudiantes no list
 
 ## Cómo reclamarlo
 
-Se llena un formulario en la propia página con:
+Por ahora no puedes: la propia página avisa, en la sección para aplicar, "We're making some changes to the Student Program. Applications will reopen soon" (estamos haciendo cambios al Student Program; las solicitudes reabren pronto). No da fecha de reapertura. El botón para aplicar sigue visible, pero el programa está en pausa. Mientras se reactiva, esto es lo que pedirá el formulario cuando vuelva a abrir:
 
 - Tu nombre y el de tu escuela.
 - Tu correo escolar.
@@ -50,4 +51,4 @@ El descuento dura un año. Cuando termina, puedes volver a solicitarlo cada 11 m
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

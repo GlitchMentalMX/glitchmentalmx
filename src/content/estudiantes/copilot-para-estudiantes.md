@@ -7,8 +7,9 @@ empresa: "Microsoft"
 sitioOficial: "https://www.microsoft.com/es-mx/microsoft-365/college-student-pricing"
 veredicto: "amarillo"
 fraseCorta: "50% en Microsoft 365 Personal (incluye Copilot); pide método de pago y Microsoft no lista países, solo dice que varía por región."
-fuenteVerificacion: "Fuente oficial (microsoft.com/es-mx/microsoft-365/college-student-pricing y microsoft.com/es-mx/microsoft-365-copilot/personal), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (microsoft.com/es-mx/microsoft-365/college-student-pricing y microsoft.com/es-mx/microsoft-365-copilot/personal), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: la página ya muestra el precio con descuento (MXN$91.99/mes) y confirma que la versión global de \"12 meses gratis\" reportada en prensa para EE.UU./Malasia no aplica en el sitio de México, que sigue en 50%."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/copilot.png
 heroImageAlt: Copilot — Descuentos para estudiantes
 ---
@@ -19,7 +20,7 @@ Descuento, y no sobre Copilot suelto. Microsoft no vende "Copilot para estudiant
 
 ## ¿Aplica en México?
 
-Probablemente, pero Microsoft no lo dice con todas sus letras. Existe una página de descuento para estudiantes en la versión mexicana del sitio, y la página mexicana de planes de Copilot afirma que las ofertas "pueden variar según la institución y la región". Ninguna de las dos publica una lista de países ni de universidades elegibles. En esa página, Microsoft 365 Personal aparece en MXN$184.99 al mes, pero el precio con el descuento no se muestra.
+Probablemente, pero Microsoft no lo dice con todas sus letras. Existe una página de descuento para estudiantes en la versión mexicana del sitio, y la página mexicana de planes de Copilot afirma que las ofertas "pueden variar según la institución y la región". Ninguna de las dos publica una lista de países ni de universidades elegibles. En esa página, Microsoft 365 Personal con descuento aparece en MXN$91.99 al mes tras verificar tu estatus de estudiante.
 
 ## Cómo reclamarlo
 
@@ -46,4 +47,4 @@ No es un periodo gratis: el descuento es un precio mensual reducido que se renue
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

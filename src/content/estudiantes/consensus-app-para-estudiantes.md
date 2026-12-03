@@ -7,8 +7,9 @@ empresa: "Consensus"
 sitioOficial: "https://help.consensus.app/en/articles/10064359-how-to-get-a-student-or-clinician-discount"
 veredicto: "amarillo"
 fraseCorta: "Consensus da 40% a estudiantes con correo escolar válido, pero no especifica países y no aclara a qué plan aplica ni cuánto dura."
-fuenteVerificacion: "Fuente oficial (consensus.app/pricing y help.consensus.app, artículo \"How to Get a Student or Clinician Discount\"), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (consensus.app/pricing y help.consensus.app, artículo \"How to Get a Student or Clinician Discount\"), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: mismo 40% para estudiantes y docentes, mismo 25% para clínicos, sin país especificado, sin cambio."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/consensus-app.png
 heroImageAlt: Consensus — Descuentos para estudiantes
 ---
@@ -45,4 +46,4 @@ Aquí la información publicada se queda corta. Ni la página de precios ni el a
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]

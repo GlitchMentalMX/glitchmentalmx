@@ -7,8 +7,9 @@ empresa: "Amazon"
 sitioOficial: "https://www.amazon.com.mx/amazonprime"
 veredicto: "rojo"
 fraseCorta: "Prime Student (USD 7.49 al mes) es de EE.UU.; Amazon México no publica plan estudiantil, solo MXN 129 al mes o MXN 945 al año."
-fuenteVerificacion: "Fuente oficial (amazon.com.mx: página Amazon Prime y Ayuda 'Amazon Prime'; aboutamazon.com: nota 'Cómo registrarse a Amazon Prime'), consultada el 04/10/2026."
+fuenteVerificacion: "Fuente oficial (amazon.com.mx: página Amazon Prime y Ayuda 'Amazon Prime'; aboutamazon.com: nota 'Cómo registrarse a Amazon Prime'), consultada el 04/10/2026 y reverificada con navegador real el 03/12/2026: mismos precios (MXN 129/mes, MXN 945/año) y mismo gate de edad 18-24 años sin detalles, sin cambio."
 pubDate: 2026-10-04
+updatedDate: 2026-12-03
 heroImage: /images/estudiantes/amazon-prime.png
 heroImageAlt: Amazon Prime — Descuentos para estudiantes
 ---
@@ -43,4 +44,4 @@ Lo que no existe en estas páginas: verificación con credencial escolar, correo
 
 <p class="otros-precios"><a href="/descuentos-para-estudiantes-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 03/12/2026]
