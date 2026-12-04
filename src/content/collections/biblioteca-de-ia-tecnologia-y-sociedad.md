@@ -8,7 +8,7 @@ description: >-
   tiene el poder, quién lo pierde y qué queda fuera de la conversación
   pública.
 intro: >-
-  142 artículos en diez secciones, de fundamentos a geopolítica. Cada sección
+  144 artículos en diez secciones, de fundamentos a geopolítica. Cada sección
   funciona sola: no hay orden obligatorio. ¿Primera visita? Empieza por la
   ruta recomendada.
 postSlugs:
@@ -154,6 +154,8 @@ postSlugs:
   - subestacion-centros-de-datos-mexico
   - juguetes-con-ia-ninos
   - perdida-de-habilidades-ia
+  - spotify-wrapped-algoritmo-datos
+  - soledad-navidena-inteligencia-artificial
 sections:
   - title: Inteligencia Artificial
     description: >-
@@ -222,6 +224,7 @@ sections:
       - slug: anthropic-se-autocalifico-en-ciencia
       - slug: valor-medible-de-la-ia-kpmg
       - slug: perdida-de-habilidades-ia
+      - slug: soledad-navidena-inteligencia-artificial
   - title: Privacidad y Vigilancia
     description: Lo que cedes cuando usas tecnología, quién lo recibe y para qué.
     posts:
@@ -241,6 +244,7 @@ sections:
       - slug: la-memoria-que-acumulo-la-ia-sobre-ti-no-tiene-dueno
       - slug: cuanto-cuesta-espiar-hoy
       - slug: pantalla-del-hogar-reconoce-quien-eres-y-quien-no
+      - slug: spotify-wrapped-algoritmo-datos
   - title: Trabajo y Automatización
     description: >-
       Qué empleos cambian, cuáles desaparecen y qué no te va a decir
@@ -299,6 +303,7 @@ sections:
       - slug: algoritmo-te-pregunta-que-quieres-y-no-te-cree
       - slug: tiktok-rabbit-hole-europa-algoritmo
       - slug: miedo-colectivo-redes-sociales
+      - slug: spotify-wrapped-algoritmo-datos
   - title: Desinformación
     description: >-
       Cómo se fabrica, distribuye y monetiza la información falsa en la era

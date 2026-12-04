@@ -129,6 +129,8 @@ postSlugs:
   - que-puede-hacer-la-ia
   - juguetes-con-ia-ninos
   - perdida-de-habilidades-ia
+  - spotify-wrapped-algoritmo-datos
+  - soledad-navidena-inteligencia-artificial
 sections:
   - title: Lecturas Introductorias
     description: >-
@@ -194,6 +196,7 @@ sections:
       - slug: como-aprenden-los-robots-humanoides-a-trabajar
       - slug: tiktok-rabbit-hole-europa-algoritmo
       - slug: perdida-de-habilidades-ia
+      - slug: soledad-navidena-inteligencia-artificial
   - title: Para Posgrado e Investigación
     description: >-
       Mayor profundidad analítica. Para seminarios, marcos teóricos y
@@ -296,6 +299,8 @@ sections:
         tag: debate
       - slug: perdida-de-habilidades-ia
         tag: debate
+      - slug: soledad-navidena-inteligencia-artificial
+        tag: debate
   - title: Casos de Estudio
     description: >-
       Situaciones reales documentadas para análisis estructurado, trabajos
@@ -382,6 +387,8 @@ sections:
       - slug: subestacion-centros-de-datos-mexico
         tag: caso
       - slug: juguetes-con-ia-ninos
+        tag: caso
+      - slug: spotify-wrapped-algoritmo-datos
         tag: caso
   - title: Perspectiva LATAM
     description: >-

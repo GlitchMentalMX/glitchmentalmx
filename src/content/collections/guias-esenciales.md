@@ -97,6 +97,8 @@ postSlugs:
   - que-puede-hacer-la-ia
   - juguetes-con-ia-ninos
   - perdida-de-habilidades-ia
+  - spotify-wrapped-algoritmo-datos
+  - soledad-navidena-inteligencia-artificial
 sections:
   - title: Cultura Digital
     description: Identidad, atención y vida en internet.
@@ -125,6 +127,7 @@ sections:
       - slug: necesitas-detox-de-ia-test-habitos
       - slug: miedo-colectivo-redes-sociales
       - slug: china-ia-de-compania-retencion
+      - slug: soledad-navidena-inteligencia-artificial
   - title: Tendencias Digitales
     description: Cómo cambian los formatos, el contenido y la forma de consumirlo.
     posts:
@@ -138,6 +141,7 @@ sections:
       - slug: lo-que-se-pierde-cuando-muere-una-plataforma-digital
       - slug: algoritmo-te-pregunta-que-quieres-y-no-te-cree
       - slug: tiktok-rabbit-hole-europa-algoritmo
+      - slug: spotify-wrapped-algoritmo-datos
   - title: Inteligencia Artificial
     description: Qué es, cómo funciona y por qué importa.
     posts:
