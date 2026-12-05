@@ -419,6 +419,8 @@ const articleSchema =
         image: articleImage,
         datePublished: pubDate.toISOString(),
         dateModified: modifiedDate.toISOString(),
+        inLanguage: 'es-MX',
+        isAccessibleForFree: true,
         author: {
           '@type': 'Person',
           '@id': new URL('/#jorge', Astro.site).toString(),
@@ -453,6 +455,8 @@ const articleSchema =
         ...(articleImage ? { image: articleImage } : {}),
         datePublished: pubDate.toISOString(),
         dateModified: modifiedDate.toISOString(),
+        inLanguage: 'es-MX',
+        isAccessibleForFree: true,
         author: {
           '@type': 'Person',
           '@id': new URL('/#jorge', Astro.site).toString(),

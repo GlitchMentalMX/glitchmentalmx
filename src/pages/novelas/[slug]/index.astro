@@ -63,7 +63,7 @@ const bookSchema = {
   image: new URL(book.cover, Astro.site).toString(),
   url: pageURL,
   mainEntityOfPage: pageURL,
-  inLanguage: 'es',
+  inLanguage: 'es-MX',
   ...(book.themes && { about: book.themes.map((name) => ({ '@type': 'Thing', name })) }),
   ...(chapter && {
     hasPart: {
