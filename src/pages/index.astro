@@ -572,6 +572,10 @@ const listRows = panelRows.filter((r) => !r.featured);
     border-radius: 999px;
     background: var(--up-line);
     border: 2px solid var(--bg-inset);
+    animation: signalPulse 1.8s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .l-dot { animation: none; }
   }
   .l-title {
     font-family: var(--font-display);
