@@ -5,14 +5,14 @@ herramienta: "Amazon Q Developer"
 herramientaId: "amazon-q-developer"
 sitioOficial: "https://aws.amazon.com/q/developer/pricing/"
 pubDate: 2026-08-23
-updatedDate: 2026-08-30
+updatedDate: 2026-12-06
 heroImage: /images/precios-ia/amazon-q-developer.png
 heroImageAlt: Amazon Q Developer — Precios de IA
 ---
 
-## Aviso: AWS está descontinuando esta herramienta
+## Aviso: AWS retira el soporte de los plugins de IDE, no el producto completo
 
-Antes de ver el precio, algo más importante: según el blog oficial de AWS DevOps & Developer Productivity, Amazon Q Developer dejó de aceptar cuentas nuevas desde el 15 de mayo de 2026, y el soporte completo (planes de pago e IDE plugins) termina el 30 de abril de 2027. AWS está migrando a los usuarios hacia Kiro, su nuevo entorno de desarrollo agéntico. Si ya eres suscriptor puedes seguir usándolo y agregar usuarios nuevos a tu cuenta existente, pero si no tienes cuenta todavía, no vas a poder crear una.
+Antes de ver el precio, una aclaración importante: según la documentación oficial de Amazon Q Developer, el 30 de abril de 2027 AWS deja de dar soporte a los plugins de Amazon Q Developer para IDEs (VS Code, JetBrains, Visual Studio, Eclipse), y sugiere a quienes los usan migrar a Kiro, su entorno de desarrollo agéntico. Esto no afecta el resto del producto: Amazon Q Developer en la línea de comandos conserva su nombre y su soporte, y hoy en día sigue siendo posible darse de alta gratis con un AWS Builder ID (sin necesidad de cuenta de AWS) o suscribirse directamente al plan Pro de pago, sin ninguna restricción de altas nuevas.
 
 ## Qué cambia el precio final
 
