@@ -5,7 +5,8 @@ import ArticleCard from '../components/ArticleCard.astro';
 import { books } from '../data/books';
 import BookActions from '../components/BookActions.astro';
 import { getImpactoPosts, esLatam, IMPACTO_LINEA_HOME } from '../lib/impacto';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { iaSinLetraChiquitaSublinks, IA_SIN_LETRA_CHIQUITA_HREF } from '../data/ia-sin-letra-chiquita';
 import { cargarFichas } from '../lib/exposicion';
 import { cargarLaboratorio, RUTA_LABORATORIO } from '../lib/laboratorio';
 // Video en bucle del Laboratorio (5 s, 16:9, sin audio), servido por el Worker
@@ -27,7 +28,6 @@ const preciosIAPosts = await getCollection('preciosIA', ({ data }) => !data.draf
 const entrenaIAPosts = await getCollection('entrenaIA', ({ data }) => !data.draft);
 const pruebaGratisPosts = await getCollection('pruebaGratis', ({ data }) => !data.draft);
 const codigosDescuentoPosts = await getCollection('codigosDescuento', ({ data }) => !data.draft);
-const estudiantesPosts = await getCollection('estudiantes', ({ data }) => !data.draft);
 const preciosDigitalesPosts = await getCollection('preciosDigitales', ({ data }) => !data.draft);
 const preciosCount = preciosIAPosts.length;
 const entrenaCount = entrenaIAPosts.length;
@@ -154,19 +154,13 @@ type PanelRow = {
 const panelRows: PanelRow[] = [
   { href: '/que-ia-me-conviene/', title: '¿Qué IA me conviene?', desc: 'Responde unas preguntas y te decimos qué IA se adapta a lo que necesitas.', stat: `${queIACount} comparadas`, icon: 'compass' },
   {
-    href: '/ia-sin-letra-chiquita/',
+    href: IA_SIN_LETRA_CHIQUITA_HREF,
     title: 'IA sin letra chiquita',
     desc: 'Precios reales actualizados, privacidad, quién entrena su IA con tus datos, si su código de descuento es real y qué ofertas para estudiantes aplican en México.',
     stat: 'Ver comparación',
     icon: 'shield',
     featured: {
-      sublinks: [
-        { label: 'Precios', href: '/precios-ia/' },
-        { label: 'Privacidad', href: '/quien-entrena-con-tus-datos/' },
-        { label: 'Pruebas gratis', href: '/prueba-gratis-sin-tarjeta/' },
-        { label: 'Descuentos', href: '/codigos-descuento-ia/' },
-        { label: 'Estudiantes', href: '/descuentos-para-estudiantes-ia/' },
-      ],
+      sublinks: iaSinLetraChiquitaSublinks,
     },
   },
   { href: '/calculadora-de-riesgo-de-reemplazo-por-ia/', title: 'Calculadora de Riesgo IA', desc: 'Qué tan expuesto está tu trabajo a la automatización.', stat: '60 segundos', icon: 'gauge' },
@@ -193,98 +187,6 @@ const iconSvg: Record<PanelRow['icon'], string> = {
 const masterRow = panelRows.find((r) => r.featured);
 const listRows = panelRows.filter((r) => !r.featured);
 
-// Señal en vivo — widget bajo el hero. Nada de imágenes ni carrusel: un solo
-// dato a la vez, con datos reales (nunca relleno). Qué ITEM le toca a cada
-// categoría se decide en el cliente por ventana de 12h (sin rebuild); el
-// ciclo visible entre categorías corre aparte, más rápido, solo mientras el
-// visitante está en la página.
-const indiceEntry = await getEntry('indiceGlitchmentalmx', 'actual');
-const discoverPool = allPosts.slice(4, 20); // evita duplicar Destacado y Coordenadas
-// Solo series/colecciones ya terminadas se anuncian en la Señal en vivo —
-// una "coming-soon" (como Ingeniería de la Confianza mientras se publica)
-// no debe promocionarse todavía. Separadas (no combinadas) para que el
-// ciclo muestre una serie Y una colección, no una u otra.
-const seriesPool = series.filter((s) => s.data.status !== 'coming-soon');
-const hubPool = [...standaloneHubs, ...groupedHubs].filter((h) => h.data.status !== 'coming-soon');
-
-// El texto de "sube/baja" del Índice lo escribe Jorge como párrafo completo,
-// no como frase corta — se trunca en un punto de palabra para que el widget
-// (que reserva espacio para 2 líneas) nunca lo corte a media palabra.
-function truncate(text: string, max = 90): string {
-  if (text.length <= max) return text;
-  const cut = text.slice(0, max);
-  const lastSpace = cut.lastIndexOf(' ');
-  return `${cut.slice(0, lastSpace > 40 ? lastSpace : max)}…`;
-}
-
-// Las 220+ fichas de "IA sin letra chiquita" (las 4 series) y las 30 de
-// Precios Digitales no tenían NINGÚN lugar en el home más allá de una card
-// fija de "Recursos" — a diferencia de los posts, nunca rotaban en Señal en
-// vivo. Se capan a 40/20 (recientes primero) para no inflar el HTML del
-// home con cientos de items que además se actualizan solo cuando se publica
-// contenido nuevo.
-const iaSinLetraChiquitaPool = [...preciosIAPosts, ...entrenaIAPosts, ...pruebaGratisPosts, ...codigosDescuentoPosts, ...estudiantesPosts]
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 40);
-const preciosDigitalesPool = [...preciosDigitalesPosts]
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 20);
-
-const signalPools = {
-  destacado: discoverPool.map((p) => ({
-    tag: 'Artículo',
-    text: p.data.title,
-    href: `/articulos/${p.id}/`,
-  })),
-  iaSinLetraChiquita: iaSinLetraChiquitaPool.map((p) => ({
-    tag: 'IA sin letra chiquita',
-    text: p.data.title,
-    href: `/articulos/${p.id}/`,
-  })),
-  preciosDigitales: preciosDigitalesPool.map((p) => ({
-    tag: 'Precios Digitales',
-    text: p.data.title,
-    href: `/articulos/${p.id}/`,
-  })),
-  indiceSube: indiceEntry
-    ? [{ tag: 'Índice · Sube', text: truncate(indiceEntry.data.sube), href: '/indice-glitchmentalmx/' }]
-    : [],
-  indiceBaja: indiceEntry
-    ? [{ tag: 'Índice · Baja', text: truncate(indiceEntry.data.baja), href: '/indice-glitchmentalmx/' }]
-    : [],
-  serie: seriesPool.map((s) => ({
-    tag: 'Serie',
-    text: s.data.title,
-    href: `/series/${s.id}/`,
-  })),
-  coleccion: hubPool.map((h) => ({
-    tag: 'Colección',
-    text: h.data.title,
-    href: `/colecciones/${h.id}/`,
-  })),
-  herramienta: panelRows.map((t) => ({
-    tag: 'Recurso',
-    text: t.title,
-    href: t.href,
-  })),
-  // Sin página propia en el home (a diferencia de Insights Visuales), así que
-  // se queda en el ticker. Slogan fijo en vez de un dato puntual porque no
-  // hay dónde enlazar a un dato específico — pendiente reemplazar por un
-  // card propio con GlitchMan más adelante.
-  datoIncomodo: [
-    {
-      tag: 'Dato Incómodo',
-      text: 'Lo que no te conviene saber... publicado de todas formas.',
-      href: '/dato-incomodo/',
-    },
-  ],
-  // Todas las novelas, no solo las 3 de la tarjeta: aquí no ocupan espacio.
-  novela: books.map((n) => ({
-    tag: 'Novela',
-    text: `${n.title} — conoce la novela`,
-    href: `/novelas/${n.id}/`,
-  })),
-};
 ---
 
 <Layout
@@ -302,22 +204,24 @@ const signalPools = {
     </p>
   </section>
 
-  <section class="container">
-    <a
-      href={signalPools.destacado[0]?.href ?? '/archivo/'}
-      id="signal-card"
-      class="signal-card"
-      data-pools={JSON.stringify(signalPools)}
-    >
-      <span class="signal-meta">
-        <span class="signal-live">Señal de hoy</span>
-        <span class="signal-tag" id="signal-tag">{signalPools.destacado[0]?.tag ?? 'Archivo'}</span>
-      </span>
-      <span class="signal-body">
-        <span class="signal-text" id="signal-text">{signalPools.destacado[0]?.text ?? 'Explora el archivo completo'}</span>
-      </span>
-      <span class="signal-arrow" aria-hidden="true">→</span>
-    </a>
+  <section class="container launcher-wrap">
+    <nav class="launcher" aria-label="IA sin letra chiquita">
+      <a class="l-id" href={IA_SIN_LETRA_CHIQUITA_HREF}>
+        <span class="l-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true" set:html={iconSvg.shield} />
+          <span class="l-dot" aria-hidden="true"></span>
+        </span>
+        <span class="l-title">IA sin letra chiquita</span>
+      </a>
+      <ul class="l-chips">
+        {iaSinLetraChiquitaSublinks.map((s) => (
+          <li><a href={s.href}>{s.label}</a></li>
+        ))}
+      </ul>
+      <a class="l-more" href={IA_SIN_LETRA_CHIQUITA_HREF}>
+        <span class="l-full">Ver comparación ›</span><span class="l-short">Explorar ›</span>
+      </a>
+    </nav>
   </section>
 
   {featured && (
@@ -627,91 +531,124 @@ const signalPools = {
     max-width: 56ch;
   }
 
-  /* Señal en vivo — un solo dato a la vez, nunca un carrusel: sin flechas,
-     sin puntos de navegación. Altura fija + line-clamp para que el efecto
-     de decodificación (o el cambio entre categorías) nunca mueva el layout,
-     sin importar qué tan largo sea el texto real de cada categoría. */
-  .signal-card {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 16px 44px 16px 20px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--bg-elevated);
-    color: var(--text);
-    transition: border-color 0.15s ease;
-  }
-  .signal-card:hover { border-color: var(--accent-line); }
-  /* flecha persistente — deja claro que TODO el bloque es un link, no solo
-     los ítems con frase larga; independiente del texto para no chocar con
-     el truncado ni el line-clamp */
-  .signal-arrow {
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #0066FF;
-    font-size: 1rem;
-    transition: color 0.15s ease, transform 0.15s ease;
-  }
-  .signal-card:hover .signal-arrow { color: var(--accent); transform: translateY(-50%) translateX(3px); }
-  .signal-meta {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-shrink: 0;
-  }
-  .signal-live {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    flex-shrink: 0;
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--text-faint);
-  }
   @keyframes signalPulse {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.35; }
   }
-  .signal-tag {
-    flex-shrink: 0;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    color: var(--accent);
-    padding-right: 16px;
-    border-right: 1px solid var(--border);
-    transition: opacity 0.5s ease;
-  }
-  .signal-body {
-    flex: 1;
-    min-width: 0;
-    height: 2.6em;
+
+  /* Barra lanzadora "IA sin letra chiquita" — estática, sin rotación ni
+     animación. Misma familia visual que la tarjeta destacada del Panel de
+     Señales (borde azul, chips mono). En móvil: dos filas (~80px) con los
+     chips en un carrusel horizontal que se desvanece a la derecha. */
+  .launcher-wrap { padding-top: 4px; }
+  .launcher {
     display: flex;
     align-items: center;
+    gap: 18px;
+    padding: 9px 16px 9px 14px;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-sm);
+    background: linear-gradient(0deg, var(--accent-soft), var(--accent-soft)), var(--bg-inset);
   }
-  .signal-text {
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    font-size: 0.9rem;
-    line-height: 1.3;
-    transition: opacity 0.5s ease;
+  .l-id { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; min-width: 0; color: var(--text); }
+  .l-icon {
+    position: relative;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
   }
-  .signal-tag.is-fading, .signal-text.is-fading { opacity: 0; }
-  @media (max-width: 640px) {
-    .signal-card { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px 40px 14px 16px; }
-    .signal-tag { padding-right: 0; border-right: none; }
-    .signal-body { flex: none; width: 100%; height: 2.6em; }
-    .signal-arrow { top: 16px; transform: none; }
-    .signal-card:hover .signal-arrow { transform: translateX(3px); }
+  .l-dot {
+    position: absolute;
+    right: -1px;
+    bottom: -1px;
+    width: 9px;
+    height: 9px;
+    border-radius: 999px;
+    background: var(--up-line);
+    border: 2px solid var(--bg-inset);
+  }
+  .l-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    font-variant-ligatures: none;
+  }
+  .l-id:hover .l-title { color: var(--accent); }
+  .l-chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  .l-chips a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 0 12px;
+    border: 1px solid var(--accent-line);
+    border-radius: 4px;
+    background: var(--bg);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+    white-space: nowrap;
+    transition: background 0.12s ease, border-color 0.12s ease;
+  }
+  .l-chips a:hover, .l-chips a:focus-visible { border-color: var(--accent); background: var(--accent-soft); outline: none; }
+  .l-chips a:active { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .l-more {
+    flex: 0 0 auto;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .l-more:hover { text-decoration: underline; }
+  .l-short { display: none; }
+  @media (max-width: 960px) {
+    .launcher {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-areas: "id more" "chips chips";
+      gap: 6px 12px;
+      padding: 6px 0 6px 12px;
+    }
+    .l-id { grid-area: id; }
+    .l-more { grid-area: more; padding: 4px 12px 4px 4px; }
+    .l-full { display: none; }
+    .l-short { display: inline; }
+    .l-icon { width: 26px; height: 26px; }
+    .l-icon svg { width: 16px; height: 16px; }
+    .l-dot { width: 8px; height: 8px; }
+    .l-title { font-size: 0.95rem; }
+    .l-chips {
+      grid-area: chips;
+      justify-content: flex-start;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+      padding-right: 28px;
+      -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
+      mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
+    }
+    .l-chips::-webkit-scrollbar { display: none; }
+    .l-chips li { flex: 0 0 auto; scroll-snap-align: start; }
+    .l-chips a { min-height: 34px; }
   }
 
   /* Impacto y Negocios — misma pieza que la fila destacada del Panel de
@@ -1548,92 +1485,4 @@ const signalPools = {
   // anterior de congelar la altura del H1 mientras corría no bastó. Se
   // queda el efecto en las cards de Recursos (.scramble) — texto más chico,
   // más abajo, mucho menor riesgo.
-
-  // Señal en vivo — un solo dato a la vez, nunca un carrusel. Qué item le
-  // toca a cada categoría se fija por ventana de 12h (mismo cálculo para
-  // todos los visitantes, sin necesitar republicar el sitio); el ciclo
-  // visible entre categorías es aparte, más rápido, y solo corre mientras
-  // el visitante está en la página — se detiene en hover y respeta
-  // "reducir movimiento". La altura fija + line-clamp del CSS ya evita
-  // saltos de layout aquí, así que no hace falta el truco de medir del hero.
-  const signalCard = document.getElementById('signal-card') as HTMLAnchorElement | null;
-  if (signalCard) {
-    type SignalItem = { tag: string; text: string; href: string };
-    let pools: Record<string, SignalItem[]> = {};
-    try {
-      pools = JSON.parse(signalCard.dataset.pools || '{}');
-    } catch {
-      pools = {};
-    }
-
-    const epoch12h = Math.floor(Date.now() / (12 * 60 * 60 * 1000));
-    const pick = (pool?: SignalItem[]) => (pool && pool.length ? pool[epoch12h % pool.length] : null);
-
-    const order = [
-      'destacado',
-      'indiceSube',
-      'serie',
-      'herramienta',
-      'iaSinLetraChiquita',
-      'indiceBaja',
-      'coleccion',
-      'preciosDigitales',
-      'datoIncomodo',
-      'novela',
-    ];
-    const lineup = order
-      .map((key) => pick(pools[key]))
-      .filter((item): item is SignalItem => !!item);
-
-    const tagEl = document.getElementById('signal-tag');
-    const textEl = document.getElementById('signal-text');
-
-    if (lineup.length && tagEl && textEl) {
-      let i = 0;
-
-      // Antes usaba TextScramble aquí también — se cambió a un fundido lento
-      // (ver CSS de .signal-tag/.signal-text) porque, a diferencia del hero
-      // y las cards de Recursos (que revuelven una sola vez), esta pieza se
-      // repite cada 5.5s todo el tiempo que el visitante esté en el home —
-      // un efecto llamativo constante deja de ser acento y se vuelve ruido.
-      // El fundido es puro cambio de opacidad, así que además no puede
-      // causar el tipo de salto de layout que sí arriesgaba el scramble.
-      function render(item: SignalItem, animate: boolean) {
-        const swap = () => {
-          tagEl!.textContent = item.tag;
-          textEl!.textContent = item.text;
-          signalCard!.href = item.href;
-        };
-        if (animate && !reduceMotion) {
-          tagEl!.classList.add('is-fading');
-          textEl!.classList.add('is-fading');
-          setTimeout(() => {
-            swap();
-            tagEl!.classList.remove('is-fading');
-            textEl!.classList.remove('is-fading');
-          }, 500);
-        } else {
-          swap();
-        }
-      }
-
-      render(lineup[0], false);
-
-      if (!reduceMotion && lineup.length > 1) {
-        let timer: ReturnType<typeof setInterval> | null = null;
-        const startCycle = () => {
-          timer = setInterval(() => {
-            i = (i + 1) % lineup.length;
-            render(lineup[i], true);
-          }, 5500);
-        };
-        const stopCycle = () => {
-          if (timer) clearInterval(timer);
-        };
-        startCycle();
-        signalCard.addEventListener('mouseenter', stopCycle);
-        signalCard.addEventListener('mouseleave', startCycle);
-      }
-    }
-  }
 </script>
