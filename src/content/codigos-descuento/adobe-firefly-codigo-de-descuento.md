@@ -6,17 +6,17 @@ herramientaId: "adobe-firefly"
 empresa: "Adobe"
 sitioOficial: "https://firefly.adobe.com/"
 veredicto: "verde"
-fraseCorta: "No necesitas código: el 30% automático en Firefly Pro Plus y Premium venció el 21 de octubre de 2026 y ya no aparece en adobe.com/mx (planes a precio de lista); el canal real que sigue vigente es el descuento de estudiantes y maestros."
-fuenteVerificacion: "Páginas oficiales de Adobe México: adobe.com/mx/products/firefly/plans.html (sin promoción activa, precios de lista), adobe.com/mx/offer-terms/ff-full-special-offer.html (página de términos ahora vacía) y adobe.com/mx/education/students/creativecloud.html, consultadas el 22/10/2026."
+fraseCorta: "No necesitas código: adobe.com/mx/products/firefly/plans.html muestra hoy una nueva promoción automática — 50% de descuento en Firefly Pro y 60% en Firefly Pro Plus durante los primeros 6 meses — además del descuento permanente de estudiantes y maestros."
+fuenteVerificacion: "Página oficial de planes de Firefly en adobe.com/mx/products/firefly/plans.html (promoción automática activa: 50% en Pro y 60% en Pro Plus, los primeros 6 meses), adobe.com/mx/offer-terms/ff-full-special-offer.html (página de términos sigue vacía) y adobe.com/mx/education/students/creativecloud.html, consultadas el 06/12/2026."
 pubDate: 2026-08-30
-updatedDate: 2026-10-22
+updatedDate: 2026-12-06
 heroImage: /images/codigos-descuento/adobe-firefly.png
 heroImageAlt: Adobe Firefly — Códigos de descuento
 ---
 
 ## ¿Existe un código de descuento real para Adobe Firefly?
 
-No como cupón para la suscripción independiente de Firefly, y la promoción automática que existía tampoco sigue en pie. Entre el 04/10/2026 y el 21/10/2026, la página de planes de Firefly en adobe.com/mx anunciaba "Ahorra un 30%. Solo el primer año. Hasta el 21 de octubre" en dos planes: Firefly Pro Plus (de MXN $1,049 a MXN $733.88 al mes sin IVA) y Firefly Premium (de MXN $4,199 a MXN $2,937.62 al mes sin IVA). Al 22/10/2026, esa oferta ya no aparece: la página de planes muestra Pro Plus a MXN $1,049 y Premium a MXN $4,199, sus precios de lista sin descuento, y la página de términos de la oferta (adobe.com/mx/offer-terms/ff-full-special-offer.html) quedó vacía. Firefly Standard (MXN $199) y Firefly Pro (MXN $399) nunca tuvieron esa rebaja. Si vuelve a aparecer una promoción similar, revisa la página oficial antes de contar con ella — los porcentajes y fechas cambian sin aviso.
+No como cupón que se escriba a mano, pero la promoción automática volvió a cambiar: la del 30% (vigente hasta el 21/10/2026) ya venció, y al revisar hoy, 06/12/2026, adobe.com/mx/products/firefly/plans.html muestra una promoción distinta y nueva, también automática. Firefly Pro (antes sin descuento) ahora anuncia "Ahorra un 50%" los primeros 6 meses: de MXN $399 a MXN $199.22 al mes sin IVA. Firefly Pro Plus anuncia "Ahorra un 60%" los primeros 6 meses: de MXN $1,049 a MXN $419.18 al mes sin IVA. Ambas tarjetas muestran el corte "Hasta el 6/12" (así, tal cual, en la propia página — sin aclarar si es el formato día/mes o mes/día), así que esta promoción podría cerrar en cualquier momento; la página de términos de la oferta (adobe.com/mx/offer-terms/ff-full-special-offer.html) sigue vacía, igual que antes. Firefly Standard (MXN $199) no tiene esa rebaja. El patrón se repite: Adobe cambia el porcentaje y la fecha de corte de esta promoción sin aviso — revisa la página oficial antes de contar con un número específico.
 
 ## El canal real: Creative Cloud Pro para estudiantes y maestros
 
@@ -24,7 +24,7 @@ Adobe confirma en su página oficial de educación que estudiantes y maestros el
 
 ## Por qué desconfiar de los "códigos Firefly" que circulan en sitios de cupones
 
-Existen múltiples sitios agregadores que listan "cupones Adobe Firefly" con descuentos de 30%, 50% o incluso 75%. Ninguno de esos porcentajes aparece confirmado en firefly.adobe.com ni en el centro de ofertas oficiales de Adobe, y el checkout de Firefly no tiene un campo genérico donde canjear un código de ese tipo. Si un sitio te ofrece un "código Firefly" universal, no viene de Adobe — el único descuento real que sigue vigente es el plan de estudiantes y maestros (el 30% automático de Pro Plus y Premium venció el 21 de octubre de 2026), no un texto en una caja.
+Existen múltiples sitios agregadores que listan "cupones Adobe Firefly" con descuentos de 30%, 50% o incluso 75%. Aunque hoy sí hay un 50-60% real en Pro y Pro Plus, no viene de ningún sitio de cupones: aparece directo en adobe.com/mx/products/firefly/plans.html y se aplica automáticamente, sin campo de código. Si un sitio te ofrece un "código Firefly" para canjear en un campo de cupón, no viene de Adobe — el checkout de Firefly no tiene ese campo.
 
 ¿Buscas cuánto cuesta Adobe Firefly exactamente en pesos? [Revisa el precio actualizado →](/articulos/cuanto-cuesta-adobe-firefly-hoy/)
 
@@ -32,4 +32,4 @@ Existen múltiples sitios agregadores que listan "cupones Adobe Firefly" con des
 
 <p class="otros-precios"><a href="/codigos-descuento-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 22/10/2026]
+[Última actualización: 06/12/2026]

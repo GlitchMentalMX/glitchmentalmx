@@ -7,9 +7,9 @@ empresa: "Adobe"
 sitioOficial: "https://podcast.adobe.com/en/plans"
 veredicto: "rojo"
 fraseCorta: "No hay ningún código ni descuento confirmado: Adobe Podcast Premium ya no se vende suelto, viene dentro del plan Firefly Pro, y la parte gratuita es el único ahorro real."
-fuenteVerificacion: "Página oficial de planes de Adobe Podcast (podcast.adobe.com/en/plans) y página de planes de Firefly en adobe.com/mx, consultadas el 04/10/2026."
+fuenteVerificacion: "Página oficial de planes de Adobe Podcast (podcast.adobe.com/en/plans) y página de planes de Firefly en adobe.com/mx, consultadas el 06/12/2026."
 pubDate: 2026-08-31
-updatedDate: 2026-10-04
+updatedDate: 2026-12-06
 heroImage: /images/codigos-descuento/adobe-podcast.png
 heroImageAlt: Adobe Podcast — Códigos de descuento
 ---
@@ -24,7 +24,7 @@ La página de planes de Adobe Podcast ya no muestra el plan Premium independient
 
 ## Por qué desconfiar de los "códigos Adobe Podcast" que circulan en sitios de cupones
 
-Sitios agregadores anuncian cupones de "30%" o hasta "75% off" para Adobe Podcast, mezclando ofertas genéricas de Adobe.com que aplican a Creative Cloud, no al plan Premium de Podcast. Ninguno de esos porcentajes está confirmado en podcast.adobe.com, y el checkout de Podcast Premium no tiene un campo genérico donde canjear ese tipo de código. No encontramos en las páginas oficiales ningún código ni descuento para Podcast, y la promoción de 30% que Adobe México tiene hasta el 21 de octubre de 2026 aplica a Firefly Pro Plus y Premium, no a Firefly Pro.
+Sitios agregadores anuncian cupones de "30%" o hasta "75% off" para Adobe Podcast, mezclando ofertas genéricas de Adobe.com que aplican a Creative Cloud, no al plan Premium de Podcast. Ninguno de esos porcentajes está confirmado en podcast.adobe.com, y el checkout de Podcast Premium no tiene un campo genérico donde canjear ese tipo de código. No encontramos en las páginas oficiales ningún código ni descuento para Podcast, y la promoción de 30% que Adobe México tuvo hasta el 21 de octubre de 2026 (aplicaba a Firefly Pro Plus y Premium, no a Firefly Pro) ya terminó: al 06/12/2026 no aparece ninguna promoción equivalente vigente.
 
 ¿Adobe Podcast usa tus datos para entrenar su IA? [Lee el veredicto verificado →](/articulos/adobe-podcast-usa-mis-datos-para-entrenar-ia/)
 
@@ -34,4 +34,4 @@ Sitios agregadores anuncian cupones de "30%" o hasta "75% off" para Adobe Podcas
 
 <p class="otros-precios"><a href="/codigos-descuento-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 06/12/2026]

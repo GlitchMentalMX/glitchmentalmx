@@ -6,17 +6,21 @@ herramientaId: "spotify"
 empresa: "Spotify"
 sitioOficial: "https://www.spotify.com/mx/premium/"
 veredicto: "verde"
-fraseCorta: "No hay cupones públicos, pero Premium para Estudiantes es real, oficial y está activo hoy: en México, $74 al mes contra $139 del Individual, con 1 mes gratis."
-fuenteVerificacion: "Páginas oficiales de Spotify México (spotify.com/mx/premium y spotify.com/mx/student) y de Estados Unidos (spotify.com/us/student), consultadas el 04/10/2026."
+fraseCorta: "No hay cupones públicos, pero hoy hay dos descuentos oficiales reales: Premium para Estudiantes ($74 al mes contra $139 del Individual) y una promoción nueva de 3 meses gratis en Premium Individual para quien no lo haya probado, vigente hasta el 31 de diciembre de 2026."
+fuenteVerificacion: "Página oficial de Spotify México (spotify.com/mx/premium), consultada el 06/12/2026: muestra una promoción de \"Prueba 3 meses de Premium Individual por $0\" con fecha de cierre \"31 de diciembre de 2026\", además de la oferta de estudiantes sin cambios."
 pubDate: 2026-08-30
-updatedDate: 2026-10-04
+updatedDate: 2026-12-06
 heroImage: /images/codigos-descuento/spotify.png
 heroImageAlt: Spotify — Códigos de descuento
 ---
 
 ## ¿Existe un código de descuento real para Spotify?
 
-No como cupón genérico canjeable por cualquiera. Spotify no tiene un campo de "código promocional" en el checkout de Premium Individual, Duo o Family — el precio que ves es el precio que pagas. Lo que sí existe, y es real, es un plan completo con precio reducido: Premium Student. La propia página oficial de precios lo muestra como una tarifa aparte, junto a los otros planes, no como un descuento que se aplique escribiendo un código.
+No como cupón genérico canjeable por cualquiera. Spotify no tiene un campo de "código promocional" en el checkout de Premium Individual, Duo o Family — el precio que ves es el precio que pagas. Lo que sí existe, y es real, son dos cosas distintas: una promoción de tiempo limitado para cualquier persona nueva en Premium, y un plan completo con precio reducido para estudiantes.
+
+## Promoción nueva: 3 meses de Premium Individual por $0, hasta el 31 de diciembre
+
+Al revisar spotify.com/mx/premium el 06/12/2026 encontramos una promoción que no existía en la verificación anterior (04/10/2026): "Prueba 3 meses de Premium Individual por $0. Después, cuesta $139 por mes." La misma página aclara la fecha de cierre: "La oferta termina el 31 de diciembre de 2026." Es solo para Premium Individual, solo para quien no haya probado Premium antes, y se activa directamente en el botón "Probar 3 meses por $0" — sin ningún código que escribir. Si llegas a este artículo después de esa fecha y la oferta ya no aparece en la página, probablemente ya cerró.
 
 ## El descuento real: Premium para Estudiantes, cerca de la mitad mientras seas estudiante
 
@@ -34,4 +38,4 @@ Existen decenas de sitios agregadores que listan códigos de "hasta 90% de descu
 
 <p class="otros-precios"><a href="/codigos-descuento-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 06/12/2026]

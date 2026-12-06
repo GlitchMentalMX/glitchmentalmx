@@ -7,16 +7,16 @@ empresa: "23andMe / TTAM Research Institute"
 sitioOficial: "https://www.23andme.org/shop/premium-ancestry-health/"
 veredicto: "amarillo"
 fraseCorta: "No hay cupones públicos, pero sí un programa de referidos oficial con 10% de descuento mínimo, más rebajas de temporada frecuentes."
-fuenteVerificacion: "Sitio oficial de 23andme.org y programa de referidos (refer.23andme.com), consultados el 04/10/2026."
+fuenteVerificacion: "Sitio oficial de 23andme.org (la URL de Premium Ancestry + Health redirige hoy a 23andme.org/en-int/shop/premium-ancestry/) y programa de referidos (refer.23andme.com), consultados el 06/12/2026."
 pubDate: 2026-08-30
-updatedDate: 2026-10-04
+updatedDate: 2026-12-06
 heroImage: /images/codigos-descuento/23andme-plus.png
 heroImageAlt: 23andMe+ — Códigos de descuento
 ---
 
 ## ¿Existe un código de descuento real para 23andMe+?
 
-No como cupón genérico que cualquiera pueda teclear en el checkout. El sitio oficial de 23andme.org no tiene un campo de "código promocional" abierto al público en la página de Premium Ancestry + Health (el nombre actual de 23andMe+), y la empresa no confirma cupones sueltos que circulan en internet. Lo que sí puede confundirse con un código de descuento son las rebajas de temporada que el propio sitio aplica automáticamente al precio, sin ingresar ningún código. La oferta de "Labor Day" (55% de descuento sobre el primer año) que citaba este artículo llegó hasta el 7 de septiembre de 2026 y ya terminó: al 04/10/2026 la página de Premium Ancestry + Health muestra el precio completo, $199 USD (tienda de EE.UU.), sin ninguna rebaja ni banner promocional.
+No como cupón genérico que cualquiera pueda teclear en el checkout. El sitio oficial de 23andme.org no tiene un campo de "código promocional" abierto al público en la página de Premium Ancestry + Health (el nombre actual de 23andMe+), y la empresa no confirma cupones sueltos que circulan en internet. Lo que sí puede confundirse con un código de descuento son las rebajas de temporada que el propio sitio aplica automáticamente al precio, sin ingresar ningún código. La oferta de "Labor Day" (55% de descuento sobre el primer año) que citaba este artículo llegó hasta el 7 de septiembre de 2026 y ya terminó. Al 06/12/2026, la URL de Premium Ancestry + Health redirige automáticamente a la página de "Premium Ancestry" (23andme.org/en-int/shop/premium-ancestry/, que ya incluye los reportes de salud), y ahí sí hay una rebaja de temporada activa: un banner de "Up to 35% off. Limit 4 kits. Ends Dec 25." que baja el kit de $169 a $109 USD, con la membresía renovándose después del mes de prueba gratis a $99 USD al año. Sigue siendo una rebaja que el sitio aplica solo, sin ningún código que teclear — no una excepción a la regla de este artículo, sino la propia "rebaja de temporada" que ya anticipábamos.
 
 ## El canal real que sí existe: el programa de referidos
 
@@ -36,4 +36,4 @@ Búsquedas de "código de descuento 23andMe" devuelven agregadores de cupones co
 
 <p class="otros-precios"><a href="/codigos-descuento-ia/">¿Quieres consultar otra herramienta? →</a></p>
 
-[Última actualización: 04/10/2026]
+[Última actualización: 06/12/2026]
