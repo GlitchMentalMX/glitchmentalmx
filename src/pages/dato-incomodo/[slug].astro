@@ -69,7 +69,7 @@ const imageSchema = {
   },
   ...(keywords && keywords.length ? { keywords: keywords.join(', ') } : {}),
   datePublished: date.toISOString(),
-  inLanguage: 'es-MX',
+  inLanguage: 'es',
   author: { '@id': new URL('/#jorge', Astro.site).toString() },
   publisher: { '@id': new URL('/#organization', Astro.site).toString() },
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageURL },

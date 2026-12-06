@@ -33,7 +33,7 @@ const articleSchema = {
   ...(imagen ? { image: new URL(imagen, Astro.site).toString() } : {}),
   datePublished: pubDate.toISOString(),
   dateModified: (updatedDate ?? pubDate).toISOString(),
-  inLanguage: 'es-MX',
+  inLanguage: 'es',
   isAccessibleForFree: true,
   author: {
     '@type': 'Person',
@@ -74,7 +74,7 @@ const datasetSchema = csv
       name: `Datos del experimento: ${tituloCorto}`,
       description,
       url,
-      inLanguage: 'es-MX',
+      inLanguage: 'es',
       license: 'https://creativecommons.org/licenses/by/4.0/',
       isAccessibleForFree: true,
       spatialCoverage: { '@type': 'Place', name: 'México' },
