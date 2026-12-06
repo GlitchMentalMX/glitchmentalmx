@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup · Barra lanzadora IA sin letra chiquita</title>
+<style>
+:root{
+  --font-display:Georgia,serif;--font-body:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --accent:#0066ff;--bg:#fbfbfa;--bg-elevated:#fff;--bg-inset:#f2f3f5;--text:#14161c;--text-muted:#565e6d;--text-faint:#8891a0;
+  --border:#e4e6eb;--accent-soft:rgba(0,102,255,.08);--accent-line:rgba(0,102,255,.35);--up-line:#189a5a;--radius:14px;--radius-sm:8px;
+}
+[data-theme=dark]{
+  --bg:#0a0b0f;--bg-elevated:#12141a;--bg-inset:#171922;--text:#eef0f4;--text-muted:#9aa1b1;--text-faint:#6b7180;
+  --border:#23262f;--accent:#4d94ff;--accent-soft:rgba(51,128,255,.14);--accent-line:rgba(51,128,255,.4);--up-line:#34c782;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#1b1d24;color:var(--text);font-family:var(--font-body)}
+a{color:inherit;text-decoration:none}
+.toolbar{position:sticky;top:0;z-index:10;display:flex;gap:12px;align-items:center;padding:10px 20px;background:#000;color:#cbd;font:12px var(--font-mono)}
+.toolbar button{font:inherit;padding:5px 10px;border:1px solid #445;background:#111;color:#cbd;border-radius:4px;cursor:pointer}
+.stage{padding:28px 20px 60px;display:flex;flex-direction:column;gap:36px;align-items:center}
+.label{font:12px var(--font-mono);color:#9ab;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.label b{color:#6f9;font-weight:700}
+.frame{background:var(--bg);color:var(--text);container-type:inline-size;border-radius:6px;overflow:hidden;border:1px solid #333}
+.frame.desktop{width:1180px}
+.frame.mobile{width:390px}
+.stage section{flex:none}
+.fit{transform-origin:top left}
+.page{padding:28px 24px 32px}
+.hero h1{font-family:var(--font-display);font-size:2.3rem;line-height:1.1;margin:8px 0 10px}
+.hero h1 span{color:var(--accent)}
+.eyebrow{font:.7rem var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);margin:0}
+.dek{color:var(--text-muted);max-width:60ch;margin:0 0 22px;line-height:1.5}
+.feat{margin-top:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-elevated);overflow:hidden;display:grid;grid-template-columns:1.2fr 1fr}
+.feat .ph{min-height:220px;background:linear-gradient(135deg,#243 0,#124 60%,#325 100%);opacity:.8}
+.feat .tx{padding:22px}.feat h3{font-family:var(--font-display);font-size:1.5rem;margin:6px 0 8px}
+.feat p{color:var(--text-muted);margin:0;font-size:.9rem}
+
+/* ================= BARRA LANZADORA (el componente) ================= */
+.launcher{
+  display:flex;align-items:center;gap:18px;
+  padding:9px 16px 9px 14px;
+  border:1px solid var(--accent);               /* 1px sólido, no el 35% del banner viejo */
+  border-radius:var(--radius-sm);
+  background:linear-gradient(0deg,var(--accent-soft),var(--accent-soft)),var(--bg-inset);
+}
+.l-id{display:flex;align-items:center;gap:10px;flex:0 0 auto;min-width:0}
+.l-icon{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.l-dot{position:absolute;right:-1px;bottom:-1px;width:9px;height:9px;border-radius:999px;background:var(--up-line);border:2px solid var(--bg-inset)}
+.l-title{font-weight:700;font-size:.95rem;white-space:nowrap}
+.l-chips{list-style:none;margin:0;padding:0;flex:1;display:flex;gap:8px;justify-content:center;min-width:0}
+.l-chips a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid var(--accent-line);border-radius:4px;background:var(--bg);
+  font:.72rem var(--font-mono);letter-spacing:.03em;text-transform:uppercase;color:var(--accent);white-space:nowrap;transition:background .12s,border-color .12s}
+.l-chips a:hover,.l-chips a:focus-visible{border-color:var(--accent);background:var(--accent-soft);outline:none}
+.l-chips a:active{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.l-more{flex:0 0 auto;font:700 .78rem var(--font-mono);color:var(--accent);white-space:nowrap}
+.l-more:hover{text-decoration:underline}
+.l-more .full{display:inline}.l-more .short{display:none}
+
+/* ---- móvil: 2 filas, ~80px, chips en carrusel con fade ---- */
+@container (max-width:700px){
+  .page{padding:18px 16px 22px}
+  .hero h1{font-size:1.7rem}
+  .feat{grid-template-columns:1fr}.feat .ph{min-height:130px}
+  .launcher{display:grid;grid-template-columns:1fr auto;grid-template-areas:"id more" "chips chips";
+    gap:6px 12px;padding:6px 0 6px 12px;align-items:center}
+  .l-id{grid-area:id}
+  .l-more{grid-area:more;padding:4px 12px 4px 4px}
+  .l-more .full{display:none}.l-more .short{display:inline}
+  .l-icon{width:26px;height:26px}.l-icon svg{width:16px;height:16px}
+  .l-dot{width:8px;height:8px}
+  .l-title{font-size:.88rem}
+  .l-chips{grid-area:chips;justify-content:flex-start;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;
+    padding-right:28px;scroll-padding-left:0;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+  .l-chips::-webkit-scrollbar{display:none}
+  .l-chips li{flex:0 0 auto;scroll-snap-align:start}
+  .l-chips a{min-height:34px}
+}
+/* ================================================================ */
+.measure{font:11px var(--font-mono);color:#6f9;margin-top:8px}
+.note{max-width:1180px;width:100%;color:#9ab;font:13px/1.55 var(--font-body)}
+.note li{margin:3px 0}
+.panelcard{margin-top:22px;padding:18px;border:1.5px solid var(--accent);border-radius:var(--radius-sm);background:var(--accent-soft)}
+.panelcard h4{margin:0 0 4px;font-size:1rem}.panelcard p{margin:0 0 10px;color:var(--text-muted);font-size:.85rem}
+.panelcard ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}
+.panelcard a{padding:7px 12px;border:1px solid var(--accent-line);border-radius:4px;background:var(--bg);font:.72rem var(--font-mono);text-transform:uppercase;color:var(--accent)}
+.panelcard a:hover{background:var(--accent-soft);border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <span>MOCKUP · no está en el sitio</span>
+  <button id="theme">Tema: oscuro (clic para cambiar)</button>
+</div>
+
+<div class="stage">
+  <div class="note">
+    <ul>
+      <li>Ambas barras salen del <b>mismo arreglo</b> <code>SUBSECCIONES</code> (en el script de esta página). La tarjeta “Panel de Señales” de abajo, que ya existe, usa el mismo arreglo: al agregar una subsección aparece en los dos sitios.</li>
+      <li>Cero animación, cero rotación. El punto verde es estático (en el sitio real, el de la tarjeta de abajo pulsa; aquí no, para no atraer la vista).</li>
+      <li>Prueba el carrusel móvil arrastrando los chips.</li>
+    </ul>
+  </div>
+
+  <section>
+    <p class="label">Escritorio · <b>una sola fila</b></p>
+    <div class="frame desktop"><div class="page">
+      <div class="hero"><p class="eyebrow">Publicación independiente · IA, tecnología y cultura digital</p>
+        <h1>Entender la tecnología<br><span>que nos está reescribiendo.</span></h1>
+        <p class="dek">Análisis crítico, sin hype ni relaciones públicas disfrazadas de periodismo.</p></div>
+      <div data-launcher></div>
+      <div class="feat"><div class="ph"></div><div class="tx"><p class="eyebrow">Destacado</p><h3>Titular del featured post</h3><p>Aquí va la fotografía y el titular. La barra queda arriba sin competir.</p></div></div>
+      <div class="measure" data-measure></div>
+      <div class="panelcard" data-panelcard></div>
+    </div></div>
+  </section>
+
+  <section>
+    <p class="label">Móvil · 390 px · <b>~80 px de alto</b></p>
+    <div class="frame mobile"><div class="page">
+      <div class="hero"><p class="eyebrow">Publicación independiente</p>
+        <h1>Entender la tecnología <span>que nos está reescribiendo.</span></h1></div>
+      <div data-launcher></div>
+      <div class="feat"><div class="ph"></div><div class="tx"><p class="eyebrow">Destacado</p><h3>Titular del featured post</h3></div></div>
+      <div class="measure" data-measure></div>
+    </div></div>
+  </section>
+</div>
+
+<script>
+// Fuente única (en el sitio: src/data/ia-sin-letra-chiquita.ts, importada por la tarjeta y por la barra)
+const SUBSECCIONES=[
+  {label:'Precios',href:'/precios-ia/'},
+  {label:'Privacidad',href:'/quien-entrena-con-tus-datos/'},
+  {label:'Pruebas gratis',href:'/prueba-gratis-sin-tarjeta/'},
+  {label:'Descuentos',href:'/codigos-descuento-ia/'},
+  {label:'Estudiantes',href:'/descuentos-para-estudiantes-ia/'},
+];
+const INDICE='/ia-sin-letra-chiquita/';
+const shield='<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const chips=SUBSECCIONES.map(s=>`<li><a href="${s.href}" onclick="return false">${s.label}</a></li>`).join('');
+document.querySelectorAll('[data-launcher]').forEach(el=>{
+  el.outerHTML=`<nav class="launcher" aria-label="IA sin letra chiquita">
+    <a class="l-id" href="${INDICE}" onclick="return false"><span class="l-icon">${shield}<span class="l-dot" aria-hidden="true"></span></span><span class="l-title">IA sin letra chiquita</span></a>
+    <ul class="l-chips">${chips}</ul>
+    <a class="l-more" href="${INDICE}" onclick="return false"><span class="full">Ver comparación ›</span><span class="short">Explorar ›</span></a></nav>`;
+});
+document.querySelectorAll('[data-panelcard]').forEach(el=>{
+  el.innerHTML=`<h4>IA sin letra chiquita <small style="color:var(--text-faint);font-weight:400">· tarjeta existente del Panel de Señales (mismo arreglo)</small></h4><ul>${chips}</ul>`;
+});
+function measure(){document.querySelectorAll('.frame').forEach(f=>{const l=f.querySelector('.launcher');f.querySelector('[data-measure]').textContent='Alto de la barra: '+l.offsetHeight+' px'})}
+function fit(){const sec=document.querySelector('.frame.desktop').parentElement,f=document.querySelector('.frame.desktop');const k=Math.min(1,(innerWidth-40)/1180);f.style.zoom=k;}
+fit();measure();addEventListener('resize',()=>{fit();measure()});
+document.getElementById('theme').onclick=e=>{const d=document.documentElement;const n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;e.target.textContent='Tema: '+(n==='dark'?'oscuro':'claro')+' (clic para cambiar)'};
+</script>
+</body>
+</html>
