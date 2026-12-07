@@ -2,7 +2,7 @@
 title: 'Fotos familiares editadas con IA: la foto de Navidad que nadie tomó'
 slug: fotos-familiares-editadas-ia
 category: Cultura Digital
-pubDate: 2026-12-07T11:43
+pubDate: 2026-12-07T12:16
 updatedDate: ''
 description: Alguien parpadeó en la foto y el teléfono lo arregló. Qué hace la IA con tus fotos familiares y qué se pierde.
 heroImage: /images/uploads/fotos-editadas.webp
@@ -58,7 +58,7 @@ Pero hay un matiz. **Estas reglas están pensadas para lo que se publica y circu
 
 En México, **84.6% de las personas de 6 años y más usaron teléfono celular en 2025**, según la [ENDUTIH del INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25.pdf), la encuesta nacional sobre el uso de tecnologías en los hogares. El álbum familiar ya no está en una caja de zapatos: vive en el teléfono y se reparte por el grupo de WhatsApp de la familia, junto a los memes y el [resumen anual de Spotify](/articulos/spotify-wrapped-algoritmo-datos/).
 
-Vale la pena mirar con otros ojos la foto de la posada, la de la cena del 24, la de la rosca de Reyes en Monterrey o la del roscón en Madrid. **La abuela que parpadeó, el primo de malas y el desorden de la mesa no eran errores: eran la prueba.** Un álbum perfecto les hereda a los nietos la familia como quiso verse, no la familia que fue.
+Vale la pena mirar con otros ojos la foto de la posada, la de la cena del 24, la de la rosca de Reyes en CDMX o la del roscón en Madrid. **La abuela que parpadeó, el primo de malas y el desorden de la mesa no eran errores: eran la prueba.** Un álbum perfecto les hereda a los nietos la familia como quiso verse, no la familia que fue.
 
 Y luego está la silla vacía. Diciembre también es el mes en que se nota quién ya no está, como vimos en [la soledad navideña y la IA](/articulos/soledad-navidena-inteligencia-artificial/). **Ninguna herramienta debería rellenar ese hueco**, porque ese hueco también es parte de la familia que somos.
 
