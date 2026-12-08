@@ -507,6 +507,13 @@ const listRows = panelRows.filter((r) => !r.featured);
     padding: 64px 24px 40px;
     max-width: 760px;
   }
+  /* Escritorio: ~12-15% menos aire vertical fuera del bloque tipográfico
+     (arriba del eyebrow, bajo el dek, arriba del destacado). Interior del
+     Hero, tablet y móvil quedan intactos. (El destacado se ajusta junto a
+     su regla base, más abajo.) */
+  @media (min-width: 1024px) {
+    .hero { padding-top: 56px; padding-bottom: 34px; }
+  }
   .hero h1 {
     /* Máximo bajado de 3.4rem a 3.1rem: a 3.4rem, la segunda línea ("que
        nos está reescribiendo.") mide más que el contenedor de 760px en
@@ -689,6 +696,7 @@ const listRows = panelRows.filter((r) => !r.featured);
   }
 
   .featured { padding: 40px 24px 56px; }
+  @media (min-width: 1024px) { .featured { padding-top: 34px; } }
 
   section.recent, section.explora, section.insights, section.novelas, section.panel-senales, section.archivo-cta {
     padding: 44px 24px;
