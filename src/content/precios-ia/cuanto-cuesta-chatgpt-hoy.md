@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánto cuesta ChatGPT hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de ChatGPT en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "ChatGPT Plus cuesta $20 USD al mes (Go, $8; Pro, desde $100). Aquí en pesos con el FIX de Banxico y qué cambia entre web y app."
 herramienta: "ChatGPT"
 herramientaId: "chatgpt"
 sitioOficial: "https://chatgpt.com/"
