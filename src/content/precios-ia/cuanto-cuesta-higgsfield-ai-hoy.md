@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Higgsfield hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Higgsfield en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Higgsfield Starter cuesta $15 USD al mes; Plus, $49; Ultra, $129. Aquí en pesos con el FIX de Banxico y qué incluye cada plan."
+metaDescription: "Higgsfield Starter cuesta $15 USD al mes (≈ {mxn} MXN al FIX de Banxico); Plus, $49; Ultra, $129. Qué incluye cada plan."
 herramienta: "Higgsfield"
 herramientaId: "higgsfield-ai"
 sitioOficial: "https://higgsfield.ai/pricing"

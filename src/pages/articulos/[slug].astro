@@ -289,7 +289,25 @@ const articleURL = new URL(`/articulos/${post.id}/`, Astro.site).toString();
 // distinto según la colección de origen, pero alimentan el mismo <Layout>.
 // ---------------------------------------------------------------------------
 const title = post.data.title;
-const description = post.data.description;
+// Fichas de precios: la <meta description> y el dek pueden llevar el precio en
+// pesos ({mxn}) calculado en build con el FIX de Banxico del día. El workflow
+// actualizar-tipo-cambio.yml commitea el FIX a diario y eso dispara el deploy,
+// así que el monto se renueva solo. Las tarjetas y listados siguen leyendo
+// `description` (sin pesos).
+const metaDescripcionTpl = (post.data as { metaDescription?: string }).metaDescription;
+const precioBaseUSD =
+  kind === 'preciosIA'
+    ? (preciosUSD as Record<string, { precioUSD?: number }>)[(post.data as any).herramientaId]?.precioUSD
+    : kind === 'preciosDigitales'
+      ? (preciosDigitalesUSD as Record<string, { precioUSD?: number }>)[(post.data as any).herramientaId]?.precioUSD
+      : undefined;
+const description =
+  metaDescripcionTpl && precioBaseUSD !== undefined
+    ? metaDescripcionTpl.replace(
+        '{mxn}',
+        `$${new Intl.NumberFormat('es-MX', { maximumFractionDigits: 0 }).format(Math.round(precioBaseUSD * tipoCambio.valor))}`,
+      )
+    : post.data.description;
 const pubDate = post.data.pubDate;
 const updatedDate = post.data.updatedDate;
 

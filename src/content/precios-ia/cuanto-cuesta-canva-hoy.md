@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Canva hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Canva en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Canva Pro cuesta US$18 al mes o US$144 al año, antes de impuestos. Aquí en pesos con el FIX de Banxico y por qué conviene el plan anual."
+metaDescription: "Canva Pro cuesta US$18 al mes (≈ {mxn} MXN al FIX de Banxico) o US$144 al año, antes de impuestos. Por qué conviene el anual."
 herramienta: "Canva"
 herramientaId: "canva"
 sitioOficial: "https://www.canva.com/pricing/"

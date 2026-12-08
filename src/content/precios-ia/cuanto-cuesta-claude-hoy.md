@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Claude hoy? Precio en pesos mexicanos actualizado"
 description: "Claude Pro cuesta $20 USD al mes, o $17 con plan anual. Aquí en pesos con el FIX de Banxico y qué cambia si pagas por web o por iOS."
+metaDescription: "Claude Pro cuesta $20 USD al mes (≈ {mxn} MXN al FIX de Banxico), o $17 USD con plan anual. Qué cambia si pagas por web o por iOS."
 herramienta: "Claude"
 herramientaId: "claude"
 sitioOficial: "https://claude.com/pricing"

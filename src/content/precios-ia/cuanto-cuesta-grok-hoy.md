@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Grok hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Grok en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "El plan Premium de Grok (antes SuperGrok) cuesta $30 USD al mes, o $300 al año. Aquí en pesos con el FIX de Banxico y los niveles Plus, Super y Ultra."
+metaDescription: "Grok Premium (antes SuperGrok) cuesta $30 USD al mes (≈ {mxn} MXN al FIX de Banxico), o $300 al año. Niveles Plus, Super y Ultra."
 herramienta: "Grok"
 herramientaId: "grok"
 sitioOficial: "https://grok.com/plans"

@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Claude Code hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Claude Code en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Claude Code viene incluido en Claude Pro: $20 USD al mes ($17 anual). Aquí en pesos con el FIX de Banxico y cuándo conviene Max o la API."
+metaDescription: "Claude Code viene incluido en Claude Pro: $20 USD al mes (≈ {mxn} MXN al FIX de Banxico). Cuándo conviene Max o la API."
 herramienta: "Claude Code"
 herramientaId: "claude-code"
 sitioOficial: "https://claude.com/pricing"

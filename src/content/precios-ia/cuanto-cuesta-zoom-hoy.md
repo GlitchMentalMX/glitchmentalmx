@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Zoom hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Zoom en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Zoom Pro cuesta $16.99 USD al mes, o $14.16 si pagas el año. Aquí en pesos con el FIX de Banxico y qué cambia frente al plan gratis de 40 minutos."
+metaDescription: "Zoom Pro cuesta $16.99 USD al mes (≈ {mxn} MXN al FIX de Banxico), o $14.16 si pagas el año. Qué cambia frente al plan gratis."
 herramienta: "Zoom"
 herramientaId: "zoom"
 sitioOficial: "https://www.zoom.com/en/pricing/"

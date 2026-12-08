@@ -200,6 +200,10 @@ const preciosIA = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // Plantilla opcional solo para la <meta description> y el dek de la ficha: {mxn}
+    // se sustituye en build por el precio en pesos (FIX de Banxico del día). Las
+    // tarjetas y listados siguen leyendo `description`, que no lleva pesos.
+    metaDescription: z.string().optional(),
     herramienta: z.string(),
     herramientaId: z.string(),
     sitioOficial: z.string().url(),
@@ -282,6 +286,10 @@ const preciosDigitales = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // Plantilla opcional solo para la <meta description> y el dek de la ficha: {mxn}
+    // se sustituye en build por el precio en pesos (FIX de Banxico del día). Las
+    // tarjetas y listados siguen leyendo `description`, que no lleva pesos.
+    metaDescription: z.string().optional(),
     herramienta: z.string(),
     herramientaId: z.string(),
     sitioOficial: z.string().url(),

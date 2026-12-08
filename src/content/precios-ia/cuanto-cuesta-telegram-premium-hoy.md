@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Telegram Premium hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Telegram Premium en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Telegram Premium cuesta $4.99 USD al mes en EE. UU. ($39.99 al año). Aquí en pesos con el FIX de Banxico y por qué el precio cambia según la tienda."
+metaDescription: "Telegram Premium cuesta $4.99 USD al mes en EE. UU. (≈ {mxn} MXN al FIX de Banxico). Por qué el precio cambia según la tienda."
 herramienta: "Telegram Premium"
 herramientaId: "telegram-premium"
 sitioOficial: "https://telegram.org/premium"

@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Suno hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Suno en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Suno Pro cuesta $10 USD al mes y Premier $30. Aquí en pesos con el FIX de Banxico, y por qué el plan gratis no incluye derechos comerciales."
+metaDescription: "Suno Pro cuesta $10 USD al mes (≈ {mxn} MXN al FIX de Banxico); Premier, $30. Por qué el plan gratis no da derechos comerciales."
 herramienta: "Suno"
 herramientaId: "suno"
 sitioOficial: "https://suno.com/pricing"

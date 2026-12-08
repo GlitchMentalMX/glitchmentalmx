@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Duolingo hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Duolingo Super en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Duolingo Super cuesta $12.99 USD al mes. Aquí en pesos con el FIX de Banxico y qué cambia con el plan anual, Max y el descuento de estudiantes."
+metaDescription: "Duolingo Super cuesta $12.99 USD al mes (≈ {mxn} MXN al FIX de Banxico). Qué cambia con el plan anual, Max y el descuento de estudiantes."
 herramienta: "Duolingo"
 herramientaId: "duolingo"
 sitioOficial: "https://www.duolingo.com/super"

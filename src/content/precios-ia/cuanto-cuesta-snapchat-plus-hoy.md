@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Snapchat+ hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Snapchat+ en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Snapchat+ cuesta $3.99 USD al mes ($39.99 al año). Aquí en pesos con el FIX de Banxico y qué incluyen Family y Platinum."
+metaDescription: "Snapchat+ cuesta $3.99 USD al mes (≈ {mxn} MXN al FIX de Banxico) o $39.99 al año. Qué incluyen Family y Platinum."
 herramienta: "Snapchat+"
 herramientaId: "snapchat-plus"
 sitioOficial: "https://accounts.snapchat.com/plus/plans"

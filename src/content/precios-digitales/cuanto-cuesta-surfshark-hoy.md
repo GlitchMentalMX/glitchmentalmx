@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta Surfshark hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de Surfshark en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "Surfshark One cuesta $18.95 USD al mes sin permanencia, no el precio promocional de 24 meses. Qué incluye cada plan y el precio en pesos con Banxico."
+metaDescription: "Surfshark One cuesta $18.95 USD al mes sin permanencia (≈ {mxn} MXN al FIX de Banxico), no el precio promo de 24 meses. Qué incluye cada plan."
 herramienta: "Surfshark"
 herramientaId: "surfshark"
 sitioOficial: "https://surfshark.com/pricing"

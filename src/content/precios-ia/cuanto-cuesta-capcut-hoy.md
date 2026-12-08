@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta CapCut hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de CapCut en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "CapCut Pro cuesta $19.99 USD al mes; Ultra, $79. Aquí en pesos con el FIX de Banxico y por qué el precio varía según región y plataforma."
+metaDescription: "CapCut Pro cuesta $19.99 USD al mes (≈ {mxn} MXN al FIX de Banxico); Ultra, $79. Por qué varía según región y plataforma."
 herramienta: "CapCut"
 herramientaId: "capcut"
 sitioOficial: "https://www.capcut.com/pricing"

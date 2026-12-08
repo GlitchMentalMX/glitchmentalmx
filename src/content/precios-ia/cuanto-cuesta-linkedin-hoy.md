@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta LinkedIn hoy? Precio en pesos mexicanos actualizado"
-description: "Precio de LinkedIn Premium en pesos mexicanos con el tipo de cambio Banxico — sin adivinar cuánto te cobra tu tarjeta."
+description: "LinkedIn Premium Career cuesta $39.99 USD al mes o $239.88 al año. Aquí en pesos con el FIX de Banxico y qué incluye frente a otros planes."
+metaDescription: "LinkedIn Premium Career cuesta $39.99 USD al mes (≈ {mxn} MXN al FIX de Banxico) o $239.88 al año. Qué incluye frente a otros planes."
 herramienta: "LinkedIn"
 herramientaId: "linkedin"
 sitioOficial: "https://premium.linkedin.com/careers/career"
