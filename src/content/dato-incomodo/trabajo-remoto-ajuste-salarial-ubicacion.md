@@ -1,0 +1,11 @@
+---
+titulo: Dato Incómodo
+resumen: El 'trabajo remoto desde cualquier lugar del mundo' rara vez incluye ajuste de sueldo cuando te mudas a un lugar más caro.
+imagen: /images/dato-incomodo/trabajo-remoto.png
+imagenAlt: GlitchMan frente a una factura de renta gigante mientras su sueldo apenas alcanza para cubrir el costo de vida.
+date: 2026-12-08T11:50
+draft: true
+categoria: ''
+slug: trabajo-remoto-ajuste-salarial-ubicacion
+keywords: []
+---
