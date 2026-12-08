@@ -2,12 +2,12 @@
 title: 'Fotos familiares editadas con IA: la foto de Navidad que nadie tomó'
 slug: fotos-familiares-editadas-ia
 category: Cultura Digital
-pubDate: 2026-12-07T12:16
+pubDate: 2026-12-08T06:18
 updatedDate: ''
 description: Alguien parpadeó en la foto y el teléfono lo arregló. Qué hace la IA con tus fotos familiares y qué se pierde.
 heroImage: /images/uploads/fotos-editadas.webp
 heroImageAlt: Mujer revisa una foto familiar navideña editada con inteligencia artificial en su smartphone junto al árbol de Navidad
-draft: true
+draft: false
 ---
 
 Las fotos familiares de diciembre tienen su ritual: la posada, la cena del 24, el brindis de Año Nuevo, la rosca de Reyes. Alguien parpadea y el teléfono lo arregla con un toque. **La IA ya no solo guarda el momento: puede fabricarlo.**
