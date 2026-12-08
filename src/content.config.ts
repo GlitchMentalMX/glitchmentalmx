@@ -31,6 +31,9 @@ const posts = defineCollection({
     heroImage: z.string(),
     heroImageAlt: z.string(),
     draft: z.boolean().default(false),
+    // true = el artículo sigue publicado (URL, archivo, categorías, buscador, RSS)
+    // pero no ocupa el destacado ni los "recientes" del home.
+    ocultarEnHome: z.boolean().default(false),
     // Impacto y Negocios — sección B2B. Estos campos NO se editan en Sveltia
     // (ahí son widgets ocultos que solo preservan el valor): se redactan en
     // la revisión periódica (skill revision-impacto). Un artículo con

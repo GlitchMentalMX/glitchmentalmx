@@ -8,6 +8,7 @@ description: Un puesto es un paquete de tareas. Cómo medir cuáles puede hacer 
 heroImage: /images/uploads/reemplazado-por-ia.webp
 heroImageAlt: '¿Mi trabajo será reemplazado por IA?: mujer con gafete mira en una pantalla un 68% de su puesto automatizable'
 draft: false
+ocultarEnHome: true
 ---
 
 Probablemente tu puesto no desaparezca, pero sí cambiarán varias de tus tareas. Un trabajo es un paquete de tareas y la IA no las toca todas por igual: a unas ya las asiste, a otras casi no. Para saber cuánto te afecta, lista lo que haces en una semana, separa lo repetitivo de lo que exige criterio y revisa los datos por ocupación. Si quieres un resultado en segundos, usa la [calculadora gratis de riesgo de reemplazo por IA](/calculadora-de-riesgo-de-reemplazo-por-ia/).

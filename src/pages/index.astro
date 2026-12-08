@@ -49,8 +49,11 @@ const impactoBanda = [...impactoPosts.filter(esLatam), ...impactoPosts.filter((p
 // Sin piezas publicadas, la card no se pinta. La imagen es fija (emblema).
 const labPiezas = await cargarLaboratorio();
 
-const [featured] = allPosts;
-const recentThree = allPosts.slice(1, 4);
+// Los artículos con ocultarEnHome no entran al destacado ni a los recientes,
+// pero sí cuentan en allPosts (archivo y total).
+const postsHome = allPosts.filter((p) => !p.data.ocultarEnHome);
+const [featured] = postsHome;
+const recentThree = postsHome.slice(1, 4);
 
 const series = (await getCollection('editorialCollections', ({ data }) => data.kind === 'series')).sort(
   (a, b) => a.data.order - b.data.order
