@@ -63,7 +63,7 @@ const nombresMin = (fs: typeof porValor) => fs.map((f) => f.nombre.es.replace(/ 
 const masExpuestas = nombresMin(porValor.slice(0, 4)).join(', ');
 const menosExpuestas = nombresMin(porValor.slice(-3).reverse()).join(', ');
 
-const faqs = [
+const faqs: { q: string; a: string; enlace?: { href: string; texto: string } }[] = [
   {
     q: '¿Qué tan confiable es esta calculadora de riesgo de IA?',
     a: 'Es un diagnóstico orientativo, no una encuesta estadística. La cifra de tu área sale del Índice de Exposición Laboral a la IA de glitchMentalMX cuando tu área ya está en él; si no, es una estimación basada en tendencias documentadas por Frey & Osborne (Oxford), McKinsey Global Institute y el Foro Económico Mundial. Después se ajusta por tu región, estudios y experiencia. No sustituye un estudio de tu puesto específico, pero te da una lectura honesta de hacia dónde va tu sector.',
@@ -71,6 +71,11 @@ const faqs = [
   {
     q: '¿Qué trabajos son más vulnerables a la inteligencia artificial?',
     a: `Los más expuestos hoy son los trabajos hechos sobre texto, datos y atención a distancia. En el Índice de Exposición Laboral a la IA, las ocupaciones con mayor exposición son ${masExpuestas}. Las menos expuestas exigen presencia física, juicio situacional o vínculo humano directo: ${menosExpuestas}. Exposición no significa sustitución: mide cuánto del trabajo puede asistir o ejecutar la IA, no cuántos empleos desaparecen.`,
+  },
+  {
+    q: '¿Mi trabajo será reemplazado por IA?',
+    a: 'Probablemente tu puesto no desaparezca, pero sí cambiarán varias de tus tareas. Un trabajo es un paquete de tareas y la IA no las toca todas por igual. Esta calculadora te da una primera lectura; para completarla, lista tus tareas de una semana normal y revisa cuáles son repetitivas, siguen reglas claras o trabajan sobre texto.',
+    enlace: { href: '/articulos/trabajo-reemplazado-por-ia/', texto: 'Cómo saber si tu trabajo será reemplazado por IA, paso a paso' },
   },
   {
     q: '¿Qué hago si mi resultado de exposición es alto o muy alto?',
@@ -412,7 +417,7 @@ const faqSchema = {
       {faqs.map((f) => (
         <details class="faq-item">
           <summary>{f.q}</summary>
-          <p>{f.a}</p>
+          <p>{f.a}{f.enlace && <> <a href={f.enlace.href}>{f.enlace.texto}</a>.</>}</p>
         </details>
       ))}
     </div>

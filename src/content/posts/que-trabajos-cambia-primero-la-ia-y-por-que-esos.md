@@ -46,3 +46,5 @@ El [Foro Económico Mundial](https://www.weforum.org/) proyectó en su informe d
 ## Lo que esto significa para quienes trabajan hoy
 
 El patrón actual sugiere que **la capacidad de trabajar con IA —y de hacer las cosas que la IA todavía hace mal— se convierte en el diferenciador central**. Los trabajos que sobreviven mejor no son los que evitan la IA, sino los que la integran para producir más, y añaden encima capas de juicio, contexto y responsabilidad que los modelos no pueden asumir solos. El trabajo no desaparece, pero se reorganiza alrededor de lo que las máquinas aún no pueden hacer bien.
+
+Para aplicar esto a tu propio puesto, aquí está [cómo saber si tu trabajo será reemplazado por IA](/articulos/trabajo-reemplazado-por-ia/).

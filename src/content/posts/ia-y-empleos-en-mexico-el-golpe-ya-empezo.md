@@ -42,3 +42,5 @@ La OIT proyecta que la IA generativa podría transformar hasta el 38% de los emp
 **El mercado laboral mexicano de 2026 no está en colapso por la IA. Está en transición.** La diferencia entre una transición manejable y una crisis depende de quién tiene acceso a la reconversión — y en un país donde más de la mitad de los trabajadores están en la informalidad, esa pregunta no tiene una respuesta tranquilizadora todavía.
 
 Si quieres ver qué partes de tu profesión están más expuestas, consulta el [Índice de Exposición Laboral a la IA](/indice-exposicion-laboral-ia/), que incluye contexto de México, o estima tu caso con la [Calculadora de Riesgo](/calculadora-de-riesgo-de-reemplazo-por-ia/).
+
+Y si te preguntas qué hacer con esos números en tu caso, aquí está [cómo saber si tu trabajo será reemplazado por IA](/articulos/trabajo-reemplazado-por-ia/).
