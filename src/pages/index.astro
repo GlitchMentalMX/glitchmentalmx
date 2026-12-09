@@ -84,6 +84,7 @@ const HOME_BLOQUES = {
   iaEnPanel: false,    // fila destacada de IA sin letra chiquita dentro del Panel de Señales (ya está en el launcher de arriba)
   juego: false,        // banner de Pulsa para Empeorar
   archivoTotal: false, // banda "Archivo Total" (el footer ya enlaza /archivo/)
+  impacto: false,      // banda "Impacto y Negocios" (es una lente sobre artículos existentes; sigue en menú y footer)
 };
 
 // Las 3 novelas más recientes (books.ts ya viene ordenado de más reciente a
@@ -206,6 +207,18 @@ const iconSvg: Record<PanelRow['icon'], string> = {
 // Panel maestro: la herramienta destacada va aparte, arriba; el resto, en la lista.
 const masterRow = panelRows.find((r) => r.featured);
 const listRows = panelRows.filter((r) => !r.featured);
+// En el home solo van cuatro herramientas bandera, en este orden; el resto vive
+// en el landing /herramientas/ ("Ver todas las herramientas"). Para cambiar la
+// selección basta editar esta lista de rutas.
+const PANEL_HOME_HREFS = [
+  '/que-ia-me-conviene/',
+  '/calculadora-de-riesgo-de-reemplazo-por-ia/',
+  '/indice-exposicion-laboral-ia/',
+  '/detox-de-ia/',
+];
+const homeRows = PANEL_HOME_HREFS
+  .map((href) => listRows.find((r) => r.href === href))
+  .filter((r): r is PanelRow => Boolean(r));
 
 ---
 
@@ -349,33 +362,7 @@ const listRows = panelRows.filter((r) => !r.featured);
     </section>
   )}
 
-  <section class="novelas container">
-    <div class="section-head novelas-head">
-      <div>
-        <h2>Además de análisis, ficción</h2>
-        <p class="section-sub">Tecnothriller de credibilidad periodística — investigación real, convertida en novela.</p>
-      </div>
-      <a href="/novelas/" class="link-accent">Ver catálogo completo →</a>
-    </div>
-    <div class="novelas-grid" role="region" aria-label="Novelas más recientes" tabindex="0">
-      {novelasPublicadas.map((n) => (
-        <article class="novela-card">
-          <a href={`/novelas/${n.id}/`} class="novela-cover-link" tabindex="-1" aria-hidden="true">
-            <img src={n.cover} alt={`Portada de la novela ${n.title}`} loading="lazy" width="400" height="640" />
-          </a>
-          <div class="novela-body">
-            <div class="novela-title-row">
-              <h3><a href={`/novelas/${n.id}/`}>{n.title}</a></h3>
-            </div>
-            <p>{n.homeDesc ?? n.desc}</p>
-            <BookActions book={n} block />
-          </div>
-        </article>
-      ))}
-    </div>
-  </section>
-
-  {impactoBanda.length >= 2 && (
+  {HOME_BLOQUES.impacto && impactoBanda.length >= 2 && (
     <section class="impacto-band container" aria-labelledby="impacto-h">
       <div class="panel-row featured panel-master impacto-row">
         <span class="row-icon">
@@ -430,7 +417,7 @@ const listRows = panelRows.filter((r) => !r.featured);
       </div>
       <div class="panel-sysinfo" aria-hidden="true">
         <p class="sys-line sys-proto">glitchmental://sistema</p>
-        <p class="sys-line sys-count"><span class="sys-dot"></span>{HOME_BLOQUES.iaEnPanel ? panelRows.length : listRows.length} módulos</p>
+        <p class="sys-line sys-count"><span class="sys-dot"></span>{homeRows.length + (HOME_BLOQUES.iaEnPanel && masterRow ? 1 : 0)} módulos</p>
         <p class="sys-line">Datos · Análisis · Contexto</p>
       </div>
     </div>
@@ -463,7 +450,7 @@ const listRows = panelRows.filter((r) => !r.featured);
     )}
 
     <div class="panel-list">
-      {listRows.map((row) => (
+      {homeRows.map((row) => (
         <a href={row.href} class="panel-row">
           <span class="row-icon">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" set:html={iconSvg[row.icon]} />
@@ -480,6 +467,7 @@ const listRows = panelRows.filter((r) => !r.featured);
         </a>
       ))}
     </div>
+    <p class="panel-all"><a href="/herramientas/" class="link-accent">Ver todas las herramientas →</a></p>
   </section>
 
   {latestDato && (
@@ -510,6 +498,32 @@ const listRows = panelRows.filter((r) => !r.featured);
     </div>
   </section>
   )}
+
+  <section class="novelas container">
+    <div class="section-head novelas-head">
+      <div>
+        <h2>Además de análisis, ficción</h2>
+        <p class="section-sub">Tecnothriller de credibilidad periodística — investigación real, convertida en novela.</p>
+      </div>
+      <a href="/novelas/" class="link-accent">Ver catálogo completo →</a>
+    </div>
+    <div class="novelas-grid" role="region" aria-label="Novelas más recientes" tabindex="0">
+      {novelasPublicadas.map((n) => (
+        <article class="novela-card">
+          <a href={`/novelas/${n.id}/`} class="novela-cover-link" tabindex="-1" aria-hidden="true">
+            <img src={n.cover} alt={`Portada de la novela ${n.title}`} loading="lazy" width="400" height="640" />
+          </a>
+          <div class="novela-body">
+            <div class="novela-title-row">
+              <h3><a href={`/novelas/${n.id}/`}>{n.title}</a></h3>
+            </div>
+            <p>{n.homeDesc ?? n.desc}</p>
+            <BookActions book={n} block />
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
 
   {HOME_BLOQUES.archivoTotal && (
   <section class="archivo-cta container">
@@ -1119,6 +1133,7 @@ const listRows = panelRows.filter((r) => !r.featured);
     animation: signalPulse 1.8s ease-in-out infinite;
   }
 
+  .panel-all { margin: 16px 0 0; font-size: 0.92rem; }
   .panel-list {
     border: 1px solid var(--border);
     border-radius: var(--radius);
