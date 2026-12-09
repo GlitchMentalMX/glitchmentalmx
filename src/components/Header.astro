@@ -21,6 +21,7 @@ const nav = [
       { href: '/laboratorio/', label: 'Laboratorio' },
       { href: '/impacto-y-negocios/', label: 'Impacto y Negocios' },
       { href: '/insights-visuales/', label: 'Insights Visuales' },
+      { href: '/novelas/', label: 'Novelas' },
       { href: '/dato-incomodo/', label: 'Dato Incómodo' },
       { href: '/juego/', label: 'Pulsa para Empeorar (juego)' },
     ],
@@ -58,7 +59,7 @@ const nav = [
   },
   {
     href: '/herramientas/',
-    label: 'Tools',
+    label: 'Herramientas',
     children: [
       { href: '/calculadora-de-riesgo-de-reemplazo-por-ia/', label: 'Calculadora de Riesgo IA' },
       { href: '/indice-exposicion-laboral-ia/', label: 'Exposición laboral IA' },
@@ -70,7 +71,6 @@ const nav = [
     ],
   },
   { href: '/indice-glitchmentalmx/', label: 'Índice' },
-  { href: '/novelas/', label: 'Novelas' },
   {
     href: '/servicios/',
     label: 'Servicios',
@@ -125,13 +125,10 @@ const current = Astro.url.pathname;
     </nav>
 
     <div class="actions">
-      <a href="/buscar/" class="icon-btn" aria-label="Buscar en el sitio">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      </a>
+      <a href="/suscribete/" class="btn btn-primary subscribe-btn" data-subscribe-link>Suscríbete</a>
       <div class="share-wrap">
         <button id="share-toggle" class="share-btn" type="button" aria-label="Compartir esta página" aria-haspopup="menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><circle cx="6" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6" r="2.6" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="18" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.8l6.9-3.6M8.3 13.2l6.9 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <span class="share-label">Compartir</span>
         </button>
         <div id="share-menu" class="share-menu" role="menu" hidden>
           <a role="menuitem" data-net="whatsapp" target="_blank" rel="noopener" href="#">WhatsApp</a>
@@ -141,11 +138,13 @@ const current = Astro.url.pathname;
           <button role="menuitem" data-net="copy" type="button"><span>Copiar enlace</span></button>
         </div>
       </div>
+      <a href="/buscar/" class="icon-btn search-link" aria-label="Buscar en el sitio">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
       <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema claro/oscuro" type="button">
         <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
       </button>
-      <a href="/suscribete/" class="btn btn-primary subscribe-btn" data-subscribe-link>Suscríbete</a>
       <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       </button>
@@ -321,15 +320,15 @@ const current = Astro.url.pathname;
   .subscribe-btn { padding: 0.5em 1.1em; font-size: 0.85rem; margin-left: 8px; }
 
 
-  /* Botón de compartir: aparece en todo el sitio. Por defecto es un círculo
-     azul sólido (ocupa poco: la barra ya viene justa). Con ≥1400px de
-     pantalla hay espacio para la píldora con texto "Compartir". */
+  /* Botón de compartir: aparece en todo el sitio y es SIEMPRE un círculo con
+     solo el ícono (sin texto), junto a "Suscríbete". Colores por variante:
+     por defecto, círculo azul sólido; con ≥1400px, círculo suave con borde y
+     ícono en acento (se rellena al pasar el cursor). */
   .share-wrap { position: relative; }
   .share-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 7px;
     width: 38px;
     height: 38px;
     padding: 0;
@@ -337,25 +336,21 @@ const current = Astro.url.pathname;
     border: 1.5px solid var(--accent);
     background: var(--accent-fill);
     color: #fff;
-    font: inherit;
-    font-size: 0.85rem;
-    font-weight: 600;
     cursor: pointer;
     transition: background-color .15s ease, color .15s ease, transform .15s ease;
   }
   .share-btn:hover { transform: scale(1.06); }
-  .share-label { display: none; }
+  /* La lupa y el tema cierran la barra a la derecha; las separa un poco de
+     Suscríbete + compartir. */
+  @media (min-width: 1261px) { .search-link { margin-left: 8px; } }
   @media (min-width: 1400px) {
     .share-btn {
-      width: auto;
-      padding: 0 14px 0 12px;
       background: var(--accent-soft);
       color: var(--accent);
     }
     :global([data-theme='dark']) .share-btn { color: #6ba3ff; border-color: #3380ff; }
     .share-btn:hover { transform: none; background: var(--accent-fill); color: #fff; }
     :global([data-theme='dark']) .share-btn:hover { color: #fff; border-color: var(--accent); }
-    .share-label { display: inline; }
   }
   .share-menu {
     position: absolute;
