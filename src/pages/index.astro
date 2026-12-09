@@ -478,7 +478,7 @@ const homeRows = PANEL_HOME_HREFS
           <img src={latestDato.data.imagen} alt={latestDato.data.imagenAlt} loading="lazy" width="380" height="214" />
         </span>
         <span class="promo-body">
-          <h3 class="dato-title">Dato Incómodo</h3>
+          <h3 class="dato-title">Dato Incómodo<span class="dato-arrow" aria-hidden="true"> →</span></h3>
           <p class="dato-desc">{latestDato.data.resumen}</p>
           <span class="link-accent dato-cta">Ábrelo bajo tu propio riesgo →</span>
         </span>
@@ -761,7 +761,8 @@ const homeRows = PANEL_HOME_HREFS
   }
   .promo-card:hover { border-color: var(--accent); }
   .promo-card--rev { flex-direction: row-reverse; }
-  .promo-media { display: block; flex: 0 0 312px; width: 312px; }
+  .promo-media { display: block; flex: 0 0 352px; width: 352px; }
+  .dato-arrow { display: none; }
   .promo-media img {
     display: block;
     width: 100%;
@@ -798,9 +799,11 @@ const homeRows = PANEL_HOME_HREFS
     /* Dato Incómodo solo: tarjeta apilada. Imagen 16:9 a todo el ancho (sin
        recortar el cómic) y solo el título debajo; resumen y CTA se ocultan.
        Toda la tarjeta es un enlace al landing. */
-    .promo-pair--solo .promo-card { flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 10px; }
+    .promo-pair--solo .promo-card { flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 0; overflow: hidden; }
     .promo-pair--solo .promo-media { flex: none; width: 100%; }
-    .promo-pair--solo .promo-media img { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+    .promo-pair--solo .promo-media img { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0; }
+    .promo-pair--solo .promo-body { padding: 12px 14px 14px; }
+    .promo-pair--solo .dato-arrow { display: inline; color: var(--accent); }
     .promo-pair--solo .dato-desc,
     .promo-pair--solo .dato-cta { display: none; }
     .promo-media { flex: 0 0 84px; width: 84px; }
