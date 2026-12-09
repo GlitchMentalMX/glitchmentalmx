@@ -69,6 +69,23 @@ const insights = (await getCollection('visualInsights', ({ data }) => !data.draf
 );
 const latestInsight = insights[0];
 
+// Dato Incómodo: el cómic más reciente publicado (mismo criterio que el grid de
+// /dato-incomodo/: sin borradores, por fecha descendente). Automático, como
+// Insights Visuales: al publicar un cómic nuevo, el home lo toma solo.
+const latestDato = (await getCollection('datoIncomodo', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+)[0];
+
+// Composición del home (2026-12-08). Interruptores para retirar bloques SIN
+// borrar su código, componentes ni rutas: todo sigue accesible desde el menú y
+// el footer. Para devolver un bloque al home basta poner su flag en true.
+const HOME_BLOQUES = {
+  explora: false,      // "Explora el archivo editorial" (mapa de series/colecciones)
+  iaEnPanel: false,    // fila destacada de IA sin letra chiquita dentro del Panel de Señales (ya está en el launcher de arriba)
+  juego: false,        // banner de Pulsa para Empeorar
+  archivoTotal: false, // banda "Archivo Total" (el footer ya enlaza /archivo/)
+};
+
 // Las 3 novelas más recientes (books.ts ya viene ordenado de más reciente a
 // más antigua); el resto vive en /novelas/ ("Ver catálogo completo").
 const novelasPublicadas = books.slice(0, 3);
@@ -265,6 +282,7 @@ const listRows = panelRows.filter((r) => !r.featured);
     </section>
   )}
 
+  {HOME_BLOQUES.explora && (
   <section class="explora container">
     <div class="section-head explora-head">
       <h2>Explora el archivo editorial</h2>
@@ -309,6 +327,7 @@ const listRows = panelRows.filter((r) => !r.featured);
       })}
     </div>
   </section>
+  )}
 
   {latestInsight && (
     <section class="insights container">
@@ -411,12 +430,12 @@ const listRows = panelRows.filter((r) => !r.featured);
       </div>
       <div class="panel-sysinfo" aria-hidden="true">
         <p class="sys-line sys-proto">glitchmental://sistema</p>
-        <p class="sys-line sys-count"><span class="sys-dot"></span>{panelRows.length} módulos</p>
+        <p class="sys-line sys-count"><span class="sys-dot"></span>{HOME_BLOQUES.iaEnPanel ? panelRows.length : listRows.length} módulos</p>
         <p class="sys-line">Datos · Análisis · Contexto</p>
       </div>
     </div>
 
-    {masterRow && (
+    {HOME_BLOQUES.iaEnPanel && masterRow && (
       <div class="panel-row featured panel-master">
         <span class="row-icon">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" set:html={iconSvg[masterRow.icon]} />
@@ -463,18 +482,20 @@ const listRows = panelRows.filter((r) => !r.featured);
     </div>
   </section>
 
+  {latestDato && (
   <section class="dato-incomodo container">
-    <div class="promo-pair">
+    <div class="promo-pair promo-pair--solo">
       <a href="/dato-incomodo/" class="promo-card">
         <span class="promo-media">
-          <img src="/images/dato-incomodo/home.webp" alt="Ilustración de Dato Incómodo: un personaje de espaldas frente a un escritorio lleno de dispositivos rotos y notas manchadas de tinta." loading="lazy" width="380" height="214" />
+          <img src={latestDato.data.imagen} alt={latestDato.data.imagenAlt} loading="lazy" width="380" height="214" />
         </span>
         <span class="promo-body">
           <h3 class="dato-title">Dato Incómodo</h3>
-          <p class="dato-desc">Lo que no te conviene saber… publicado de todas formas.</p>
+          <p class="dato-desc">{latestDato.data.resumen}</p>
           <span class="link-accent dato-cta">Ábrelo bajo tu propio riesgo →</span>
         </span>
       </a>
+      {HOME_BLOQUES.juego && (
       <a href="/juego/" class="promo-card promo-card--rev">
         <span class="promo-media">
           <img src="/juego/card-home.webp" alt="Pulsa para Empeorar, el videojuego de glitchMentalMX: cinco personajes en una sala de espera con una máquina de cookies y un asistente robot." loading="lazy" width="960" height="436" />
@@ -485,9 +506,12 @@ const listRows = panelRows.filter((r) => !r.featured);
           <span class="link-accent dato-cta">Juega bajo tu propio riesgo →</span>
         </span>
       </a>
+      )}
     </div>
   </section>
+  )}
 
+  {HOME_BLOQUES.archivoTotal && (
   <section class="archivo-cta container">
     <a href="/archivo/" class="archivo-band">
       <span class="archivo-num-group">
@@ -500,6 +524,7 @@ const listRows = panelRows.filter((r) => !r.featured);
       </span>
     </a>
   </section>
+  )}
 </Layout>
 
 <style>
@@ -756,6 +781,7 @@ const listRows = panelRows.filter((r) => !r.featured);
       padding: 12px;
       scroll-snap-align: start;
     }
+    .promo-pair--solo .promo-card { flex-basis: 100%; }
     .promo-media { flex: 0 0 84px; width: 84px; }
     .promo-media img { width: 84px; height: 84px; aspect-ratio: 1 / 1; border-radius: 6px; }
     .promo-body { gap: 4px; }
