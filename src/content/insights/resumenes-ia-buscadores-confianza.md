@@ -4,8 +4,8 @@ resumen: 53% de los estadounidenses que han visto resúmenes de IA en búsquedas
 imagen: /images/dato-incomodo/confiar-mas-menos.webp
 imagenAlt: 'Confiar más o menos: mujer con gesto dudoso clava un termómetro en un pollo asado junto a una tablet con resumen de IA'
 enlace: ''
-date: 2026-12-08T12:19
-draft: true
+date: 2026-12-09T05:59
+draft: false
 categoria: Tendencias Digitales
 punchline: Confiar “más o menos” también cambia lo que haces.
 fuente: Pew Research Center, Americans have mixed feelings about AI summaries in search results, 2025.
