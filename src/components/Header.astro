@@ -342,7 +342,17 @@ const current = Astro.url.pathname;
   .share-btn:hover { transform: scale(1.06); }
   /* La lupa y el tema cierran la barra a la derecha; las separa un poco de
      Suscríbete + compartir. */
-  @media (min-width: 1261px) { .search-link { margin-left: 8px; } }
+  /* Ritmo del escritorio. Grupo derecho (Suscríbete, compartir, lupa, tema):
+     8px exactos entre todos. Logo, enlaces y grupo derecho comparten una sola
+     medida (--nav-gap) que crece con el ancho de pantalla de 26px (donde apenas
+     cabe el menú, 1261px) a 36px (desde ~1368px, cuando el contenedor deja de
+     crecer), así no queda un hueco grande entre el último enlace y los botones. */
+  @media (min-width: 1261px) {
+    .bar { --nav-gap: clamp(26px, calc(26px + (100vw - 1261px) * 0.093), 36px); gap: var(--nav-gap); }
+    .primary-nav > ul { gap: var(--nav-gap); }
+    .actions { gap: 8px; }
+    .subscribe-btn { margin-left: 0; }
+  }
   @media (min-width: 1400px) {
     .share-btn {
       background: var(--accent-soft);
