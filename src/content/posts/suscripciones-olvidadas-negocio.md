@@ -45,7 +45,7 @@ Diciembre junta todo lo que hace funcionar ese mecanismo. Llegan las promociones
 
 No encontramos una cifra pública confiable de cuántas pruebas gratis se vuelven cobro en diciembre, así que no vamos a inventarla. Lo que sí se ve es un patrón de calendario: entre posadas, regalos y aguinaldo, **un cargo chico se pierde con los grandes** con más facilidad que en cualquier otro mes.
 
-## Quién paga, quién gana y qué nadie está midiendo
+## Quién paga, quién gana y qué nadie mide
 
 Pagas tú, por servicios que ya no usas. El estudio de gimnasios da una idea del tamaño: para quienes empezaron con mensualidad, el sobrecosto promedio fue de 614 dólares por cada periodo de membresía, comparado con pagar por visita. Lo que no existe es **una cifra pública de cuánto dinero se cobra en total por suscripciones olvidadas**, ni en México ni en el mundo. No vamos a estimarla.
 
