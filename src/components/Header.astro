@@ -15,7 +15,10 @@ const nav = [
   {
     href: '/categoria/',
     label: 'Leer',
-    children: categories.map((c) => ({ href: `/categoria/${c.slug}/`, label: c.name })),
+    children: [
+      ...categories.map((c) => ({ href: `/categoria/${c.slug}/`, label: c.name })),
+      { href: '/archivo/', label: 'Archivo completo' },
+    ],
     groupLabel: 'Otros formatos',
     groupChildren: [
       { href: '/laboratorio/', label: 'Laboratorio' },
