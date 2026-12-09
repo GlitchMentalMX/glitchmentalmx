@@ -9,6 +9,7 @@
 //
 // Rutas:
 //   POST    /collect  -> recibe un hit del beacon, lo guarda en D1
+//                        (los latidos pueden traer `clicks`: ver recordClicks)
 //   GET     /stats     -> JSON con las métricas, requiere Authorization: Bearer <STATS_TOKEN>
 //   OPTIONS *          -> preflight CORS
 //   *                  -> 404
@@ -100,6 +101,57 @@ const SOURCE_SQL = `(CASE
   WHEN traffic_source = 'directo' AND referrer_host LIKE '%glitchmental.com%' THEN 'interno'
   ELSE traffic_source END)`;
 
+// Clics por bloque (home, menú, footer, módulos de artículo). Tabla agregada
+// `clicks` (un contador por día/dispositivo/bloque/destino, SIN visitante), así
+// que cada clic cuesta como mucho 1 fila escrita y la tabla no crece con el
+// tráfico. Los bots no escriben nada. Para apagarlo sin tocar el sitio:
+// CLICKS_ENABLED = false; para dejarlo en una fracción: CLICKS_SAMPLE = 0.5.
+const CLICKS_ENABLED = true;
+const CLICKS_SAMPLE = 1; // 0..1
+const CLICKS_MAX_PER_VIEW = 8; // mismo tope que el beacon
+const CLICKS_DAILY_CAP = 3000; // clics/día; pasado esto se dejan de guardar hasta el día siguiente
+const CLICK_BLK_RE = /^(home|menu|footer|articulo)(-[a-z0-9-]{1,24})?$/;
+
+async function recordClicks(env, day, device, clicks) {
+  try {
+    if (!CLICKS_ENABLED || !Array.isArray(clicks) || clicks.length === 0) return;
+    if (CLICKS_SAMPLE < 1 && Math.random() >= CLICKS_SAMPLE) return;
+
+    // Agrupa repetidos del mismo envío para escribir una fila por (bloque, destino).
+    const grouped = new Map();
+    for (const c of clicks.slice(0, CLICKS_MAX_PER_VIEW)) {
+      if (!Array.isArray(c) || typeof c[0] !== 'string' || typeof c[1] !== 'string') continue;
+      const blk = c[0].slice(0, 40);
+      const target = c[1].slice(0, 150);
+      if (!CLICK_BLK_RE.test(blk)) continue;
+      if (!(target.startsWith('/') || target.startsWith('ext:'))) continue;
+      const key = blk + '\u0000' + target;
+      grouped.set(key, (grouped.get(key) || 0) + 1);
+    }
+    if (grouped.size === 0) return;
+
+    // Freno diario: solo se evalúa cuando hay clics que guardar (pocos), y
+    // lee las filas de HOY (decenas), no la tabla completa.
+    const today = await env.DB.prepare('SELECT COALESCE(SUM(n), 0) AS n FROM clicks WHERE day = ?').bind(day).first();
+    if ((today && today.n) >= CLICKS_DAILY_CAP) return;
+
+    const dev = device === 'mobile' ? 'm' : device === 'tablet' ? 't' : 'd';
+    const stmts = [];
+    for (const [key, n] of grouped) {
+      const [blk, target] = key.split('\u0000');
+      stmts.push(
+        env.DB.prepare(
+          `INSERT INTO clicks (day, dev, blk, target, n) VALUES (?,?,?,?,?)
+           ON CONFLICT(day, dev, blk, target) DO UPDATE SET n = n + excluded.n`
+        ).bind(day, dev, blk, target, n)
+      );
+    }
+    await env.DB.batch(stmts);
+  } catch (e) {
+    // un clic perdido no importa; el sitio nunca debe enterarse
+  }
+}
+
 // Retención: los datos de analítica se conservan hasta 13 meses (lo mismo que
 // dice la Política de Privacidad — si cambias uno, cambia el otro). Sin tarea
 // programada: una fracción de las peticiones a /collect dispara la limpieza
@@ -115,6 +167,7 @@ async function purgeOldData(env) {
     await env.DB.batch([
       env.DB.prepare('DELETE FROM hits WHERE ts < ?').bind(cutoffTs),
       env.DB.prepare('DELETE FROM events WHERE ts < ?').bind(cutoffTs),
+      env.DB.prepare('DELETE FROM clicks WHERE day < ?').bind(mxDay(cutoff)),
     ]);
   } catch (e) {
     // La limpieza nunca debe afectar al visitante; se reintenta en otra petición.
@@ -184,6 +237,10 @@ async function handleCollect(request, env, origin, matchedOrigin) {
         )
           .bind(dur, scroll, ts, pid)
           .run();
+      }
+      // Clics acumulados en la página (solo humanos).
+      if (!bot && Array.isArray(data.clicks) && data.clicks.length > 0) {
+        await recordClicks(env, day, parseUserAgent(ua).device, data.clicks);
       }
       return new Response(null, { status: 204, headers: corsHeaders(matchedOrigin) });
     }
@@ -326,6 +383,25 @@ async function handleStats(request, env, url, matchedOrigin) {
     }
   }
 
+  // Detalle de una fuente (ej. "directo"): las páginas a las que llegó esa
+  // gente, para saber si tocan el home o un artículo concreto. Solo lectura
+  // (cero escrituras), solo humanos, y solo se pide al abrir la fila.
+  const detailSource = url.searchParams.get('source');
+  if (detailSource) {
+    try {
+      const rows = await env.DB.prepare(
+        `SELECT path, COUNT(*) AS views, ROUND(AVG(duration)) AS avg_duration, ROUND(AVG(scroll)) AS avg_scroll
+         FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 0 AND ${SOURCE_SQL} = ?
+         GROUP BY path ORDER BY views DESC LIMIT 20`
+      )
+        .bind(sinceTs, untilTs, detailSource.slice(0, 20))
+        .all();
+      return json({ source: detailSource, pages: rows.results || [] }, 200, matchedOrigin);
+    } catch (e) {
+      return json({ error: 'Error leyendo la base de datos', detail: String(e) }, 500, matchedOrigin);
+    }
+  }
+
   // Caché en memoria de 60 s por rango: cada carga del panel dispara ~14
   // consultas, varias recorren muchas filas de D1 (el plan gratis tiene tope
   // diario de lecturas). Dentro de ese minuto, refrescar no vuelve a consultar
@@ -337,6 +413,11 @@ async function handleStats(request, env, url, matchedOrigin) {
   if (hit && Date.now() - hit.at < STATS_CACHE_MS) {
     return json(hit.body, 200, matchedOrigin);
   }
+
+  // Rango en días (hora de México) para la tabla `clicks`, que guarda `day`.
+  const sinceDay = mxDay(new Date(sinceTs * 1000));
+  const untilDay = mxDay(new Date((untilTs - 1) * 1000));
+  const todayDay = mxDay(now);
 
   try {
     const [
@@ -354,16 +435,22 @@ async function handleStats(request, env, url, matchedOrigin) {
       eventTotals,
       preferredSourceByPlacement,
       engagement,
+      clicksByBlock,
+      clicksTop,
+      homeViews,
+      todayHits,
+      todayEvents,
+      todayClicks,
     ] = await Promise.all([
       env.DB.prepare(
         'SELECT COUNT(*) AS views, COUNT(DISTINCT visitor_hash) AS uniques FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 0'
       )
         .bind(sinceTs, untilTs)
-        .first(),
+        .all(),
       env.DB.prepare('SELECT COUNT(*) AS views FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 1')
         .bind(sinceTs, untilTs)
-        .first(),
-      env.DB.prepare('SELECT COUNT(*) AS views FROM hits WHERE is_bot = 0').first(),
+        .all(),
+      env.DB.prepare('SELECT COUNT(*) AS views FROM hits WHERE is_bot = 0').all(),
       env.DB.prepare(
         'SELECT day, COUNT(*) AS views, COUNT(DISTINCT visitor_hash) AS uniques FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 0 GROUP BY day ORDER BY day'
       )
@@ -428,14 +515,80 @@ async function handleStats(request, env, url, matchedOrigin) {
          FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 0 AND duration IS NOT NULL`
       )
         .bind(sinceTs, untilTs)
-        .first(),
+        .all(),
+      // Clics: la tabla es agregada y diminuta (una fila por día/dispositivo/
+      // bloque/destino). El rango se traduce a días en hora de México.
+      env.DB.prepare(
+        `SELECT blk, SUM(n) AS clicks,
+                SUM(CASE WHEN dev = 'd' THEN n ELSE 0 END) AS desktop,
+                SUM(CASE WHEN dev = 'm' THEN n ELSE 0 END) AS mobile
+         FROM clicks WHERE day >= ? AND day <= ? GROUP BY blk ORDER BY clicks DESC`
+      )
+        .bind(sinceDay, untilDay)
+        .all(),
+      env.DB.prepare(
+        `SELECT blk, target, SUM(n) AS clicks FROM clicks WHERE day >= ? AND day <= ?
+         GROUP BY blk, target ORDER BY clicks DESC LIMIT 30`
+      )
+        .bind(sinceDay, untilDay)
+        .all(),
+      // Vistas humanas del home en el rango: sirven de denominador para los clics.
+      env.DB.prepare(`SELECT COUNT(*) AS views FROM hits WHERE ts >= ? AND ts < ? AND is_bot = 0 AND path = '/'`)
+        .bind(sinceTs, untilTs)
+        .all(),
+      // Consumo de HOY (hora de México), sin importar el rango elegido.
+      env.DB.prepare(
+        `SELECT COUNT(*) AS hits, COALESCE(SUM(is_bot), 0) AS bots,
+                COALESCE(SUM(CASE WHEN duration IS NOT NULL THEN 1 + duration / 30 ELSE 0 END), 0) AS pings
+         FROM hits WHERE day = ?`
+      )
+        .bind(todayDay)
+        .all(),
+      env.DB.prepare('SELECT COUNT(*) AS n FROM events WHERE day = ?').bind(todayDay).all(),
+      env.DB.prepare('SELECT COALESCE(SUM(n), 0) AS n FROM clicks WHERE day = ?').bind(todayDay).all(),
     ]);
+
+    // Con .all() cada resultado trae meta.rows_read: sumarlas da el costo REAL
+    // en lecturas de D1 de esta carga del panel (el tope gratis es 5M al día).
+    const allResults = [
+      totals, botTotals, cumulative, byDay, topPages, sources, referrers, countries, devices, osRows,
+      browserRows, eventTotals, preferredSourceByPlacement, engagement, clicksByBlock, clicksTop,
+      homeViews, todayHits, todayEvents, todayClicks,
+    ];
+    const rowsRead = allResults.reduce((acc, r) => acc + ((r && r.meta && r.meta.rows_read) || 0), 0);
+    const first = (r) => (r && r.results && r.results[0]) || {};
+    const t = first(totals), bt = first(botTotals), cu = first(cumulative), eg = first(engagement);
+    const th = first(todayHits);
+    const todayEv = first(todayEvents).n || 0;
+    const todayCl = first(todayClicks).n || 0;
+
+    // Estimación de lo consumido HOY. Cada fila en `hits` cuesta ~7 escrituras
+    // (la fila + 6 índices); cada latido, ~2; cada evento, ~3; cada clic, 1.
+    // Peticiones al Worker = vistas + latidos + eventos (los clics viajan
+    // dentro de un latido). El conteo de latidos se deduce de la duración
+    // medida, así que es una estimación, no una lectura exacta.
+    const estWrites = (th.hits || 0) * 7 + Math.round(th.pings || 0) * 2 + todayEv * 3 + todayCl;
+    const estRequests = (th.hits || 0) + Math.round(th.pings || 0) + todayEv;
 
     const body = {
         range: rangeParam,
-        totals: { views: totals?.views || 0, uniques: totals?.uniques || 0 },
-        bot_views: botTotals?.views || 0,
-        cumulative_views: cumulative?.views || 0,
+        totals: { views: t.views || 0, uniques: t.uniques || 0 },
+        bot_views: bt.views || 0,
+        cumulative_views: cu.views || 0,
+        clicks: {
+          by_block: clicksByBlock.results || [],
+          top_targets: clicksTop.results || [],
+          home_views: first(homeViews).views || 0,
+        },
+        usage: {
+          day: todayDay,
+          est_writes: estWrites,
+          est_requests: estRequests,
+          hits_today: th.hits || 0,
+          bots_today: th.bots || 0,
+          rows_read_this_load: rowsRead,
+          limits: { writes: 100000, reads: 5000000, requests: 100000 },
+        },
         by_day: byDay.results || [],
         top_pages: topPages.results || [],
         sources: sources.results || [],
@@ -447,11 +600,11 @@ async function handleStats(request, env, url, matchedOrigin) {
         events: eventTotals.results || [],
         preferred_source_by_placement: preferredSourceByPlacement.results || [],
         engagement: {
-          measured: engagement?.measured || 0,
-          avg_duration: engagement?.avg_duration ?? null,
-          avg_scroll: engagement?.avg_scroll ?? null,
-          read_30s: engagement?.read_30s || 0,
-          under_10s: engagement?.under_10s || 0,
+          measured: eg.measured || 0,
+          avg_duration: eg.avg_duration ?? null,
+          avg_scroll: eg.avg_scroll ?? null,
+          read_30s: eg.read_30s || 0,
+          under_10s: eg.under_10s || 0,
         },
     };
     STATS_CACHE.set(cacheKey, { at: Date.now(), body });

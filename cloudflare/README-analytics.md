@@ -174,3 +174,42 @@ Para activarlo (un solo paso, no toca base de datos, bindings ni secretos):
 
 Para cambiar el plazo, edita `RETENTION_MONTHS` en el Worker **y** la frase
 de la sección 2 de `src/content/pages/politica-de-privacidad.md`.
+
+## Actualización: clics por bloque, entradas por fuente y medidor de consumo (diciembre de 2026)
+
+Qué agrega:
+
+- **Clics por bloque** en `/stats/`: qué bloques del home, del menú, del
+  footer y del final de los artículos se tocan, y a qué destino llevan.
+  Los bloques se marcan con `data-blk="..."` en el HTML; para medir uno
+  nuevo, solo hay que ponerle ese atributo (el nombre debe empezar con
+  `home-`, `menu`, `footer` o `articulo`).
+- **A qué páginas llega cada fuente**: en "Origen del tráfico", toca una fila
+  (por ejemplo "Directo") y verás sus páginas de entrada, incluido el home.
+  Es solo lectura: no escribe nada en la base.
+- **Consumo de Cloudflare**: tarjetas con las escrituras y peticiones de hoy
+  (estimadas) y las lecturas reales de cada carga del panel.
+
+Cómo protege los límites gratis:
+
+- Los clics viajan dentro del latido que ya existía: **cero peticiones
+  nuevas**. Se guardan en una tabla agregada (`clicks`): 1 fila escrita por
+  clic como máximo, sin índices extra, sin visitante.
+- **Los bots no escriben clics.** Máx. 8 clics por vista de página.
+- **Freno diario**: pasados 3,000 clics en un día (`CLICKS_DAILY_CAP`), el
+  Worker deja de guardarlos hasta el día siguiente.
+- **Interruptor**: `CLICKS_ENABLED = false` en el Worker apaga todo sin
+  tocar el sitio; `CLICKS_SAMPLE = 0.5` guarda solo la mitad.
+
+Para activarlo, en este orden:
+
+1. **Base de datos primero**: en la consola de D1 pega SOLO el bloque
+   `CREATE TABLE IF NOT EXISTS clicks (...)` del final de
+   `cloudflare/analytics-schema.sql` → Execute.
+2. **Worker segundo**: `Edit code` en `glitchmental-analytics` → borra todo →
+   pega el nuevo `analytics-worker.js` → **Save and Deploy**.
+3. **Sitio al final**: haz push (el beacon nuevo y los `data-blk`).
+
+Notas: los clics solo existen desde el momento en que se activa; no hay
+historial. Para ahorrar lecturas, evita abrir el panel muchas veces en
+"Acumulado histórico". Cloudflare reinicia sus contadores a las 00:00 UTC.

@@ -16,6 +16,7 @@ El Sitio recopila datos técnicos y estadísticos que no te identifican, mediant
 * Tipo de navegador, sistema operativo, tipo de dispositivo y ancho de pantalla.
 * País aproximado de la conexión.
 * Tiempo de permanencia y porcentaje de desplazamiento (scroll) en la página.
+* Los enlaces internos que se tocan (por ejemplo, un bloque de la portada o del menú), solo como un conteo por día y tipo de dispositivo. Este conteo no se asocia al código de visitante ni a ninguna otra información tuya.
 * Un código de visitante que cambia cada día. Se calcula en el momento a partir de tu dirección IP y tu navegador combinados con una clave secreta; no puede revertirse a tu IP ni sirve para vincular tus visitas de un día con las de otro.
 
 El sistema de analítica no guarda tu dirección IP: solo la usa un instante para calcular ese código y para determinar el país. Estos datos se conservan hasta 13 meses y después se eliminan automáticamente.

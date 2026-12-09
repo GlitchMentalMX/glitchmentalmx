@@ -10,7 +10,7 @@ interface Props {
 const { kind, title, description, href, count } = Astro.props;
 ---
 
-<a href={href} class="series-callout">
+<a href={href} class="series-callout" data-blk="articulo-serie">
   <p class="eyebrow">{kind === 'series' ? 'Parte de la serie' : 'Parte de la colección'}</p>
   <h3>{title}</h3>
   <p class="dek">{description}</p>

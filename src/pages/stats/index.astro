@@ -59,6 +59,25 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev';
           </div>
         </section>
 
+        <section class="block usage-block">
+          <h2>Consumo de Cloudflare (hoy, estimado)</h2>
+          <section class="cards cards-3">
+            <div class="card">
+              <p class="card-label">Escrituras D1 · tope 100,000/día</p>
+              <p class="card-value" id="usage-writes">—</p>
+            </div>
+            <div class="card">
+              <p class="card-label">Peticiones al Worker · tope 100,000/día</p>
+              <p class="card-value" id="usage-requests">—</p>
+            </div>
+            <div class="card">
+              <p class="card-label">Lecturas D1 de esta carga · tope 5,000,000/día</p>
+              <p class="card-value" id="usage-reads">—</p>
+            </div>
+          </section>
+          <p class="hint" id="usage-note"></p>
+        </section>
+
         <section class="cards cards-3">
           <div class="card">
             <p class="card-label">Tiempo medio en página</p>
@@ -83,6 +102,14 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev';
         <section class="block">
           <h2>Páginas más vistas</h2>
           <div id="table-pages"></div>
+        </section>
+
+        <section class="block">
+          <h2>Clics por bloque</h2>
+          <p class="hint" id="clicks-note"></p>
+          <div id="table-clicks-blocks"></div>
+          <h3>Destinos más tocados</h3>
+          <div id="table-clicks-targets"></div>
         </section>
 
         <section class="block">
@@ -246,6 +273,173 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev';
     }
   }
 
+  // Origen del tráfico con detalle: clic en una fila para ver a qué páginas
+  // llegó esa gente (útil sobre todo en "Directo"). Se pide al Worker solo al
+  // abrir; es una consulta de lectura, sin escrituras.
+  function renderSourcesTable(container, rows) {
+    clearChildren(container);
+    if (!rows || rows.length === 0) {
+      const empty = document.createElement('p');
+      empty.className = 'hint';
+      empty.textContent = 'Sin datos todavía.';
+      container.appendChild(empty);
+      return;
+    }
+    const hint = document.createElement('p');
+    hint.className = 'hint';
+    hint.textContent = 'Toca un origen para ver a qué páginas llegó (home o artículo).';
+    container.appendChild(hint);
+    const table = document.createElement('table');
+    table.className = 'stats-table';
+    const tbody = document.createElement('tbody');
+    rows.forEach((r) => {
+      const name = SOURCE_LABELS[r.traffic_source] || r.traffic_source;
+      const tr = document.createElement('tr');
+      tr.className = 'row-click';
+      const tdLabel = document.createElement('td');
+      tdLabel.className = 'col-label';
+      tdLabel.textContent = '▸ ' + name;
+      const tdValue = document.createElement('td');
+      tdValue.className = 'col-value';
+      tdValue.textContent = fmt(r.views);
+      tr.appendChild(tdLabel);
+      tr.appendChild(tdValue);
+      const detailTr = document.createElement('tr');
+      detailTr.hidden = true;
+      const detailTd = document.createElement('td');
+      detailTd.colSpan = 2;
+      detailTr.appendChild(detailTd);
+      let loaded = false;
+      tr.addEventListener('click', async () => {
+        detailTr.hidden = !detailTr.hidden;
+        tdLabel.textContent = (detailTr.hidden ? '▸ ' : '▾ ') + name;
+        if (detailTr.hidden || loaded) return;
+        detailTd.textContent = 'Cargando…';
+        try {
+          const token = sessionStorage.getItem(STORAGE_KEY);
+          const res = await fetch(
+            `${WORKER_URL}/stats?range=${currentRange}&source=${encodeURIComponent(r.traffic_source)}`,
+            { headers: { Authorization: `Bearer ${token}` } }
+          );
+          if (!res.ok) throw new Error('bad response');
+          renderPagesTable(detailTd, (await res.json()).pages);
+          loaded = true;
+        } catch (e) {
+          detailTd.textContent = 'No se pudo cargar el detalle.';
+        }
+      });
+      tbody.appendChild(tr);
+      tbody.appendChild(detailTr);
+    });
+    table.appendChild(tbody);
+    container.appendChild(table);
+  }
+
+  const BLOCK_LABELS = {
+    'home-ia': 'Home · barra IA sin letra chiquita',
+    'home-destacado': 'Home · artículo destacado',
+    'home-coordenadas': 'Home · Coordenadas',
+    'home-explora': 'Home · Explora el archivo (retirado)',
+    'home-insights': 'Home · Insights Visuales',
+    'home-impacto': 'Home · Impacto y Negocios (retirado)',
+    'home-laboratorio': 'Home · Laboratorio',
+    'home-panel': 'Home · Panel de Señales',
+    'home-dato': 'Home · Dato Incómodo',
+    'home-novelas': 'Home · Novelas',
+    'home-archivo': 'Home · Archivo Total (retirado)',
+    'menu': 'Menú superior',
+    'menu-movil': 'Menú móvil (desplegable)',
+    'footer': 'Footer',
+    'articulo-relacionados': 'Artículo · relacionados',
+    'articulo-serie': 'Artículo · serie o colección',
+    'articulo-seguir': 'Artículo · sigue el debate / tema',
+    'articulo-herramienta': 'Artículo · promo de herramienta',
+    'articulo-herramientas': 'Artículo · herramientas relacionadas',
+    'articulo-ficha': 'Artículo · ficha (CTA y más artículos)',
+    'articulo-novela': 'Artículo · promo de novela',
+  };
+  const blockLabel = (b) => BLOCK_LABELS[b] || b;
+
+  // Clics por bloque: total y desglose escritorio/móvil. Los clics son por
+  // enlace tocado (una persona puede sumar varios), no por visitante.
+  function renderClicksByBlock(container, rows) {
+    clearChildren(container);
+    if (!rows || rows.length === 0) {
+      const empty = document.createElement('p');
+      empty.className = 'hint';
+      empty.textContent = 'Sin clics todavía en este rango.';
+      container.appendChild(empty);
+      return;
+    }
+    const table = document.createElement('table');
+    table.className = 'stats-table';
+    const thead = document.createElement('thead');
+    const hr = document.createElement('tr');
+    ['Bloque', 'Clics', 'Escritorio', 'Móvil'].forEach((h, i) => {
+      const th = document.createElement('th');
+      th.textContent = h;
+      th.className = i === 0 ? 'col-label' : 'col-value';
+      hr.appendChild(th);
+    });
+    thead.appendChild(hr);
+    table.appendChild(thead);
+    const tbody = document.createElement('tbody');
+    rows.forEach((r) => {
+      const tr = document.createElement('tr');
+      [[blockLabel(r.blk), 'col-label'], [fmt(r.clicks), 'col-value'], [fmt(r.desktop), 'col-value'], [fmt(r.mobile), 'col-value']].forEach(([text, cls]) => {
+        const td = document.createElement('td');
+        td.className = cls;
+        td.textContent = text;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    container.appendChild(table);
+  }
+
+  function renderClicksTargets(container, rows) {
+    clearChildren(container);
+    if (!rows || rows.length === 0) {
+      const empty = document.createElement('p');
+      empty.className = 'hint';
+      empty.textContent = 'Sin clics todavía en este rango.';
+      container.appendChild(empty);
+      return;
+    }
+    const table = document.createElement('table');
+    table.className = 'stats-table';
+    const tbody = document.createElement('tbody');
+    rows.forEach((r) => {
+      const tr = document.createElement('tr');
+      [[blockLabel(r.blk), 'col-label'], [r.target, 'col-label'], [fmt(r.clicks), 'col-value']].forEach(([text, cls]) => {
+        const td = document.createElement('td');
+        td.className = cls;
+        td.textContent = text;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    container.appendChild(table);
+  }
+
+  function renderUsage(u) {
+    const pct = (n, lim) => (n / lim) * 100;
+    const show = (id, n, lim) => {
+      const p = pct(n, lim);
+      document.getElementById(id).textContent = fmt(n) + ' (' + (p < 0.1 ? '<0.1' : p.toFixed(1)) + '%)';
+    };
+    show('usage-writes', u.est_writes, u.limits.writes);
+    show('usage-requests', u.est_requests, u.limits.requests);
+    show('usage-reads', u.rows_read_this_load, u.limits.reads);
+    document.getElementById('usage-note').textContent =
+      'Hoy (hora de México): ' + fmt(u.hits_today) + ' visitas guardadas (' + fmt(u.bots_today) + ' de bots). ' +
+      'Escrituras y peticiones son una estimación a partir de las filas de hoy (cada visita cuesta ~7 escrituras por sus índices, cada latido ~2). ' +
+      'Las lecturas sí son reales: es lo que costó esta carga del panel; abrirlo muchas veces, o en "Histórico", es lo que más consume. ' +
+      'Cloudflare reinicia los contadores a las 00:00 UTC (6:00 p. m. en CDMX).';
+  }
+
   // Referrers con detalle: clic en una fila para ver cada visita (página,
   // tiempo, scroll). Se pide al Worker solo al abrir, no con cada carga.
   function renderReferrersTable(container, rows) {
@@ -359,7 +553,17 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev';
       ? 'Calculado sobre ' + fmt(eg.measured) + ' de ' + fmt(data.totals.views) + ' vistas (solo cuenta el tiempo con la pestaña visible; ' + fmt(eg.under_10s) + ' se fueron en menos de 10 s). Las vistas anteriores a esta medición no entran.'
       : 'Todavía no hay vistas con tiempo medido en este rango.';
 
-    renderTable(document.getElementById('table-sources'), data.sources, 'traffic_source', 'views', (s) => SOURCE_LABELS[s] || s);
+    renderSourcesTable(document.getElementById('table-sources'), data.sources);
+    if (data.usage) renderUsage(data.usage);
+    if (data.clicks) {
+      renderClicksByBlock(document.getElementById('table-clicks-blocks'), data.clicks.by_block);
+      renderClicksTargets(document.getElementById('table-clicks-targets'), data.clicks.top_targets);
+      const homeClicks = data.clicks.by_block.filter((b) => b.blk.indexOf('home-') === 0).reduce((a, b) => a + b.clicks, 0);
+      const hv = data.clicks.home_views;
+      document.getElementById('clicks-note').textContent = hv
+        ? 'El home tuvo ' + fmt(hv) + ' vistas de personas y ' + fmt(homeClicks) + ' clics en sus bloques (' + (homeClicks / hv * 100).toFixed(0) + ' por cada 100 vistas). Cada enlace tocado cuenta; los bots no cuentan. Solo hay datos desde que se activó esta medición.'
+        : 'Cada enlace tocado cuenta; los bots no cuentan. Solo hay datos desde que se activó esta medición.';
+    }
     renderReferrersTable(document.getElementById('table-referrers'), data.referrers);
     renderTable(document.getElementById('table-countries'), data.countries, 'country', 'views', countryLabel);
     renderTable(document.getElementById('table-devices'), data.devices, 'device', 'views', (d) => DEVICE_LABELS[d] || d);

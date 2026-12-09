@@ -50,3 +50,17 @@ CREATE TABLE IF NOT EXISTS events (
 
 CREATE INDEX IF NOT EXISTS idx_events_day ON events(day);
 CREATE INDEX IF NOT EXISTS idx_events_name ON events(name);
+
+-- Clics por bloque (home, menú, footer, módulos de artículo). TABLA AGREGADA:
+-- un contador por día / dispositivo / bloque / destino. No guarda visitante,
+-- IP ni página de origen, y no crece con el tráfico (solo con las
+-- combinaciones distintas). Sin índices extra: cada clic cuesta 1 fila escrita.
+-- dev: d = escritorio, m = móvil, t = tablet.
+CREATE TABLE IF NOT EXISTS clicks (
+  day TEXT NOT NULL,                -- 'YYYY-MM-DD' (hora de México)
+  dev TEXT NOT NULL,
+  blk TEXT NOT NULL,                -- ej. 'home-panel', 'menu', 'articulo-relacionados'
+  target TEXT NOT NULL,             -- ruta interna ('/series/') o 'ext:dominio.com'
+  n INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, dev, blk, target)
+) WITHOUT ROWID;

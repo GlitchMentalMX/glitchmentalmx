@@ -237,7 +237,7 @@ const homeRows = PANEL_HOME_HREFS
     </p>
   </section>
 
-  <section class="container launcher-wrap">
+  <section class="container launcher-wrap" data-blk="home-ia">
     <nav class="launcher" aria-label="IA sin letra chiquita">
       <a class="l-id" href={IA_SIN_LETRA_CHIQUITA_HREF}>
         <span class="l-icon">
@@ -258,7 +258,7 @@ const homeRows = PANEL_HOME_HREFS
   </section>
 
   {featured && (
-    <section class="featured container">
+    <section class="featured container" data-blk="home-destacado">
       <ArticleCard
         slug={featured.id}
         title={featured.data.title}
@@ -273,7 +273,7 @@ const homeRows = PANEL_HOME_HREFS
   )}
 
   {recentThree.length > 0 && (
-    <section class="recent container">
+    <section class="recent container" data-blk="home-coordenadas">
       <div class="section-head">
         <h2>Coordenadas</h2>
       </div>
@@ -296,7 +296,7 @@ const homeRows = PANEL_HOME_HREFS
   )}
 
   {HOME_BLOQUES.explora && (
-  <section class="explora container">
+  <section class="explora container" data-blk="home-explora">
     <div class="section-head explora-head">
       <h2>Explora el archivo editorial</h2>
       <p class="section-sub">Análisis, guías y recursos para leer la tecnología sin el filtro del entusiasmo corporativo</p>
@@ -343,7 +343,7 @@ const homeRows = PANEL_HOME_HREFS
   )}
 
   {latestInsight && (
-    <section class="insights container">
+    <section class="insights container" data-blk="home-insights">
       <div class="section-head insights-head">
         <h2>Insights Visuales</h2>
         <p class="tagline">Una imagen. Una idea. Un momento para pensar.</p>
@@ -363,7 +363,7 @@ const homeRows = PANEL_HOME_HREFS
   )}
 
   {HOME_BLOQUES.impacto && impactoBanda.length >= 2 && (
-    <section class="impacto-band container" aria-labelledby="impacto-h">
+    <section class="impacto-band container" aria-labelledby="impacto-h" data-blk="home-impacto">
       <div class="panel-row featured panel-master impacto-row">
         <span class="row-icon">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" set:html={iconSvg.chart} />
@@ -389,7 +389,7 @@ const homeRows = PANEL_HOME_HREFS
   )}
 
   {labPiezas.length > 0 && (
-    <section class="laboratorio-band container" aria-labelledby="lab-h">
+    <section class="laboratorio-band container" aria-labelledby="lab-h" data-blk="home-laboratorio">
       <div class="lab-layout">
         <a href={RUTA_LABORATORIO} class="lab-hero" aria-label="Ver el Laboratorio">
 <img src="/images/laboratorio/landing/hero.webp" alt="Banco de laboratorio con una campana de cristal que guarda una red luminosa de filamentos ámbar y turquesa, rodeada de un microscopio, una balanza, una brújula con imán, un matraz, viales y un calibrador." loading="lazy" width="1672" height="941" />
@@ -408,7 +408,7 @@ const homeRows = PANEL_HOME_HREFS
     </section>
   )}
 
-  <section class="panel-senales container">
+  <section class="panel-senales container" data-blk="home-panel">
     <div class="signals-head">
       <div class="signals-head-text">
         <p class="eyebrow panel-eyebrow">Herramientas</p>
@@ -471,7 +471,7 @@ const homeRows = PANEL_HOME_HREFS
   </section>
 
   {latestDato && (
-  <section class="dato-incomodo container">
+  <section class="dato-incomodo container" data-blk="home-dato">
     <div class="promo-pair promo-pair--solo">
       <a href="/dato-incomodo/" class="promo-card">
         <span class="promo-media">
@@ -499,7 +499,7 @@ const homeRows = PANEL_HOME_HREFS
   </section>
   )}
 
-  <section class="novelas container">
+  <section class="novelas container" data-blk="home-novelas">
     <div class="section-head novelas-head">
       <div>
         <h2>Además de análisis, ficción</h2>
@@ -526,7 +526,7 @@ const homeRows = PANEL_HOME_HREFS
   </section>
 
   {HOME_BLOQUES.archivoTotal && (
-  <section class="archivo-cta container">
+  <section class="archivo-cta container" data-blk="home-archivo">
     <a href="/archivo/" class="archivo-band">
       <span class="archivo-num-group">
         <span class="archivo-num">{allPosts.length}</span>

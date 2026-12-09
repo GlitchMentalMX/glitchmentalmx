@@ -64,16 +64,41 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev/coll
         var pct = Math.round(((window.pageYOffset + window.innerHeight) / total) * 100);
         if (pct > maxScroll) maxScroll = Math.min(pct, 100);
       }
+      // Clics en enlaces de bloques marcados con data-blk (home, menú, footer,
+      // módulos al final del artículo). No hay petición propia: se acumulan aquí
+      // (máx. 8 por vista) y viajan una sola vez dentro del siguiente latido.
+      // El Worker ignora los de bots. Solo se guarda bloque + destino, nunca
+      // quién hizo el clic.
+      var clicks = [];
+      function onLinkClick(e) {
+        if (clicks.length >= 8 || e.button > 1) return;
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var b = a.closest('[data-blk]');
+        if (!b) return;
+        var u;
+        try { u = new URL(a.href, location.href); } catch (err) { return; }
+        if (u.protocol !== 'http:' && u.protocol !== 'https:' && u.protocol !== 'mailto:') return;
+        var same = u.host === location.host;
+        // Ancla dentro de la misma página: no es navegación, no cuenta.
+        if (same && u.pathname === location.pathname && u.search === location.search) return;
+        var target = same ? u.pathname : 'ext:' + (u.hostname || u.protocol.replace(':', ''));
+        clicks.push([b.getAttribute('data-blk'), target.slice(0, 150)]);
+      }
+      document.addEventListener('click', onLinkClick, true);
+      document.addEventListener('auxclick', onLinkClick, true);
+
       function report() {
         tick();
         measureScroll();
-        var ping = JSON.stringify({
+        var msg = {
           ping: true,
           pid: pid,
           dur: Math.min(Math.round(visibleMs / 1000), 1800),
           scroll: maxScroll,
-        });
-        navigator.sendBeacon(WORKER_URL, new Blob([ping], { type: 'text/plain' }));
+        };
+        if (clicks.length) msg.clicks = clicks.splice(0);
+        navigator.sendBeacon(WORKER_URL, new Blob([JSON.stringify(msg)], { type: 'text/plain' }));
       }
 
       measureScroll();
