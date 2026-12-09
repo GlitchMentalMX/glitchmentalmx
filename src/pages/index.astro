@@ -761,7 +761,7 @@ const homeRows = PANEL_HOME_HREFS
   }
   .promo-card:hover { border-color: var(--accent); }
   .promo-card--rev { flex-direction: row-reverse; }
-  .promo-media { display: block; flex: 0 0 260px; width: 260px; }
+  .promo-media { display: block; flex: 0 0 312px; width: 312px; }
   .promo-media img {
     display: block;
     width: 100%;
@@ -795,7 +795,14 @@ const homeRows = PANEL_HOME_HREFS
       padding: 12px;
       scroll-snap-align: start;
     }
-    .promo-pair--solo .promo-card { flex-basis: 100%; }
+    /* Dato Incómodo solo: tarjeta apilada. Imagen 16:9 a todo el ancho (sin
+       recortar el cómic) y solo el título debajo; resumen y CTA se ocultan.
+       Toda la tarjeta es un enlace al landing. */
+    .promo-pair--solo .promo-card { flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 10px; }
+    .promo-pair--solo .promo-media { flex: none; width: 100%; }
+    .promo-pair--solo .promo-media img { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+    .promo-pair--solo .dato-desc,
+    .promo-pair--solo .dato-cta { display: none; }
     .promo-media { flex: 0 0 84px; width: 84px; }
     .promo-media img { width: 84px; height: 84px; aspect-ratio: 1 / 1; border-radius: 6px; }
     .promo-body { gap: 4px; }
