@@ -2,12 +2,12 @@
 title: Diciembre te cobra las suscripciones que ya olvidaste
 slug: suscripciones-olvidadas-negocio
 category: Tendencias Digitales
-pubDate: 2026-12-09T12:53
+pubDate: 2026-12-10T05:22
 updatedDate: ''
 description: 'Pruebas gratis, renovaciones y propósitos de enero. Las suscripciones olvidadas no son descuido tuyo: son parte del negocio.'
 heroImage: /images/uploads/suscripciones-olvidadas.webp
 heroImageAlt: 'Suscripciones olvidadas en diciembre: mujer llegando a casa desenrolla un estado de cuenta larguísimo lleno de cobros recurrentes'
-draft: true
+draft: false
 ocultarEnHome: false
 ---
 
