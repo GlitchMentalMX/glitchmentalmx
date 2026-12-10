@@ -27,19 +27,21 @@ El sistema de analítica no guarda tu dirección IP: solo la usa un instante par
 
 ### 3. Cookies y Almacenamiento en tu Navegador
 
-**Cookies:** el Sitio no utiliza cookies propias. Tampoco carga servicios de terceros que pongan cookies, con una sola excepción: GlitchSearch, que solo carga el motor de búsqueda de Google si tú lo aceptas (ver más abajo). Por eso el Sitio no muestra un aviso de cookies general: te lo mostramos dentro de GlitchSearch, antes de usarlo.
+**Cookies:** el Sitio no utiliza cookies propias. Tampoco carga servicios de terceros que pongan cookies, con una sola excepción: GlitchSearch, que carga el motor de búsqueda de Google cuando haces una búsqueda (ver más abajo). Por eso el Sitio no muestra un aviso de cookies general.
 
-**Almacenamiento en tu navegador:** el Sitio guarda en tu propio navegador (no en cookies) tu preferencia de tema claro u oscuro, el progreso del juego "Pulsa para Empeorar" y tu decisión sobre GlitchSearch. Estos datos viven solo en tu dispositivo y no se nos envían; puedes borrarlos desde la configuración de tu navegador.
+**Almacenamiento en tu navegador:** el Sitio guarda en tu propio navegador (no en cookies) tu preferencia de tema claro u oscuro y el progreso del juego "Pulsa para Empeorar". Estos datos viven solo en tu dispositivo y no se nos envían; puedes borrarlos desde la configuración de tu navegador.
 
 **Analítica propia:** no usa cookies ni tiene ningún identificador que te siga entre días (ver sección 2). Si no quieres que se registre tu visita, abre cualquier página del Sitio añadiendo `?gm-optout=1` al final de la dirección (por ejemplo, `https://glitchmental.com/?gm-optout=1`); el Sitio lo recordará en tu navegador y dejará de registrarte.
 
-**GlitchSearch:** esta herramienta usa Google Programmable Search Engine (el motor de búsqueda de Google) para encontrar resultados dentro de nuestras fuentes curadas, y modelos de IA (Google Gemini y Groq) para generar el veredicto. Antes de usarla te pedimos tu consentimiento. Si lo rechazas, no se carga nada de Google y el resto del Sitio funciona igual. Si lo aceptas:
+<a id="glitchsearch"></a>
 
-* Google recibe tu consulta y datos técnicos asociados (como tu dirección IP) y puede poner sus propias cookies, conforme a su política de privacidad.
+**GlitchSearch:** esta herramienta usa Google Programmable Search Engine (el motor de búsqueda de Google) para encontrar resultados dentro de nuestras fuentes curadas, y modelos de IA (Google Gemini y Groq) para generar el veredicto. Al hacer una búsqueda en GlitchSearch:
+
+* Google recibe tu consulta y datos técnicos asociados (como tu dirección IP) y puede poner sus propias cookies, conforme a su política de privacidad. Google no carga nada hasta que haces tu primera búsqueda.
 * Tu consulta y los títulos y fragmentos de los primeros resultados se envían, a través de un servidor intermedio nuestro (Cloudflare Workers), a Google (Gemini) y a Groq para generar el veredicto.
 * Nosotros no guardamos el texto de tus búsquedas ni tu historial. Solo se conservan de forma temporal: el veredicto generado (hasta 5 minutos, identificado por un código y no por el texto de tu búsqueda) para no repetirlo, y un contador de solicitudes ligado a tu dirección IP (90 segundos) para frenar abusos. Los registros técnicos del servidor intermedio pueden incluir tu dirección IP, el modelo usado y el código de respuesta, nunca el texto de tu búsqueda.
 
-Puedes cambiar tu decisión en cualquier momento desde la leyenda de GlitchSearch ("Cambiar"). Las cookies que Google ya haya puesto se eliminan desde la configuración de tu navegador.
+Si no quieres que Google reciba tu consulta, no uses GlitchSearch; el buscador interno del Sitio (/buscar/) no usa Google. Las cookies que Google ya haya puesto se eliminan desde la configuración de tu navegador.
 
 ### 4. Finalidad de los Datos Recopilados
 
@@ -58,7 +60,6 @@ Cualquier usuario tiene derecho a:
 * Solicitar el acceso a los datos personales que se hayan podido recopilar.
 * Solicitar la rectificación o supresión de sus datos.
 * Oponerse al tratamiento de sus datos.
-* Retirar en cualquier momento su consentimiento para GlitchSearch.
 
 Para ejercer estos derechos, el usuario debe enviar una solicitud clara y explícita al correo electrónico [contacto@glitchmental.com](mailto:contacto@glitchmental.com).
 
@@ -66,6 +67,6 @@ Para ejercer estos derechos, el usuario debe enviar una solicitud clara y explí
 
 El uso del Sitio implica la aceptación plena y sin reservas de todos los términos de esta Política de Privacidad. Si el usuario no está de acuerdo con ella, deberá abstenerse de utilizar el Sitio.
 
-El uso de GlitchSearch requiere, además, tu consentimiento específico, que puedes rechazar sin que eso afecte al resto del Sitio.
+El uso de GlitchSearch implica el tratamiento descrito en la sección 3; si no estás de acuerdo, puedes seguir usando el resto del Sitio sin utilizarla.
 
-*Última actualización: noviembre de 2026.*
+*Última actualización: diciembre de 2026.*
