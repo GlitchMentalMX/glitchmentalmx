@@ -17,7 +17,7 @@ El 14 de abril de 2026, Anthropic actualizó una página en su centro de soporte
 
 KYC (_Know Your Customer_, o "conoce a tu cliente") es el proceso de verificar la identidad real de un usuario mediante documentos oficiales. Es el mismo mecanismo que usan los bancos, las casas de bolsa y los exchanges de criptomonedas antes de abrir una cuenta. Que aparezca ahora en una plataforma de inteligencia artificial es, en términos prácticos, **la primera vez que una IA de consumo masivo adopta estándares de acceso de nivel financiero**.
 
-Anthropic implementó la verificación a través de Persona Identities, una empresa de San Francisco cuya infraestructura ya usan Reddit, Discord y servicios del sector financiero. El proceso requiere un documento de identificación oficial físico —pasaporte, licencia de manejo o credencial nacional— y una selfie en vivo capturada en el momento. Documentos digitales, credenciales estudiantiles y fotocopias no son aceptados. Según la página oficial de soporte de Claude, el proceso toma menos de cinco minutos.
+Anthropic implementó la verificación a través de Persona Identities, una empresa de San Francisco cuya infraestructura ya usan Reddit, [Discord](/articulos/discord-pide-id-y-sus-usuarios-huyen/) y servicios del sector financiero. El proceso requiere un documento de identificación oficial físico —pasaporte, licencia de manejo o credencial nacional— y una selfie en vivo capturada en el momento. Documentos digitales, credenciales estudiantiles y fotocopias no son aceptados. Según la página oficial de soporte de Claude, el proceso toma menos de cinco minutos.
 
 ## Por qué lo implementó Anthropic
 

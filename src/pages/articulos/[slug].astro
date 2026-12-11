@@ -982,17 +982,6 @@ if (toolKinds.includes(kind) && herramienta) {
       </aside>
     )}
 
-    {puenteEditorial.length > 0 && (
-      <aside class="sigue-debate container" aria-label="Para ir más allá" data-blk="articulo-seguir">
-        <p class="sigue-debate-label">Para ir más allá · del precio al contexto</p>
-        <ul>
-          {puenteEditorial.map((p) => (
-            <li><a href={`/articulos/${p.id}/`}>{p.data.title} →</a></li>
-          ))}
-        </ul>
-      </aside>
-    )}
-
     {patronOscuroEnlace && (
       <aside class="sigue-debate container" aria-label="Sigue el tema" data-blk="articulo-seguir">
         <p class="sigue-debate-label">Sigue el tema · patrones oscuros</p>
@@ -1030,6 +1019,17 @@ if (toolKinds.includes(kind) && herramienta) {
     </div>
 
     {kind !== 'posts' && <ReportarDato titulo={title} pagina={`/articulos/${post.id}/`} />}
+
+    {puenteEditorial.length > 0 && (
+      <aside class="sigue-debate container" aria-label="Para ir más allá" data-blk="articulo-seguir">
+        <p class="sigue-debate-label">Para ir más allá · del precio al contexto</p>
+        <ul>
+          {puenteEditorial.map((p) => (
+            <li><a href={`/articulos/${p.id}/`}>{p.data.title} →</a></li>
+          ))}
+        </ul>
+      </aside>
+    )}
 
     {relatedInsightVisual && (
       <p class="related-insight container">

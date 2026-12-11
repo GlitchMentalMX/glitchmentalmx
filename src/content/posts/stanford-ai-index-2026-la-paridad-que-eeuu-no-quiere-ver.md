@@ -30,7 +30,7 @@ Stanford documenta también que los incidentes de IA registrados globalmente sub
 
 ## La adopción que acelera y la "frontera irregular"
 
-La IA generativa alcanzó el 88% de adopción organizacional global, y 4 de cada 5 estudiantes universitarios la usan de forma activa, según el reporte. En benchmarks de código, el rendimiento sobre SWE-bench Verified —que mide la capacidad de resolver problemas reales de software— pasó del 60% a cerca del 100% en un solo año. Los agentes de IA mejoraron su tasa de éxito en tareas reales de computadora del 12% al 66% en OSWorld.
+[La IA generativa alcanzó el 88% de adopción organizacional global](/articulos/stanford-2026-ia-generativa-llego-al-53-del-planeta/), y 4 de cada 5 estudiantes universitarios la usan de forma activa, según el reporte. En benchmarks de código, el rendimiento sobre SWE-bench Verified —que mide la capacidad de resolver problemas reales de software— pasó del 60% a cerca del 100% en un solo año. Los agentes de IA mejoraron su tasa de éxito en tareas reales de computadora del 12% al 66% en OSWorld.
 
 Pero Stanford también documenta lo que llama la "frontera irregular" de la IA: **el modelo Gemini Deep Think ganó la medalla de oro en la Olimpiada Internacional de Matemáticas, pero los modelos líderes leen correctamente un reloj analógico solo el 50.1% de las veces.** La IA resuelve problemas de física de doctorado y falla en tareas que un niño de diez años domina. Eso no es un error de implementación — es la arquitectura actual.
 

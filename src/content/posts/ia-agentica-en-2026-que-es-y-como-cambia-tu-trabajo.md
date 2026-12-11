@@ -47,7 +47,7 @@ El análisis de Hitachi Vantara de este año lo plantea de forma directa: el obj
 
 Esto no significa que los empleos desaparecen de la noche a la mañana. Significa que el perfil de habilidades que tiene valor cambia. Saber describir un proceso con precisión, definir cuándo el resultado de un agente es aceptable y cuándo no, y diseñar los límites dentro de los que el sistema puede actuar de forma autónoma son competencias que se vuelven críticas. **La capacidad de delegar bien a una IA agéntica será tan importante como lo fue aprender a usar el correo electrónico en los años noventa.**
 
-El 80% de las organizaciones ya está experimentando con IA agéntica en algún nivel, según datos de Grand View Research. El mercado global de agentes de IA, valuado en 5,400 millones de dólares en 2024, podría llegar a 50,310 millones en 2030, con una tasa de crecimiento anual del 45.8%. Estas cifras no describen una tendencia futura, describen una transformación que ya está en curso.
+El 80% de las organizaciones ya está experimentando con IA agéntica en algún nivel, según datos de Grand View Research. El mercado global de [agentes de IA](/articulos/como-usar-agentes-de-ia-en-2026-guia-practica-sin-tecnicismos/), valuado en 5,400 millones de dólares en 2024, podría llegar a 50,310 millones en 2030, con una tasa de crecimiento anual del 45.8%. Estas cifras no describen una tendencia futura, describen una transformación que ya está en curso.
 
 ## Los riesgos que no aparecen en los comunicados de prensa
 

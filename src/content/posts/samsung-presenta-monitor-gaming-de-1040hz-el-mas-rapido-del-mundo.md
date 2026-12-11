@@ -12,7 +12,7 @@ heroImageAlt: >-
   monitor gaming de 1040Hz: módulo negro conectado a decenas de cables en
   entorno tecnológico industrial
 ---
-Samsung anunció en CES 2026 el [Odyssey G60H](https://www.ces.tech/ces-innovation-awards/2026/samsung-odyssey-g60h/), el monitor gaming más rápido del mundo con tasa de refresco de 1040Hz. **Es el primer monitor comercial en romper la barrera de los 1000Hz**, ofreciendo latencia visual casi imperceptible para jugadores competitivos de esports. El monitor también tiene modo dual: puedes cambiar a resolución 5K para juegos visuales cuando no estás compitiendo.
+Samsung anunció en [CES 2026](/articulos/los-15-mejores-gadgets-de-ces-2026-que-puedes-comprar-este-ano/) el [Odyssey G60H](https://www.ces.tech/ces-innovation-awards/2026/samsung-odyssey-g60h/), el monitor gaming más rápido del mundo con tasa de refresco de 1040Hz. **Es el primer monitor comercial en romper la barrera de los 1000Hz**, ofreciendo latencia visual casi imperceptible para jugadores competitivos de esports. El monitor también tiene modo dual: puedes cambiar a resolución 5K para juegos visuales cuando no estás compitiendo.
 
 La pregunta que todos hacen: ¿realmente puedes notar la diferencia entre 360Hz (estándar competitivo actual) y 1040Hz? Samsung dice que sí, y que probaron con jugadores profesionales que confirmaron ventaja competitiva medible.
 

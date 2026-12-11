@@ -15,7 +15,7 @@ El Pentágono puso a Anthropic en una lista de riesgo nacional. Anthropic respon
 
 ## Qué pasó exactamente
 
-El 27 de febrero de 2026, el Secretario de Defensa Pete Hegseth designó a Anthropic como empresa de "riesgo de cadena de suministro" — una categoría reservada normalmente para compañías vinculadas a adversarios extranjeros como China o Rusia. La razón: Anthropic se negó a permitir el uso de Claude para dos propósitos específicos que el Departamento de Defensa solicitó. El primero, vigilancia masiva de ciudadanos estadounidenses. El segundo, sistemas de armas autónomas sin supervisión humana en la toma de decisiones.
+El 27 de febrero de 2026, el Secretario de Defensa [Pete Hegseth](/articulos/el-pentagono-quiere-a-claude-sin-limites-o-fuera/) designó a Anthropic como empresa de "riesgo de cadena de suministro" — una categoría reservada normalmente para compañías vinculadas a adversarios extranjeros como China o Rusia. La razón: Anthropic se negó a permitir el uso de Claude para dos propósitos específicos que el Departamento de Defensa solicitó. El primero, vigilancia masiva de ciudadanos estadounidenses. El segundo, sistemas de armas autónomas sin supervisión humana en la toma de decisiones.
 
 La respuesta de Anthropic no tardó. El 9 de marzo presentó dos demandas federales: una en el Tribunal de Distrito de California Norte (un documento de 48 páginas) y otra ante el Tribunal de Apelaciones del Circuito de D.C. Los argumentos legales son directos: violación de la Primera Enmienda, violación del Acta de Procedimientos Administrativos y violación de la Cláusula del Debido Proceso. La empresa argumenta que ningún estatuto federal autoriza las acciones tomadas por el Pentágono.
 

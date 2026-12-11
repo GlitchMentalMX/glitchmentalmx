@@ -12,7 +12,7 @@ heroImageAlt: >-
   Tennessee prohíbe la IA terapeuta: mujer frente a silla vacía con red digital
   fragmentada simulando conversación
 ---
-El gobernador de Tennessee, Bill Lee, firmó esta semana la SB 1580: **ningún sistema de IA puede representarse a sí mismo como un profesional de salud mental cualificado**. La ley fue aprobada por el Senado 32-0 y por la Cámara 94-0, según Transparency Coalition AI. El voto unánime en ambas cámaras dice algo sobre el consenso. El timing dice algo diferente.
+El gobernador de Tennessee, Bill Lee, firmó esta semana la SB 1580: **ningún sistema de IA puede representarse a sí mismo como un profesional de [salud mental](/articulos/ia-y-salud-mental-lo-que-nadie-te-dice-en-2026/) cualificado**. La ley fue aprobada por el Senado 32-0 y por la Cámara 94-0, según Transparency Coalition AI. El voto unánime en ambas cámaras dice algo sobre el consenso. El timing dice algo diferente.
 
 ## Qué prohíbe exactamente la ley
 

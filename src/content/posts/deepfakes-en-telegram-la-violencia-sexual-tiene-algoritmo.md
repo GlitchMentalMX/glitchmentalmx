@@ -16,7 +16,7 @@ Crear un deepfake sexual en 2023 requería GPU, conocimientos de programación y
 
 ## Qué reveló la investigación de enero de 2026
 
-Una investigación publicada en enero de 2026 documentó la operación de al menos 150 canales en Telegram que distribuyen imágenes íntimas no consentidas generadas con IA — los llamados _deepfakes_ desnudos. Los canales funcionan mediante bots que permiten subir una foto de cualquier persona y recibir versiones manipuladas en cuestión de minutos, sin conocimiento técnico necesario.
+Una investigación publicada en enero de 2026 documentó la operación de al menos 150 canales en Telegram que distribuyen [imágenes íntimas no consentidas generadas con IA](/articulos/primera-condena-por-imagenes-ia-sexuales-en-ee-uu/) — los llamados _deepfakes_ desnudos. Los canales funcionan mediante bots que permiten subir una foto de cualquier persona y recibir versiones manipuladas en cuestión de minutos, sin conocimiento técnico necesario.
 
 La respuesta de Telegram consistió en retirar más de 952,000 archivos relacionados con pornografía deepfake durante 2025. El número ilustra la escala del problema, pero también su naturaleza: **cuando se reporta y elimina un bot, aparecen dos nuevos con nombres diferentes en cuestión de horas.** La plataforma funciona como un entorno de baja fricción para este tipo de abuso precisamente porque su estructura de canales cifrados dificulta la supervisión sistemática.
 

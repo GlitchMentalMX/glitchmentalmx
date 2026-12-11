@@ -12,7 +12,7 @@ heroImageAlt: >-
   HONOR Robot Phone: smartphone con cámara robótica y patas mecánicas en entorno
   de seguimiento de personas
 ---
-En el MWC 2026 de Barcelona, HONOR presentó oficialmente el Robot Phone, y la descripción no es exagerada: es un smartphone cuya cámara sale del cuerpo del teléfono, gira en cuatro grados de libertad, sigue a las personas en tiempo real, reacciona con lenguaje corporal —asentimientos, movimientos de cabeza— y, literalmente, baila al ritmo de la música que estás escuchando. Si esto suena más a un gadget de feria que a un producto serio, los datos técnicos detrás del equipo sugieren que HONOR apostó fuerte en el desarrollo.
+En el [MWC 2026](/articulos/mwc-2026-robots-celulares-que-rotan-y-gafas-con-ia/) de Barcelona, HONOR presentó oficialmente el Robot Phone, y la descripción no es exagerada: es un smartphone cuya cámara sale del cuerpo del teléfono, gira en cuatro grados de libertad, sigue a las personas en tiempo real, reacciona con lenguaje corporal —asentimientos, movimientos de cabeza— y, literalmente, baila al ritmo de la música que estás escuchando. Si esto suena más a un gadget de feria que a un producto serio, los datos técnicos detrás del equipo sugieren que HONOR apostó fuerte en el desarrollo.
 
 ## Qué tiene por dentro el Robot Phone
 

@@ -13,7 +13,7 @@ heroImageAlt: >-
 ---
 Yann LeCun, el ganador del Premio Turing que pasó años argumentando que los modelos de lenguaje grandes son un camino muerto para la inteligencia artificial, ya tiene el dinero para demostrarlo. AMI Labs, su nueva empresa, anunció el 9 de marzo una ronda de $1,030 millones de dólares a una valuación pre-money de $3,500 millones, según reportó TechCrunch. Es la ronda semilla más grande en la historia de Europa.
 
-La apuesta de AMI Labs no son los LLMs. Son los _world models_: arquitecturas de inteligencia artificial que aprenden de la realidad física —videos, sensores, datos de movimiento— en lugar de aprender del lenguaje. La diferencia no es menor. Un LLM aprende prediciendo la siguiente palabra en un texto; un modelo del mundo aprende cómo se comportan los objetos, los espacios y las situaciones en la realidad. Es una distinción filosófica que tiene implicaciones técnicas profundas.
+La apuesta de AMI Labs no son los LLMs. Son los _[world models](/articulos/modelos-del-mundo-en-ia-la-apuesta-de-5-mil-millones-que-desafia-a-los-llms/)_: arquitecturas de inteligencia artificial que aprenden de la realidad física —videos, sensores, datos de movimiento— en lugar de aprender del lenguaje. La diferencia no es menor. Un LLM aprende prediciendo la siguiente palabra en un texto; un modelo del mundo aprende cómo se comportan los objetos, los espacios y las situaciones en la realidad. Es una distinción filosófica que tiene implicaciones técnicas profundas.
 
 ## Por qué LeCun lleva años diciéndonos que los LLMs no son el camino
 

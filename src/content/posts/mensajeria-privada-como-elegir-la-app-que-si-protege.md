@@ -61,6 +61,6 @@ heroImageAlt: >-
 
 ## El problema de la adopción
 
-**La app más segura no sirve si tus contactos no la usan.** Signal protege conversaciones entre usuarios de Signal — si el destinatario usa WhatsApp, el mensaje termina siendo un SMS o quedando fuera de la app. La privacidad en mensajería es un problema de red, no solo de elección individual.
+**La app más segura no sirve si tus contactos no la usan.** Signal protege conversaciones entre usuarios de Signal — si el destinatario usa WhatsApp, el mensaje termina siendo un SMS o quedando fuera de la app. La [privacidad en mensajería](/articulos/privacidad-en-mensajeria-las-mejores-apps-de-2026/) es un problema de red, no solo de elección individual.
 
 **La transición práctica más efectiva no es convencer a todos tus contactos de migrar a Signal de un día para otro.** Es comenzar a usar Signal con las personas con quienes compartes información más sensible — conversaciones de trabajo confidencial, fuentes periodísticas, coordinación legal — y mantener WhatsApp para el tráfico general mientras esa base crece. La privacidad no es binaria: se puede construir por capas, empezando donde el riesgo real justifica el esfuerzo.

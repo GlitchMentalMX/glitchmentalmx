@@ -11,7 +11,7 @@ heroImageAlt: >-
   Fenómeno viral: figura femenina en línea de ensamblaje de contenido idéntico,
   iluminación lateral cian sobre pieza activa
 ---
-Hacerse viral solía ser un accidente. Hoy es un producto con precio. **El alcance orgánico en redes sociales colapsó de forma estructural**, y lo que llamamos "viral" en la mayoría de los casos tiene detrás un algoritmo entrenado para premiar lo que ya tiene tracción —no lo que merece tenerla.
+Hacerse viral solía ser un accidente. Hoy es un producto con precio. **El [alcance orgánico en redes sociales](/articulos/alcance-organico-en-redes-sociales-por-que-murio-y-quien-se-beneficia/) colapsó de forma estructural**, y lo que llamamos "viral" en la mayoría de los casos tiene detrás un algoritmo entrenado para premiar lo que ya tiene tracción —no lo que merece tenerla.
 
 ## Qué significaba "viral" antes
 

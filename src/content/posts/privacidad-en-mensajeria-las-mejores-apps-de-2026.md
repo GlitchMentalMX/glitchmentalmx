@@ -11,7 +11,7 @@ heroImageAlt: >-
   Privacidad mensajería 2026: mujer envía mensaje visible en pantalla sin
   cifrado
 ---
-Esta semana TikTok confirmó públicamente algo que muchos no sabían: sus mensajes directos no tienen cifrado de extremo a extremo y no lo tendrán. La noticia puso sobre la mesa una pregunta que debería hacerse cualquier persona que usa aplicaciones de mensajería: ¿quién más puede leer lo que escribo?
+Esta semana TikTok confirmó públicamente algo que muchos no sabían: [sus mensajes directos no tienen cifrado de extremo a extremo](/articulos/tiktok-y-tus-dms-sin-cifrado-ahora-ni-en-el-futuro/) y no lo tendrán. La noticia puso sobre la mesa una pregunta que debería hacerse cualquier persona que usa aplicaciones de mensajería: ¿quién más puede leer lo que escribo?
 
 La respuesta varía mucho según la app. Esta guía explica qué es el cifrado de extremo a extremo, qué plataformas lo usan, cuáles no y qué significa eso para tu privacidad en 2026.
 
@@ -57,7 +57,7 @@ Las apps de mensajería integradas en plataformas corporativas como LinkedIn tam
 
 ## Qué app usar según lo que necesitas
 
-Si la prioridad es la privacidad máxima, Signal es la respuesta sin matices. Si buscas privacidad con un uso cotidiano y ya tienes todos tus contactos en una plataforma, WhatsApp es una opción razonable con la salvedad de los metadatos. Si usas iPhone y tus contactos también, iMessage con la Protección Avanzada de Datos activada es confiable. Para grupos grandes y comunidades donde la privacidad no es el requisito principal, Telegram funciona bien; sólo hay que entender que los chats normales no son privados.
+Si la prioridad es la privacidad máxima, Signal es la respuesta sin matices. Si buscas privacidad con un uso cotidiano y ya tienes todos tus contactos en una plataforma, WhatsApp es una opción razonable con la [salvedad de los metadatos](/articulos/mensajeria-privada-como-elegir-la-app-que-si-protege/). Si usas iPhone y tus contactos también, iMessage con la Protección Avanzada de Datos activada es confiable. Para grupos grandes y comunidades donde la privacidad no es el requisito principal, Telegram funciona bien; sólo hay que entender que los chats normales no son privados.
 
 **La regla práctica es directa: si una app no menciona explícitamente el cifrado de extremo a extremo como característica activa por defecto, asume que no lo tiene.** Las plataformas que lo implementan lo hacen saber porque es una ventaja competitiva, no algo que esconden.
 

@@ -14,7 +14,7 @@ heroImageAlt: >-
 ---
 Si piensas que entiendes a la Generación Z porque ves TikToks, tengo noticias para ti: estás apenas rascando la superficie. En 2026, los jóvenes nacidos entre 1997 y 2012 (ahora de 13 a 28 años) no solo están consumiendo cultura digital, **la están reescribiendo por completo** — y no solo en cómo usan redes sociales, sino en cómo gastan, en quién confían y en cómo se relacionan entre sí.
 
-Según datos de Bank of America, el poder de gasto de Gen Z crecerá de $2.7 billones en 2024 a [$12.6 billones globalmente para 2030](https://business.google.com/es-all/think/consumer-insights/tendencias-marketing-digital-latinoamerica-2026/). Pero el tamaño del mercado dice poco sobre lo que realmente importa: la filosofía detrás de ese gasto, y la desconfianza con la que esta generación llega a cada decisión de consumo.
+Según datos de Bank of America, el poder de gasto de Gen Z crecerá de $2.7 billones en 2024 a [$12.6 billones globalmente para 2030](https://business.google.com/es-all/think/consumer-insights/tendencias-marketing-digital-latinoamerica-2026/). Pero el tamaño del mercado dice poco sobre lo que realmente importa: la filosofía detrás de ese gasto, y la desconfianza con la que esta generación llega a cada [decisión de consumo](/articulos/como-compra-la-gen-z-impulso-pero-con-la-tarea-hecha/).
 
 ## Consumo con causa: no es una moda, es una convicción
 

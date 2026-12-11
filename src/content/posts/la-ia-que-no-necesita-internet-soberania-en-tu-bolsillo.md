@@ -33,7 +33,7 @@ La limitación real hoy es de acceso: los chips que soportan IA en dispositivo e
 
   
 
-La trayectoria de costos de los chips de IA apunta en una dirección consistente. Qualcomm, MediaTek y Samsung tienen hojas de ruta activas para llevar capacidades de NPU a segmentos de precio medio para 2027 y 2028. Si esa trayectoria se sostiene —y los precedentes históricos de otros chips especializados sugieren que sí—, la IA en dispositivo dejará de ser privilegio de gama alta y se volverá estándar de mercado antes de 2030.
+La trayectoria de costos de los chips de IA apunta en una dirección consistente. [Qualcomm](/articulos/qualcomm-quiere-poner-ia-en-tu-muneca-pin-y-pendiente/), MediaTek y Samsung tienen hojas de ruta activas para llevar capacidades de NPU a segmentos de precio medio para 2027 y 2028. Si esa trayectoria se sostiene —y los precedentes históricos de otros chips especializados sugieren que sí—, la IA en dispositivo dejará de ser privilegio de gama alta y se volverá estándar de mercado antes de 2030.
 
 Cuando eso ocurra, las consecuencias serán más profundas que la conveniencia técnica. La soberanía de datos, que hoy es un concepto abstracto en la mayoría de las conversaciones sobre privacidad, se volverá una característica de producto que los fabricantes competirán por ofrecer. Los gobiernos de América Latina que hoy debaten leyes de datos tendrán que legislar sobre un ecosistema donde una porción creciente del procesamiento de IA nunca saldrá del dispositivo del usuario. **Las regulaciones que asumen que los datos viajan a servidores centralizados quedarán desactualizadas antes de que terminen de redactarse.**
 

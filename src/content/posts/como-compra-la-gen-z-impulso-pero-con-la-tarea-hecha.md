@@ -35,7 +35,7 @@ En Reino Unido, la Gen Z ya controla el 30% del mercado de alimentos sostenibles
 
 ## Desconfían de las marcas, pero confían en los influencers
 
-Aquí viene la paradoja más interesante: **la Gen Z tiene el nivel más bajo de confianza en marcas entre todas las generaciones**. Solo el 11.26% expresa alta confianza en compañías o instituciones tradicionales. Sin embargo, su confianza en influencers y creadores de contenido es significativamente mayor.
+Aquí viene la paradoja más interesante: **[la Gen Z tiene el nivel más bajo de confianza en marcas](/articulos/gen-z-en-2026-sin-ahorros-sin-confianza-en-marcas-sin-hookups/) entre todas las generaciones**. Solo el 11.26% expresa alta confianza en compañías o instituciones tradicionales. Sin embargo, su confianza en influencers y creadores de contenido es significativamente mayor.
 
 ¿Por qué? Porque los influencers, especialmente los microinfluencers, sienten más auténticos. No están leyendo un guion corporativo. Están mostrando su vida real, sus opiniones sin filtro y sus experiencias genuinas con productos.
 

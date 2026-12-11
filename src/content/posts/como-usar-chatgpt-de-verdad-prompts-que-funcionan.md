@@ -23,7 +23,7 @@ El principio fundamental es simple: **cuanto más contexto des, más útil es la
 
 ## La estructura que funciona: rol, tarea, contexto y formato
 
-Los prompts más efectivos tienen cuatro elementos. Primero, el **rol**: dile a ChatGPT desde qué perspectiva debe responder. "Actúa como un editor con 10 años de experiencia en medios digitales" produce respuestas distintas que simplemente pedir una corrección. Segundo, la **tarea específica**: no "explícame el SEO", sino "explícame cómo funciona la autoridad de dominio para alguien que ya entiende HTML pero nunca ha trabajado posicionamiento". Tercero, el **contexto relevante**: datos, limitaciones, audiencia, propósito. Cuarto, el **formato de salida**: ¿quieres una lista, un párrafo, una tabla comparativa, cinco puntos en orden de importancia?
+[Los prompts más efectivos](/articulos/mejores-prompts-para-chatgpt-en-2026-guia-practica-completa/) tienen cuatro elementos. Primero, el **rol**: dile a ChatGPT desde qué perspectiva debe responder. "Actúa como un editor con 10 años de experiencia en medios digitales" produce respuestas distintas que simplemente pedir una corrección. Segundo, la **tarea específica**: no "explícame el SEO", sino "explícame cómo funciona la autoridad de dominio para alguien que ya entiende HTML pero nunca ha trabajado posicionamiento". Tercero, el **contexto relevante**: datos, limitaciones, audiencia, propósito. Cuarto, el **formato de salida**: ¿quieres una lista, un párrafo, una tabla comparativa, cinco puntos en orden de importancia?
 
 La combinación de estos cuatro elementos transforma respuestas genéricas en respuestas específicamente útiles para tu situación real.
 

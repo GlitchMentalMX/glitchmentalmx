@@ -11,7 +11,7 @@ heroImageAlt: >-
   futuro de la computación: ejecutiva observando escenario tecnológico con
   flujos de datos luminosos
 ---
-Jensen Huang subió al escenario del SAP Center en San José esta mañana con más de 30,000 asistentes de 190 países en la sala. El plato principal del GTC 2026: Vera Rubin, la plataforma de chips que sucede a Blackwell. Todo lo que anunció NVIDIA hoy.
+Jensen Huang subió al escenario del SAP Center en San José esta mañana con más de 30,000 asistentes de 190 países en la sala. El plato principal del [GTC 2026](/articulos/nvidia-gtc-2026-1-billon-y-la-era-de-la-ia-agentica/): Vera Rubin, la plataforma de chips que sucede a Blackwell. Todo lo que anunció NVIDIA hoy.
 
 ## Qué es el GTC y por qué importa en 2026
 
