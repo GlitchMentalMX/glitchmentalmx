@@ -11,7 +11,7 @@ heroImageAlt: >-
   Cómo distinguir una tendencia: persona corta cuerdas de globos flotantes
   separando señales relevantes
 ---
-Cada mes aparece una nueva tecnología que "lo va a cambiar todo". La mayoría no cambia nada. **Saber distinguir una tendencia estructural de un ciclo de atención pasajero no requiere ser analista — requiere saber qué señales mirar.** Esta guía explica cuáles son.
+Cada mes aparece una nueva tecnología que "lo va a cambiar todo". La mayoría no cambia nada. **Saber distinguir una tendencia estructural de un ciclo de atención pasajero no requiere ser analista — requiere saber [qué señales mirar](/articulos/senales-que-anticipan-cambios-reales-no-solo-modas/).** Esta guía explica cuáles son.
 
 ## El problema del hype como estado permanente
 
@@ -43,14 +43,10 @@ El caso del metaverso corporativo es ilustrativo. En 2021 y 2022 generó cobertu
 
 El volumen de inversión en una tecnología es frecuentemente citado como evidencia de su viabilidad. Es evidencia de que los inversores anticipan retorno — que es distinto. El capital de riesgo invierte en expectativas, y las expectativas pueden estar equivocadas de forma masiva y correlacionada, como demostró la burbuja dot-com de 2000 y, en escala menor, la fiebre de blockchain empresarial entre 2017 y 2019.
 
-Una señal más robusta que el volumen de inversión es la _retención de uso_: ¿los usuarios que adoptaron la tecnología siguen usándola seis meses después? ¿Un año después? Según el análisis de Gartner sobre el Hype Cycle de Tecnologías Emergentes de 2024, la IA generativa ya había superado el pico de expectativas infladas y estaba entrando en la fase de desilusión — no porque la tecnología no funcione, sino porque las expectativas superaban los casos de uso reales verificados. **El retorno sobre inversión en despliegues de IA generativa empresarial no era consistente con las expectativas que justificaron las inversiones iniciales**, lo que es exactamente la dinámica del valle de la desilusión.
+Una señal más robusta que el volumen de inversión es la _retención de uso_: ¿los usuarios que adoptaron la tecnología siguen usándola seis meses después? ¿Un año después? Según el análisis de Gartner sobre el [Hype Cycle de Tecnologías Emergentes de 2024](/articulos/el-ciclo-hype-desilusion-integracion-una-guia-practica/), la IA generativa ya había superado el pico de expectativas infladas y estaba entrando en la fase de desilusión — no porque la tecnología no funcione, sino porque las expectativas superaban los casos de uso reales verificados. **El retorno sobre inversión en despliegues de IA generativa empresarial no era consistente con las expectativas que justificaron las inversiones iniciales**, lo que es exactamente la dinámica del valle de la desilusión.
 
 ## El marco de tres preguntas para evaluar cualquier tendencia
 
 Antes de invertir tiempo, dinero o atención en cualquier tendencia tecnológica, tres preguntas concretas. Primera: **¿hay usuarios reales usando esto hoy para resolver problemas reales, o solo demos, pilotos y anuncios?** La distancia entre una demo y un despliegue en producción es con frecuencia donde las tendencias se rompen. Segunda: ¿el problema que esto resuelve es suficientemente frecuente y doloroso para que la gente cambie de comportamiento? Los cambios de comportamiento son costosos — solo ocurren cuando el beneficio es claro y repetible. Tercera: ¿quién tiene incentivo económico en que esto parezca una tendencia, y es la misma persona que tiene incentivo en que funcione? Cuando los incentivos de marketing y los incentivos de ingeniería están alineados, la señal es más confiable.
 
 Ninguna de estas preguntas elimina la incertidumbre inherente al análisis de tendencias. Lo que hacen es reducir la probabilidad de ser arrastrado por el ciclo de hype antes de tener evidencia suficiente para tomar una decisión informada.
-
-Sigue leyendo:
-
-[→ El ciclo hype → desilusión → integración](/articulos/el-ciclo-hype-desilusion-integracion-una-guia-practica/) [→ Señales que anticipan cambios reales](/articulos/senales-que-anticipan-cambios-reales-no-solo-modas/) [→ Cómo los dispositivos moldean lo que haces](/articulos/como-los-dispositivos-moldean-lo-que-haces-sin-que-lo-notes/)

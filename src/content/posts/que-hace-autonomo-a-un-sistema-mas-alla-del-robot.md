@@ -15,7 +15,7 @@ Cuando la gente escucha "sistema autónomo" imagina un robot o un coche sin cond
 
 ## La diferencia técnica que casi nadie explica
 
-Un sistema _automatizado_ ejecuta instrucciones predefinidas dentro de condiciones conocidas. Si el input está dentro del rango esperado, produce el output correcto. Si el entorno cambia de forma no prevista, el sistema falla, se detiene o produce resultados incorrectos. No toma decisiones — aplica reglas. Una cadena de ensamblaje industrial, un sistema de pagos automáticos, un termostato programado: todos son sistemas automatizados.
+Un sistema _automatizado_ ejecuta instrucciones predefinidas dentro de condiciones conocidas. Si el input está dentro del rango esperado, produce el output correcto. Si el entorno cambia de forma no prevista, el sistema falla, se detiene o produce resultados incorrectos. No toma decisiones — aplica reglas. Una cadena de ensamblaje industrial, un sistema de pagos automáticos, un termostato programado: todos son [sistemas automatizados](/articulos/automatizacion-y-autonomia-no-son-lo-mismo-confundirlas-tiene-consecuencias/).
 
 Un sistema _autónomo_ es cualitativamente distinto. Según Springer Nature en su análisis publicado en 2025 sobre el EU AI Act, **los sistemas autónomos se adaptan dinámicamente y aprenden, evolucionando con sus entornos**, mientras que los sistemas automatizados operan dentro de límites fijos predefinidos. La diferencia central es la transferencia de poder de decisión: en la autonomía, la decisión ya no reside en la instrucción programada sino en el sistema mismo.
 
@@ -44,7 +44,3 @@ Esta escala es útil porque hace visible algo que el lenguaje cotidiano oscurece
 La razón por la que esta distinción importa no es académica. En sistemas de salud, un algoritmo que clasifica casos y sugiere tratamientos es, técnicamente, automatización avanzada — sigue reglas estadísticas aplicadas a datos. Pero si ese sistema opera sin revisión humana en cada decisión, se comporta como autónomo en términos prácticos. ProPublica documentó en 2023 el sistema PxDx de Cigna, donde las revisiones de médicos promediaban 1.2 segundos por caso — lo que significaba, en los hechos, que el sistema tomaba la decisión de negar cobertura de forma autónoma aunque un humano nominalmente estuviera en el proceso.
 
 En transporte, la NHTSA reportó 5,202 [incidentes con vehículos autónomos o semiautónomos](/articulos/cuando-los-sistemas-autonomos-fallan-casos-reales/) hasta noviembre de 2025 en Estados Unidos, según datos de Craft Law Firm actualizados en enero de 2026. De esos, 65 resultaron en fatalidades. **El sistema legal no tiene un marco claro para asignar responsabilidad cuando el nivel de autonomía del sistema es ambiguo o disputado por el fabricante**. Esa ambigüedad no es accidental: es una consecuencia directa de no tener definiciones técnicas precisas y vinculantes sobre qué constituye autonomía real.
-
-Sigue leyendo:
-
-[→ Automatización vs autonomía: la frontera que importa](/articulos/automatizacion-y-autonomia-no-son-lo-mismo-confundirlas-tiene-consecuencias/) [→ El problema del control humano en IA autónoma](/articulos/el-problema-del-control-humano-en-ia-autonoma/) [→ Qué trabajos cambia primero la IA](/articulos/que-trabajos-cambia-primero-la-ia-y-por-que-esos/)

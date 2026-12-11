@@ -25,7 +25,7 @@ La trayectoria histórica es larga, pero sus hitos son identificables. El texto 
 
 La televisión incorporó la imagen en movimiento y desplazó gradualmente a la lectura como actividad de tiempo libre dominante en el siglo XX. La web abrió la producción de texto a cualquier persona con conexión, generando una explosión de contenido escrito que duró aproximadamente de 1995 a 2010. Luego llegaron las plataformas de video largo —YouTube se fundó en 2005—, y con ellas la idea de que cualquiera podía publicar video, no solo los medios tradicionales.
 
-El quiebre más reciente fue Vine, lanzado en 2013, que introdujo el video de seis segundos en bucle. Vine cerró en 2017, pero dejó instalada en la cultura una intuición: **el formato más corto también podía ser suficiente**. TikTok tomó esa intuición, la combinó con un algoritmo de recomendación de precisión sin precedentes y construyó la plataforma de mayor crecimiento en la historia de las redes sociales.
+El quiebre más reciente fue Vine, lanzado en 2013, que introdujo el video de seis segundos en bucle. Vine cerró en 2017, pero dejó instalada en la cultura una intuición: **el [formato más corto](/articulos/por-que-todo-el-contenido-se-vuelve-mas-corto-y-mas-rapido/) también podía ser suficiente**. TikTok tomó esa intuición, la combinó con un algoritmo de recomendación de precisión sin precedentes y construyó la plataforma de mayor crecimiento en la historia de las redes sociales.
 
 ## Por qué el video corto ganó
 
@@ -60,7 +60,3 @@ En el lado cultural, hay un movimiento observable de regreso al formato largo en
 Lo que sí es claro es el patrón histórico: ningún formato dominante ha desaparecido completamente al ser desplazado. El texto sigue existiendo. La radio sigue existiendo. La televisión sigue existiendo. Los formatos se estratifican —cada uno encuentra su nicho y su audiencia— y el nuevo dominante no elimina a los anteriores, sino que cambia su posición relativa y obliga a redefinir para qué sirve cada uno.
 
 > Cada formato que ganó no mató al anterior. Lo empujó a encontrar para qué era realmente bueno.
-
-Sigue leyendo:
-
-[→ Por qué todo el contenido se vuelve más corto y más rápido](/articulos/por-que-todo-el-contenido-se-vuelve-mas-corto-y-mas-rapido/) [→ Cuando la vida entera se convierte en contenido](/articulos/cuando-la-vida-entera-se-convierte-en-contenido/) [→ El fin de lo "viral" como fenómeno orgánico](/articulos/el-fin-de-lo-viral-como-fenomeno-organico/)

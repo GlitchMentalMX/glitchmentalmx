@@ -54,7 +54,3 @@ Un estudio publicado en el _Journal of Public Health_ en 2025 describió esto co
 La consecuencia más importante de entender el diseño adictivo es que desplaza la culpa del lugar equivocado. El problema no es la falta de fuerza de voluntad del usuario. **La fuerza de voluntad opera en la corteza prefrontal; el diseño adictivo ataca precisamente esa región y la fatiga.** Es una competencia asimétrica entre el usuario individual y equipos de ingeniería con acceso a datos de billones de interacciones humanas.
 
 Tristan Harris, ex diseñador de ética en Google y cofundador del Center for Humane Technology, lo formuló con precisión: los teléfonos inteligentes y las pantallas de notificaciones deberían poner primero los valores del usuario, no sus impulsos. Esa es exactamente la diferencia entre un diseño que sirve al usuario y un diseño que lo extrae. Reconocerla no da soluciones inmediatas, pero sí cambia dónde buscarlas: no en la disciplina personal, sino en la arquitectura del entorno digital que decides habitar.
-
-Sigue leyendo:
-
-[→ Ansiedad digital: qué le hacen las notificaciones al cerebro](/articulos/ansiedad-digital-que-le-hacen-las-notificaciones-al-cerebro/) [→ Tu atención ya no te pertenece: la fragmentación digital](/articulos/tu-atencion-ya-no-te-pertenece-la-fragmentacion-digital/) [→ Economía de la atención: quién compite por tu tiempo](/articulos/economia-de-la-atencion-quien-compite-por-tu-tiempo/)

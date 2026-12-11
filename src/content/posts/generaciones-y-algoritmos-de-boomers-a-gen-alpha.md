@@ -15,7 +15,7 @@ heroImageAlt: >-
 
 ## Antes de empezar: qué significa crecer con o sin algoritmos
 
-El concepto de generación, tal como lo aplicamos hoy, parte de una idea del sociólogo Karl Mannheim: **las personas nacidas en periodos similares comparten experiencias históricas que moldean su visión del mundo**. Lo que Mannheim no podía prever es que, para las generaciones más recientes, esa experiencia compartida sería, en gran medida, mediada por sistemas automatizados de recomendación, no por eventos históricos en el sentido tradicional.
+El concepto de generación, tal como lo aplicamos hoy, parte de una idea del sociólogo Karl Mannheim: **las personas nacidas en periodos similares comparten experiencias históricas que moldean su visión del mundo**. Lo que Mannheim no podía prever es que, para las generaciones más recientes, esa experiencia compartida sería, en gran medida, mediada por [sistemas automatizados de recomendación](/articulos/ya-no-eliges-que-ver-asi-funciona-la-recomendacion-algoritmica/), no por eventos históricos en el sentido tradicional.
 
 La distinción clave que estructura esta guía no es entre "nativos digitales" e "inmigrantes digitales" — esa dicotomía ya está desgastada y simplifica demasiado. _La distinción real es entre generaciones que adoptaron la tecnología como herramienta y generaciones que crecieron dentro de ella como entorno._ No es lo mismo aprender a usar un martillo que haber nacido en una carpintería.
 
@@ -78,7 +78,3 @@ La diferencia entre crecer con algoritmos y crecer sin ellos no es solo tecnoló
 Eso no significa que las generaciones más jóvenes sean más ingenuas o más manipulables. Significa que el punto de partida para la construcción de criterio propio es diferente — y que las habilidades necesarias para navegar ese entorno (escepticismo algorítmico, gestión de la atención, lectura lenta) no se desarrollan de forma espontánea en ninguna generación. Se enseñan, se practican o no se desarrollan.
 
 La pregunta que todas las generaciones comparten, independientemente de cuándo nacieron, es la misma: ¿quién decide qué información llega a ti, con qué frecuencia y en qué orden? La respuesta, cada vez más, no es un editor ni un amigo. Es un sistema de optimización que nunca te ha conocido.
-
-Sigue leyendo:
-
-[→ Economía de la atención: quién compite por tu tiempo](/articulos/economia-de-la-atencion-quien-compite-por-tu-tiempo/) [→ Identidad digital: quién eres online vs offline](/articulos/identidad-digital-quien-eres-online-vs-offline/) [→ Ya no eliges qué ver: así funciona la recomendación algorítmica](/articulos/ya-no-eliges-que-ver-asi-funciona-la-recomendacion-algoritmica/)

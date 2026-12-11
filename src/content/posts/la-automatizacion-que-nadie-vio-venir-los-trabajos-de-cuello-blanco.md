@@ -46,8 +46,5 @@ Valeria Moy, directora del Instituto Mexicano para la Competitividad (IMCO), lo 
 
 El horizonte no es el colapso del empleo profesional. Es su reorganización profunda: menos posiciones de nivel inicial, más exigencia de habilidades que complementan a la IA en lugar de competir con ella, y una brecha creciente entre quienes tienen acceso a esas habilidades y quienes no. En México, esa brecha tiene nombre y apellido: es la misma brecha educativa y de conectividad que ya existe, amplificada por una tecnología que avanza más rápido que las instituciones diseñadas para gestionarla.
 
-Sigue leyendo:
-
-[→ Computación cuántica: el poder que rompe el cifrado moderno](/articulos/computacion-cuantica-el-poder-que-rompe-el-cifrado-moderno/) [→ Fusión nuclear: la energía que siempre fue para después](/articulos/fusion-nuclear-la-energia-que-siempre-fue-para-despues/) [→ Interfaces cerebro-computadora: leer la mente tiene un precio](/articulos/interfaces-cerebro-computadora-leer-la-mente-tiene-un-precio/) [→ Solar + baterías: la revolución energética que México no está aprovechando](/articulos/solar-baterias-la-revolucion-energetica-que-mexico-no-esta-aprovechando/) [→ Biología sintética: el código genético como lenguaje de programación](/articulos/biologia-sintetica-el-codigo-genetico-como-lenguaje-de-programacion/)
 
 Para ver qué actividades de contabilidad, redacción, marketing, derecho y software están más expuestas, consulta el [Índice de Exposición Laboral a la IA](/indice-exposicion-laboral-ia/).

@@ -49,7 +49,3 @@ En la región, la mayoría de los gobiernos nacionales, sistemas bancarios, univ
 La soberanía digital no es un concepto abstracto. Es la capacidad de un país de determinar quién tiene acceso a sus datos y bajo qué condiciones. La dependencia cloud actual de América Latina implica que esa soberanía es parcial en el mejor de los casos. Construirla requiere inversión en infraestructura local, marcos regulatorios que incentiven la localización de datos y la voluntad política de asumir los costos de transición. Ningún país latinoamericano tiene todavía una estrategia coherente y financiada para lograrlo.
 
 > Delegar tu infraestructura digital a tres empresas de otro país no es una decisión tecnológica. Es una decisión de soberanía que la mayoría de los gobiernos tomó sin darse cuenta de lo que estaba cediendo.
-
-Sigue leyendo:
-
-[→ Los cables que sostienen internet y nadie protege bien](/articulos/los-cables-que-sostienen-internet-y-nadie-protege-bien/)

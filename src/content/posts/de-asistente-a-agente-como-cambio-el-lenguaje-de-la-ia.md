@@ -42,7 +42,3 @@ Esto tiene consecuencias legales y éticas concretas. Si un sistema "agente" tom
 Tres preguntas concretas para evaluar si un sistema merece el nombre de agente. Primera: **¿puede replantear sus objetivos intermedios si el entorno cambia, sin que un humano lo instruya explícitamente?** Segunda: ¿tiene memoria entre sesiones que le permite aprender del resultado de acciones anteriores y ajustar estrategia? Tercera: ¿existe algún mecanismo de rendición de cuentas — log de decisiones, auditoría, posibilidad de revertir acciones — cuando el sistema actúa de forma incorrecta?
 
 Si la respuesta a las tres es no, el sistema puede ser útil, eficiente y sofisticado — pero no es un agente en el sentido que el término implica. Es una herramienta bien diseñada con un nombre más atractivo. Reconocer esa diferencia no es pedantería técnica: es la base mínima para evaluar con criterio lo que la industria ofrece y lo que realmente entrega.
-
-Sigue leyendo:
-
-[→ Qué significa "entender" para un modelo de lenguaje](/articulos/que-significa-entender-para-un-modelo-de-lenguaje/) [→ IA que sustituye vs IA que amplifica: dos relatos](/articulos/ia-que-sustituye-vs-ia-que-amplifica-dos-relatos-un-negocio/) [→ Qué hace autónomo a un sistema](/articulos/que-hace-autonomo-a-un-sistema-mas-alla-del-robot/)

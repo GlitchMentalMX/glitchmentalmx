@@ -50,7 +50,3 @@ El impacto más directo para la región será en los sectores de servicios cogni
 La pregunta que el sector tecnológico evita con más consistencia no es si los agentes funcionan. Es quién responde cuando se equivocan. Un agente que envía un correo a los destinatarios incorrectos, que aprueba una transacción fuera de los parámetros, que toma una decisión de contratación basada en un sesgo no detectado en sus datos de entrenamiento: genera daño real, medible, a veces irreversible.
 
 Gartner pronostica que para el cierre de 2026 habrá más de 1,000 demandas legales a nivel global relacionadas con fallos de seguridad inducidos por IA. El marco legal para asignar responsabilidad en esos casos —¿la empresa que desplegó el agente?, ¿el proveedor del modelo?, ¿el equipo que configuró los parámetros?— sigue siendo una zona gris en todos los sistemas jurídicos del mundo. La infraestructura técnica de los agentes avanza a velocidad exponencial. La infraestructura institucional para contenerlos avanza a velocidad burocrática. Esa brecha es el verdadero horizonte de riesgo.
-
-Sigue leyendo:
-
-[→ La IA que no necesita internet: soberanía en tu bolsillo](/articulos/la-ia-que-no-necesita-internet-soberania-en-tu-bolsillo/) [→ El video generado por IA y el fin de la producción barata](/articulos/el-video-generado-por-ia-y-el-fin-de-la-produccion-barata/)

@@ -56,7 +56,3 @@ Esto no significa que los avances sean falsos: son reales y en algunos dominios 
 La confusión sobre qué es la IA tiene consecuencias prácticas. Sobreestimar sus capacidades lleva a delegar decisiones que no deberían delegarse. Subestimarla lleva a ignorar transformaciones que ya están ocurriendo en sectores enteros de la economía. Y el hype constante — amplificado por empresas que tienen incentivos financieros para que el término suene mágico — hace que el debate público sobre regulación, ética y distribución de beneficios sea casi imposible de sostener con rigor.
 
 **La IA es una herramienta extraordinariamente poderosa para tareas bien definidas con datos suficientes.** No es una entidad. No tiene agenda. No va a desarrollar objetivos propios mientras tú duermes. Pero sí puede reproducir y escalar los sesgos y errores de quienes la diseñan y los datos con que se entrena. Eso, en términos de consecuencias reales, es suficientemente serio como para prestarle atención — sin necesidad de agregarle robots asesinos al argumento.
-
-Sigue leyendo:
-
-[→ Cómo funcionan los LLMs realmente: guía sin rodeos](/articulos/como-funcionan-los-llms-realmente-guia-sin-rodeos/) [→ Las limitaciones reales de la IA que nadie anuncia](/articulos/las-limitaciones-reales-de-la-ia-que-nadie-anuncia/) [→ De "asistente" a "agente": cómo cambió el lenguaje de la IA](/articulos/de-asistente-a-agente-como-cambio-el-lenguaje-de-la-ia/)

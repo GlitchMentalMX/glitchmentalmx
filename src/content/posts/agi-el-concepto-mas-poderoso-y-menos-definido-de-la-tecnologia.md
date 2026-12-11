@@ -51,7 +51,3 @@ Que el AGI llegue en 2027, en 2035 o en 2050 cambia la escala temporal de esos e
 ## Por qué importa en México y LATAM: el riesgo de la narrativa importada
 
 En la región, el debate sobre el AGI llega principalmente a través de los marcos narrativos que producen las empresas tecnológicas de Silicon Valley y los medios angloparlantes que las cubren. Esos marcos tienen un sesgo específico: mezclan la descripción técnica con el interés comercial de las empresas que están recaudando capital basándose en la proximidad del AGI, y con el interés geopolítico de Estados Unidos en liderar la carrera de la IA. **América Latina necesita analizar el AGI con sus propias preguntas, no con las preguntas que Silicon Valley quiere que hagamos.** Las preguntas relevantes para la región no son cuándo llega el AGI sino quién lo controla cuando llegue, qué capacidad tiene la región de influir en esa tecnología, y cómo se construye soberanía tecnológica antes de que el debate se cierre.
-
-Sigue leyendo:
-
-[→ Gemelos digitales: cuando la fábrica existe antes de construirse](/articulos/gemelos-digitales-cuando-la-fabrica-existe-antes-de-construirse/)

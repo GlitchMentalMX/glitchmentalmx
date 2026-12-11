@@ -11,7 +11,7 @@ heroImageAlt: >-
   Qué IA usar: mujer de pie frente a monitor con múltiples pestañas de chat
   abiertas, postura activa, escritorio compacto
 ---
-Las IAs ya no son intercambiables. ChatGPT, Claude, Gemini, Copilot y DeepSeek resuelven cosas distintas con resultados distintos, y elegir mal no solo es perder tiempo — es perder calidad. Esta guía no habla de benchmarks abstractos: habla de qué abrir cuando tienes una tarea concreta frente a ti.
+Las IAs ya no son intercambiables. [ChatGPT](/articulos/como-usar-chatgpt-de-verdad-prompts-que-funcionan/), [Claude](/articulos/para-que-sirve-claude-si-no-eres-programador/), Gemini, Copilot y DeepSeek resuelven cosas distintas con resultados distintos, y elegir mal no solo es perder tiempo — es perder calidad. Esta guía no habla de benchmarks abstractos: habla de qué abrir cuando tienes una tarea concreta frente a ti.
 
 ## El problema real: todas las IAs parecen iguales hasta que no lo son
 
@@ -59,7 +59,7 @@ _Úsalo para:_ código de producción y revisión de repositorios completos (Cla
 
 ## Para trabajo integrado en Microsoft 365: Copilot
 
-Si tu flujo de trabajo vive en Word, Excel, PowerPoint, Outlook y Teams, la respuesta no es abrir una pestaña separada — es activar Copilot directamente en los archivos que ya tienes abiertos. Desde enero de 2026, según el blog oficial de Microsoft 365, el **modo agente de Copilot en Word, Excel y PowerPoint permite editar y refinar documentos de forma iterativa**, razonando sobre los cambios y mostrando al usuario qué está haciendo y por qué.
+Si tu flujo de trabajo vive en Word, Excel, PowerPoint, Outlook y Teams, la respuesta no es abrir una pestaña separada — es activar Copilot directamente en los archivos que ya tienes abiertos. Desde enero de 2026, según el blog oficial de Microsoft 365, el **modo agente de [Copilot en Word, Excel y PowerPoint](/articulos/microsoft-copilot-para-que-sirve-y-que-planes-existen/) permite editar y refinar documentos de forma iterativa**, razonando sobre los cambios y mostrando al usuario qué está haciendo y por qué.
 
 Copilot no es la IA más potente del mercado en términos de razonamiento puro. Es la más integrada al flujo de trabajo de oficina. Para alguien cuyo día transcurre dentro del ecosistema Microsoft, cambiar de herramienta tiene un costo de fricción real que Copilot elimina.
 
@@ -70,7 +70,3 @@ _Úsalo para:_ redacción y edición en Word, análisis de datos en Excel, creac
 Antes de abrir cualquier IA para una tarea específica, hazte estas tres preguntas. Primera: **¿el resultado final es texto o código?** Si es texto extenso o análisis de documentos, Claude. Si es código de producción, Claude o DeepSeek Coder según el presupuesto. Segunda: **¿necesitas datos actuales o acceso a internet?** ChatGPT y Gemini tienen búsqueda web integrada; Claude tiene acceso limitado en su versión estándar. Tercera: **¿en qué ecosistema vive tu trabajo?** Google Workspace apunta a Gemini, Microsoft 365 apunta a Copilot. Si eres independiente de esos ecosistemas, el terreno está abierto.
 
 No hay una IA que gane en todo. Hay IAs que ganan en cosas específicas, y saber cuál es cuál es la diferencia entre usar estas herramientas bien y usarlas por costumbre.
-
-Sigue leyendo:
-
-[→ Cómo usar ChatGPT de verdad: prompts que funcionan](/articulos/como-usar-chatgpt-de-verdad-prompts-que-funcionan/) [→ Para qué sirve Claude si no eres programador](/articulos/para-que-sirve-claude-si-no-eres-programador/) [→ Microsoft Copilot: para qué sirve y qué planes existen](/articulos/microsoft-copilot-para-que-sirve-y-que-planes-existen/)
