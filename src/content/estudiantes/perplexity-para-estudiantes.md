@@ -15,7 +15,7 @@ heroImageAlt: Perplexity — Descuentos para estudiantes
 
 ## ¿Perplexity tiene descuento o plan gratis para estudiantes?
 
-Descuento sí, gratis no. Perplexity ofrece Education Pro a estudiantes y profesores verificados, y su centro de ayuda lo lista a $10 al mes con verificación de SheerID; la página no aclara la moneda. Incluye todo lo de Pro (Perplexity Computer, Learn Mode, búsquedas Pro ilimitadas, subida de archivos y modelos premium) más consejos pensados para estudiar.
+Descuento sí, gratis no. Perplexity ofrece Education Pro a [estudiantes y profesores verificados](/articulos/ia-en-las-aulas-de-latam-uso-masivo-regulacion-nula/), y su centro de ayuda lo lista a $10 al mes con verificación de SheerID; la página no aclara la moneda. Incluye todo lo de Pro (Perplexity Computer, [Learn Mode](/articulos/perdida-de-habilidades-ia/), búsquedas Pro ilimitadas, subida de archivos y modelos premium) más consejos pensados para estudiar.
 
 Ojo con lo que ya no está escrito: el centro de ayuda de hoy no publica el porcentaje de descuento ni el precio del plan Pro normal, así que no los afirmamos aquí.
 

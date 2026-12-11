@@ -15,7 +15,7 @@ Midjourney es distinto al resto de esta lista en un punto clave: no tiene versi�
 
 ## Qué incluye el plan pagado
 
-El plan Basic da alrededor de 3.3 horas al mes (200 minutos) de generación con GPU rápida, resolución de video estándar, derechos de uso comercial general sobre lo que generas, y hasta tres generaciones simultáneas en cola. Cuando se te acaban las horas rápidas, puedes seguir generando en modo relajado (más lento) o comprar horas adicionales — no te corta el acceso de golpe, pero sí te hace esperar más por cada imagen.
+El plan Basic da alrededor de 3.3 horas al mes (200 minutos) de generación con GPU rápida, resolución de video estándar, [derechos de uso comercial general sobre lo que generas](/articulos/la-fotografia-de-stock-murio-y-nadie-fue-al-velorio/), y hasta tres generaciones simultáneas en cola. Cuando se te acaban las horas rápidas, puedes seguir generando en modo relajado (más lento) o comprar horas adicionales — no te corta el acceso de golpe, pero sí te hace esperar más por cada imagen.
 
 ## El tiempo de GPU, no el número de imágenes, es lo que estás comprando
 

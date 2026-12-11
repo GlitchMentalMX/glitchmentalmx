@@ -21,6 +21,7 @@ import { getCollection, render } from 'astro:content';
 import { ALIAS_ENTRENA_IA } from '../../data/alias-entrena-ia';
 import { relatedInsightVisualByPostId } from '../../lib/relatedInsightVisual';
 import { relatedPostsForPost } from '../../lib/relatedPosts';
+import { puenteParaHerramienta } from '../../data/puente-editorial';
 import {
   formatDate,
   readingTime,
@@ -725,6 +726,16 @@ const estudiantesDeHerramienta =
     ? (await getCollection('estudiantes', ({ data }) => !data.draft)).find((p) => p.data.herramientaId === herramientaId)
     : undefined;
 
+// Puente ficha → editorial (src/data/puente-editorial.ts): las fichas de Precios
+// de IA y Descuentos para estudiantes cierran con 2 artículos afines al tipo de
+// herramienta, para que quien llega por un precio descubra el contenido editorial.
+const puenteEditorial =
+  (kind === 'preciosIA' || kind === 'estudiantes') && herramientaId
+    ? (await getCollection('posts', ({ data }) => !data.draft)).filter((p) =>
+        puenteParaHerramienta(herramientaId, (post as any).body ?? '').includes(p.id),
+      )
+    : [];
+
 // Enlaces automáticos artículo → familia "IA sin letra chiquita": cuando el
 // título de un artículo editorial nombra una herramienta que también tiene
 // ficha en precios-ia/codigos-descuento/prueba-gratis/entrena-ia, se enlazan
@@ -965,6 +976,17 @@ if (toolKinds.includes(kind) && herramienta) {
         <p class="sigue-debate-label">Sigue el debate · serie <a href="/series/futuro-humanidad-ia-filosofos/">Sin Oráculos</a></p>
         <ul>
           {sinOraculosEnlaces.map((p) => (
+            <li><a href={`/articulos/${p.id}/`}>{p.data.title} →</a></li>
+          ))}
+        </ul>
+      </aside>
+    )}
+
+    {puenteEditorial.length > 0 && (
+      <aside class="sigue-debate container" aria-label="Para ir más allá" data-blk="articulo-seguir">
+        <p class="sigue-debate-label">Para ir más allá · del precio al contexto</p>
+        <ul>
+          {puenteEditorial.map((p) => (
             <li><a href={`/articulos/${p.id}/`}>{p.data.title} →</a></li>
           ))}
         </ul>

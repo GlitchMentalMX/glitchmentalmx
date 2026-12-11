@@ -16,7 +16,7 @@ OpenAI no vende ChatGPT Plus con un plan anual — a diferencia de Claude, Perpl
 
 ## Qué incluye el plan pagado
 
-ChatGPT Plus da acceso al modelo de razonamiento más avanzado de OpenAI, con límites de uso mucho más altos que la versión gratuita — que sigue existiendo, con un modelo más ligero y topes bajos de mensajes por día. Plus suma generación de imágenes con menos restricciones, investigación profunda ampliada, memoria más larga entre conversaciones, proyectos y tareas programadas, y acceso a Codex para trabajo de código. La versión gratuita te deja probar la herramienta; Plus está pensado para usarla todos los días sin toparte con el límite a media tarde, que es la queja más común de quien se queda en el plan gratuito.
+ChatGPT Plus da acceso al [modelo de razonamiento más avanzado de OpenAI](/articulos/chatgpt-la-ia-mas-usada-del-mundo-y-la-mas-caotica-de-silicon-valley/), con límites de uso mucho más altos que la versión gratuita — que sigue existiendo, con un modelo más ligero y topes bajos de mensajes por día. Plus suma generación de imágenes con menos restricciones, investigación profunda ampliada, memoria más larga entre conversaciones, proyectos y tareas programadas, y acceso a Codex para trabajo de código. La versión gratuita te deja probar la herramienta; Plus está pensado para usarla todos los días sin toparte con el límite a media tarde, que es la queja más común de quien se queda en el plan gratuito.
 
 ## El precio en pesos no es fijo, aunque tú no cambies nada
 

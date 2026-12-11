@@ -16,7 +16,7 @@ heroImageAlt: ElevenLabs — Descuentos para estudiantes
 
 ## ¿ElevenLabs tiene descuento o plan gratis para estudiantes?
 
-Menos de lo que anunció. La página oficial para estudiantes presentó en septiembre de 2026 acceso gratis por 3 meses a tres productos —ElevenCreative, ElevenAgents y ElevenAPI—, para generar voz, música, efectos, imagen, video y agentes de IA. Hoy esa oferta ya no aparece en la página activa, aunque el blog original (actualizado el 3 de noviembre) todavía la describe. Lo que sí sigue en pie, con duración y requisito claros, es un año gratis de ElevenReader Ultra, la app de lectura en voz alta; no es la plataforma de creación. El resto de la página son programas selectivos, no un descuento que reclames solo.
+Menos de lo que anunció. La página oficial para estudiantes presentó en septiembre de 2026 acceso gratis por 3 meses a tres productos —ElevenCreative, ElevenAgents y ElevenAPI—, para [generar voz](/articulos/tu-voz-ya-no-es-tuya-biometria-banca-rota/), música, efectos, imagen, video y agentes de IA. Hoy esa oferta ya no aparece en la página activa, aunque el blog original (actualizado el 3 de noviembre) todavía la describe. Lo que sí sigue en pie, con duración y requisito claros, es un año gratis de ElevenReader Ultra, la app de lectura en voz alta; no es la plataforma de creación. El resto de la página son programas selectivos, no un descuento que reclames solo.
 
 ## ¿Aplica en México?
 

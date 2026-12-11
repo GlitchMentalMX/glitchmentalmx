@@ -30,7 +30,7 @@ El matiz: el plan incluido depende del país de tu institución, y Google se res
 
 1. Entra a one.google.com/ai-student desde el enlace de la página oficial.
 2. Verifica que eres estudiante con SheerID; el centro de ayuda pide una dirección de correo válida de tu institución educativa. Google no publica una lista de universidades mexicanas aceptadas.
-3. Usa una cuenta de Google personal, no la de Workspace for Education que te dio la escuela: esa queda fuera.
+3. Usa una cuenta de Google personal, no la de [Workspace for Education](/articulos/gemini-en-google-workspace-lo-que-cambia-para-equipos/) que te dio la escuela: esa queda fuera.
 4. Agrega una forma de pago válida; es obligatoria al registrarte.
 
 También quedas fuera si perteneces a un grupo familiar, compras a nombre de una empresa o tienes un paquete de Pixel con descuento. Reclámalo antes del 31 de diciembre de 2026.

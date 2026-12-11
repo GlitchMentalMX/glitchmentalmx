@@ -22,7 +22,7 @@ Hay plan gratis, pero con dos caminos muy distintos según tu nivel. Canva Educa
 
 Para K-12, sí en principio: Canva dice que Canva Education "está disponible en todo el mundo y no está restringido a ningún país" (en inglés: "available all over the world and isn't restricted to any country"). No menciona a México por nombre. Para universidad, depende de tu institución, no de tu país: Canva no publica una lista de universidades mexicanas con Canva for Campus.
 
-Ojo: el programa gira alrededor de los docentes. Los alumnos de K-12 no se registran solos con un descuento; entran por invitación de un maestro verificado.
+Ojo: [el programa gira alrededor de los docentes](/articulos/la-ia-no-ahorra-tiempo-al-maestro-borra-un-oficio/). Los alumnos de K-12 no se registran solos con un descuento; entran por invitación de un maestro verificado.
 
 ## Cómo reclamarlo
 

@@ -15,7 +15,7 @@ El precio de lista del plan Creator es de $22 USD al mes, pero ElevenLabs promoc
 
 ## Qué incluye el plan pagado
 
-El plan Creator da clonación de voz de nivel profesional y 121,000 créditos mensuales para generar audio — frente a los 10,000 créditos del plan gratuito, que además no incluye licencia de uso comercial ni la opción de clonación de voz avanzada. Es la diferencia entre poder usar lo que generas en un proyecto real (un video, un podcast, un anuncio) y quedarte limitado a pruebas personales sin poder monetizar el resultado.
+El plan Creator da [clonación de voz de nivel profesional](/articulos/la-voz-no-compitio-con-la-ia-se-apropiaron/) y 121,000 créditos mensuales para generar audio — frente a los 10,000 créditos del plan gratuito, que además no incluye licencia de uso comercial ni la opción de clonación de voz avanzada. Es la diferencia entre poder usar lo que generas en un proyecto real (un video, un podcast, un anuncio) y quedarte limitado a pruebas personales sin poder monetizar el resultado.
 
 ## Aquí el precio depende de cuánto generas, no de qué tan seguido entras
 

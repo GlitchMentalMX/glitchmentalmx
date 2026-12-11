@@ -16,7 +16,7 @@ heroImageAlt: Notion — Descuentos para estudiantes
 
 ## ¿Notion tiene descuento o plan gratis para estudiantes?
 
-Sí: Notion da un Education Plan gratis (antes lo llamaba "Plus gratis"; el beneficio es el mismo, solo cambió el nombre), limitado a un solo miembro por espacio de trabajo, a estudiantes y docentes de universidades acreditadas. No es una prueba. La ayuda oficial dice que no tiene fecha de fin, aunque hay que re-verificar tu estatus una vez al año con el correo escolar. No es para prepa ni secundaria: la página excluye explícitamente a estudiantes de educación básica y media.
+Sí: Notion da un Education Plan gratis (antes lo llamaba "Plus gratis"; el beneficio es el mismo, solo cambió el nombre), limitado a un solo miembro por espacio de trabajo, a [estudiantes y docentes de universidades acreditadas](/articulos/las-habilidades-que-mas-importan-en-la-era-de-la-ia/). No es una prueba. La ayuda oficial dice que no tiene fecha de fin, aunque hay que re-verificar tu estatus una vez al año con el correo escolar. No es para prepa ni secundaria: la página excluye explícitamente a estudiantes de educación básica y media.
 
 ## ¿Aplica en México?
 

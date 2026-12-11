@@ -19,7 +19,7 @@ Todo. La versión gratuita de DeepSeek no es una versión recortada de un produc
 
 ## Que sea gratis no significa que no tenga costo — solo que no lo pagas tú directamente
 
-La pregunta que vale más la pena que "cuánto cuesta" es cómo se sostiene una herramienta que no cobra. En el caso de DeepSeek, el modelo de negocio de la empresa no depende de las suscripciones individuales sino de otros frentes (infraestructura, negocio empresarial, API), así que el hecho de que hoy sea gratis no es una garantía permanente — es una decisión de negocio que puede cambiar. Por eso esta página se revisa junto con el resto de la serie: si algún día DeepSeek anuncia un plan de pago para el público general, el precio se actualiza aquí.
+La pregunta que vale más la pena que "cuánto cuesta" es [cómo se sostiene una herramienta que no cobra](/articulos/deepseek-r1-sacude-silicon-valley-la-ia-china-que-costo-6-millones-y-tumbo-acciones/). En el caso de DeepSeek, el modelo de negocio de la empresa no depende de las suscripciones individuales sino de otros frentes (infraestructura, negocio empresarial, API), así que el hecho de que hoy sea gratis no es una garantía permanente — es una decisión de negocio que puede cambiar. Por eso esta página se revisa junto con el resto de la serie: si algún día DeepSeek anuncia un plan de pago para el público general, el precio se actualiza aquí.
 
 ## ¿DeepSeek entrena su IA con lo que le escribes?
 

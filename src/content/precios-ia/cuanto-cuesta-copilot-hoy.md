@@ -15,7 +15,7 @@ Este es el dato más importante del artículo: **Copilot Pro, como plan independ
 
 ## Qué incluye el plan pagado
 
-Microsoft 365 Premium suma Copilot integrado directamente en cada aplicación de Office — redactar en Word, analizar datos en Excel, armar presentaciones en PowerPoint — con un volumen de uso mucho mayor al que ofrece el Copilot gratuito, que vive solo como chat web básico sin conexión a tus documentos. El plan también incluye hasta 6 TB de almacenamiento en la nube repartibles entre varias personas, generación de imágenes con IA sin las restricciones del plan gratuito, y videollamadas con Copilot disponible todo el tiempo dentro de Teams. Es, en la práctica, la suscripción de Microsoft 365 de toda la vida con IA integrada de fábrica, no un complemento aparte.
+Microsoft 365 Premium suma [Copilot integrado directamente en cada aplicación de Office](/articulos/microsoft-copilot-para-que-sirve-y-que-planes-existen/) — redactar en Word, analizar datos en Excel, armar presentaciones en PowerPoint — con un volumen de uso mucho mayor al que ofrece el Copilot gratuito, que vive solo como chat web básico sin conexión a tus documentos. El plan también incluye hasta 6 TB de almacenamiento en la nube repartibles entre varias personas, generación de imágenes con IA sin las restricciones del plan gratuito, y videollamadas con Copilot disponible todo el tiempo dentro de Teams. Es, en la práctica, la suscripción de Microsoft 365 de toda la vida con IA integrada de fábrica, no un complemento aparte.
 
 ## Buscas "Copilot Pro" porque así se llamaba, pero eso ya cambió
 

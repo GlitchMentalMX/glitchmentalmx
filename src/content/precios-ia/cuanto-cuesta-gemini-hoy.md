@@ -18,11 +18,11 @@ El sitio oficial de Google detecta tu ubicación y, si entras desde México, te 
 
 ## Qué incluye el plan pagado
 
-Google AI Pro da 4 veces más acceso a Gemini que la versión gratuita. La página oficial ya describe ese acceso como a **Gemini 4 Argon** —el modelo que Google posiciona para "flujos de trabajo complejos"— sumado al acceso ampliado que ya traía a Gemini 3.1 Pro y a Deep Research. El plan sigue dando 5 TB de almacenamiento compartido entre Gmail, Drive y Fotos, generación ampliada de imagen, video y música, y límites mucho más altos dentro de Gemini Notebook (antes NotebookLM). La versión gratuita de Gemini sigue siendo funcional para preguntas del día a día, pero se queda corta rápido si generas imágenes o video con frecuencia, o si necesitas el modelo más capaz para tareas de análisis largo.
+Google AI Pro da 4 veces más acceso a Gemini que la versión gratuita. La página oficial ya describe ese acceso como a **Gemini 4 Argon** —el modelo que Google posiciona para "flujos de trabajo complejos"— sumado al acceso ampliado que ya traía a [Gemini 3.1 Pro](/articulos/gemini-3-de-google-todo-lo-que-necesitas-saber-en-2026/) y a Deep Research. El plan sigue dando 5 TB de almacenamiento compartido entre Gmail, Drive y Fotos, generación ampliada de imagen, video y música, y límites mucho más altos dentro de Gemini Notebook (antes NotebookLM). La versión gratuita de Gemini sigue siendo funcional para preguntas del día a día, pero se queda corta rápido si generas imágenes o video con frecuencia, o si necesitas el modelo más capaz para tareas de análisis largo.
 
 ## El plan trae más que el chat, y eso es justo lo que se le olvida a la gente
 
-Cuando alguien pregunta cuánto cuesta Gemini, casi siempre piensa solo en el chatbot — pero Google AI Pro es, en realidad, un plan de almacenamiento y productividad con IA integrada, no una suscripción aislada a un chat. Los 5 TB de espacio por sí solos ya tienen valor de mercado equivalente a una suscripción de Google One independiente, así que comparar el precio de Gemini contra el de un chatbot de un solo uso sin más beneficios no es una comparación justa.
+Cuando alguien pregunta cuánto cuesta Gemini, casi siempre piensa solo en el chatbot — pero Google AI Pro es, en realidad, [un plan de almacenamiento y productividad con IA integrada](/articulos/gemini-en-docs-y-sheets-google-reescribe-tu-trabajo/), no una suscripción aislada a un chat. Los 5 TB de espacio por sí solos ya tienen valor de mercado equivalente a una suscripción de Google One independiente, así que comparar el precio de Gemini contra el de un chatbot de un solo uso sin más beneficios no es una comparación justa.
 
 ## ¿Gemini entrena su IA con lo que le escribes?
 

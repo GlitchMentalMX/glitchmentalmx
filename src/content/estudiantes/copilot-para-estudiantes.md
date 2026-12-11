@@ -16,7 +16,7 @@ heroImageAlt: Copilot — Descuentos para estudiantes
 
 ## ¿Copilot tiene descuento o plan gratis para estudiantes?
 
-Descuento, y no sobre Copilot suelto. Microsoft no vende "Copilot para estudiantes": lo que ofrece es 50% de descuento en Microsoft 365 Personal para estudiantes de educación superior, y ese plan trae Copilot en Word, Excel, PowerPoint, OneNote y Outlook, además de creación y edición de imágenes en el chat de Copilot y 1 TB en la nube. Esta página habla del asistente Copilot; las condiciones de Microsoft 365 en sí las cubre su propio artículo.
+Descuento, y no sobre Copilot suelto. Microsoft no vende "Copilot para estudiantes": lo que ofrece es 50% de descuento en Microsoft 365 Personal para estudiantes de educación superior, y ese plan trae [Copilot en Word, Excel, PowerPoint, OneNote y Outlook](/articulos/copilot-es-entretenimiento-lo-dice-el-contrato-de-microsoft/), además de creación y edición de imágenes en el chat de Copilot y 1 TB en la nube. Esta página habla del asistente Copilot; las condiciones de Microsoft 365 en sí las cubre su propio artículo.
 
 ## ¿Aplica en México?
 

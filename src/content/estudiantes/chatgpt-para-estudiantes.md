@@ -26,7 +26,7 @@ La verificación es con SheerID, y tu cuenta de ChatGPT no tiene que usar el cor
 
 ## Qué sí existe en lugar de eso
 
-- **El plan gratuito de ChatGPT.** Es para cualquier persona, no es una oferta estudiantil. Sirve para probar antes de pagar.
+- **El plan gratuito de ChatGPT.** Es para cualquier persona, no es una oferta estudiantil. [Sirve para probar](/articulos/como-usar-chatgpt-de-verdad-prompts-que-funcionan/) antes de pagar.
 - **ChatGPT Plus al precio normal**, sin descuento por ser estudiante (el propio artículo de ayuda cita USD 20 al mes como la tarifa de renovación). Revisa el costo vigente en la guía de precios enlazada abajo.
 - **El Colectivo Estudiantil de OpenAI**, una iniciativa de comunidad y eventos que la propia página menciona. No es un descuento.
 

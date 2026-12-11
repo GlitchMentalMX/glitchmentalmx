@@ -26,7 +26,7 @@ No hay oferta individual a la cual aplicar, así que la pregunta se vuelve insti
 
 - **Claude for Education:** según la página de precios, es "un plan universitario integral para una institución" que incluye a estudiantes, profesores y personal, con acceso a tarifa con descuento, créditos de API y modo de aprendizaje. Lo contrata la universidad, y la página no muestra precio: se pide por contacto con el equipo de Educación. Lo único que puedes hacer tú es preguntar en tu escuela si lo tiene.
 - **Claude Campus Program:** programas para estudiantes líderes (Builder Club para licenciatura, Campus Conversations para maestría, talleres de Claude Science para doctorado) con un pago de USD 3,600. La página dice que cualquier estudiante del mundo puede aplicar, pero exige ser mayor de 18 años y tener autorización para trabajar en el país donde estudias. Hoy está cerrado para el otoño de 2026; las convocatorias suelen abrir entre el 1 y el 12 de septiembre.
-- **Plan Free:** existe y es gratis, pero es el plan general de la herramienta, no una oferta para estudiantes.
+- **Plan Free:** existe y es gratis, pero [es el plan general de la herramienta](/articulos/para-que-sirve-claude-si-no-eres-programador/), no una oferta para estudiantes.
 
 Claude for Teachers es otra cosa: está hecho para docentes de primaria y secundaria, no para alumnos.
 

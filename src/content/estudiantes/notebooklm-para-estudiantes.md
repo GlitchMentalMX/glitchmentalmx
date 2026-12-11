@@ -30,7 +30,7 @@ Sí, con condiciones. Google publica una página de estudiantes para México, co
 Google cambió cómo mide el uso desde el 2 de septiembre de 2026: ya no hay topes fijos por función (ni chats, ni resúmenes de audio o video, ni informes, ni Deep Research con una cifra diaria publicada). Según el centro de ayuda, ahora el consumo es "basado en cómputo": depende de la complejidad de cada prompt, la longitud del chat, el número de fuentes y las funciones que uses, con una cuota que se renueva cada 5 horas y un tope semanal. Lo que sí publica la tabla de comparación del centro de ayuda, con cifras concretas:
 
 - Cuadernos: 200 por usuario, contra 100 en el plan sin suscripción.
-- Fuentes por cuaderno (sin contar notas): 100, contra 50.
+- [Fuentes por cuaderno](/articulos/por-que-la-ia-alucina-como-funciona-realmente/) (sin contar notas): 100, contra 50.
 - Acceso anticipado a funciones nuevas: "con antelación", contra el ritmo estándar.
 
 Sobre el cómputo en sí, el centro de ayuda solo da la proporción: el plan AI Plus da el doble del límite del plan gratuito (AI Pro da 4 veces más, y AI Ultra, de 5 a 20 veces más), sin publicar una cifra exacta de prompts o generaciones.

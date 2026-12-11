@@ -15,7 +15,7 @@ heroImageAlt: Grammarly — Descuentos para estudiantes
 
 ## ¿Grammarly tiene descuento o plan gratis para estudiantes?
 
-Sí hay descuento, y es individual: 50% en Grammarly Pro para estudiantes de licenciatura y posgrado que se verifiquen con SheerID. El centro de ayuda dice que es "por tiempo limitado", sin fecha de cierre publicada, y que el ahorro llega hasta $72. Ojo con la confusión habitual: la página de estudiantes de Grammarly presume el plan gratuito, pero ese lo tiene cualquiera; no es una oferta estudiantil.
+Sí hay descuento, y es individual: 50% en [Grammarly Pro](/articulos/grammarly-uso-tu-nombre-sin-permiso-y-ya-hay-demanda/) para estudiantes de licenciatura y posgrado que se verifiquen con SheerID. El centro de ayuda dice que es "por tiempo limitado", sin fecha de cierre publicada, y que el ahorro llega hasta $72. Ojo con la confusión habitual: la página de estudiantes de Grammarly presume el plan gratuito, pero ese lo tiene cualquiera; no es una oferta estudiantil.
 
 Aparte existe Grammarly for Education, que se vende a instituciones. Ahí el acceso depende de que tu escuela haya contratado licencia; la página para instituciones no ofrece un descuento individual.
 

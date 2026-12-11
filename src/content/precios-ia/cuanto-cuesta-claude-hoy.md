@@ -16,7 +16,7 @@ Claude Pro sí tiene descuento por pago anual: facturado mes a mes cuesta $20 US
 
 ## Qué incluye el plan pagado
 
-Claude Pro multiplica el uso disponible frente a la versión gratuita, que tiene un tope diario de mensajes bastante ajustado. El plan de pago suma Claude Code para trabajo de programación, Claude Cowork, proyectos ilimitados para organizar conversaciones por tema, acceso a modelos de mayor capacidad y a la función de Research para investigación con fuentes. También incluye la integración de Claude dentro de Microsoft 365, útil si trabajas todo el día en Word, Excel u Outlook. La versión gratuita alcanza para probar la herramienta o para uso ocasional; Pro es la opción cuando Claude pasa a ser parte de tu flujo de trabajo diario y el límite gratuito empieza a interrumpirte a media tarea.
+[Claude Pro](/articulos/claude-es-la-ia-mas-capaz-del-mercado-y-la-mas-incomoda-de-usar/) multiplica el uso disponible frente a la versión gratuita, que tiene un tope diario de mensajes bastante ajustado. El plan de pago suma Claude Code para trabajo de programación, [Claude Cowork](/articulos/claude-code-chrome-y-cowork-la-revolucion-de-la-ia-que-trabaja-por-ti/), proyectos ilimitados para organizar conversaciones por tema, acceso a modelos de mayor capacidad y a la función de Research para investigación con fuentes. También incluye la integración de Claude dentro de Microsoft 365, útil si trabajas todo el día en Word, Excel u Outlook. La versión gratuita alcanza para probar la herramienta o para uso ocasional; Pro es la opción cuando Claude pasa a ser parte de tu flujo de trabajo diario y el límite gratuito empieza a interrumpirte a media tarea.
 
 ## La confusión entre "Claude" y "Claude Code"
 
