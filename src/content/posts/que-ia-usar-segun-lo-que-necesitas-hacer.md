@@ -17,7 +17,7 @@ Las IAs ya no son intercambiables. ChatGPT, Claude, Gemini, Copilot y DeepSeek r
 
 La trampa más común es abrir siempre la misma herramienta por inercia. Alguien que usa ChatGPT para todo, otro que juró lealtad a Claude y no lo mueve nadie. El problema es que **cada modelo tiene una arquitectura, un entrenamiento y unos objetivos de diseño distintos**, y esas diferencias se notan cuando la tarea es seria. No cuando le pides un chiste — cuando le pides que analice un contrato de 40 páginas o que debuggee un error en producción a las 2 de la mañana.
 
-La pregunta no es "¿cuál es mejor?" La pregunta correcta es: _¿mejor para qué?_ Esto no es relativismo: hay respuestas claras.
+La pregunta no es "[¿cuál es mejor?](/articulos/cual-es-la-mejor-ia-pregunta-mal-planteada/)" La pregunta correcta es: _¿mejor para qué?_ Esto no es relativismo: hay respuestas claras.
 
 > Usar la IA equivocada para una tarea compleja no es un error técnico — es un error de criterio. Y el criterio se aprende.
 

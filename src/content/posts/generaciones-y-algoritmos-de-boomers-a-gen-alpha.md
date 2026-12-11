@@ -61,7 +61,7 @@ Lo que los datos no capturan fácilmente es la ambivalencia: la Gen Z es tambié
 
 ## Generación Alpha (nacidos aprox. 2010–2024): el algoritmo antes del lenguaje
 
-La Gen Alpha no adoptó la tecnología ni creció con ella — nació dentro de ella. Son la primera generación en la historia en la que **una parte significativa de sus miembros interactuó con pantallas táctiles antes de aprender a leer o escribir**. Según datos de Common Sense Media, cerca del 40% de los niños estadounidenses tienen acceso a una tablet antes de cumplir dos años.
+La [Gen Alpha](/articulos/gen-alpha-la-primera-generacion-que-nacio-con-ia-incluida/) no adoptó la tecnología ni creció con ella — nació dentro de ella. Son la primera generación en la historia en la que **una parte significativa de sus miembros interactuó con pantallas táctiles antes de aprender a leer o escribir**. Según datos de Common Sense Media, cerca del 40% de los niños estadounidenses tienen acceso a una tablet antes de cumplir dos años.
 
 El demógrafo australiano Mark McCrindle, quien acuñó el término "Generación Alpha", los describe como el grupo que vivirá la personalización algorítmica del aprendizaje, el consumo y las relaciones sociales como norma, no como innovación. Los sistemas de IA adaptarán su educación, sus recomendaciones y sus interacciones desde edades tempranas — no como herramientas externas, sino como parte del entorno dado.
 

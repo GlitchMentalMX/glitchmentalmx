@@ -15,7 +15,7 @@ Cada mes aparece una nueva tecnología que "lo va a cambiar todo". La mayoría n
 
 ## El problema del hype como estado permanente
 
-El ecosistema tecnológico produce hype de forma continua porque el hype tiene valor económico antes de que la tecnología tenga valor real. Las empresas levantan inversión, los medios generan tráfico, los consultores cobran por hablar de lo que viene, y las plataformas de redes sociales amplifican lo que genera engagement — que es, con frecuencia, lo que suena más disruptivo, no lo que tiene más evidencia detrás.
+El ecosistema tecnológico produce hype de forma continua porque [el hype tiene valor económico antes de que la tecnología tenga valor real](/articulos/el-hype-de-la-ia-no-es-accidental-asi-lo-disenaron/). Las empresas levantan inversión, los medios generan tráfico, los consultores cobran por hablar de lo que viene, y las plataformas de redes sociales amplifican lo que genera engagement — que es, con frecuencia, lo que suena más disruptivo, no lo que tiene más evidencia detrás.
 
 > El hype tiene valor económico antes de que la tecnología tenga valor real. Ese desfase es el negocio de media industria — y la trampa del resto.
 

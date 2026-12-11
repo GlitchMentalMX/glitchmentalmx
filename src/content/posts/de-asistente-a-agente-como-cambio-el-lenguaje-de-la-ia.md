@@ -11,7 +11,7 @@ heroImageAlt: >-
   De “asistente” a “agente”: mujer interactúa con sistema automatizado de
   clasificación de documentos
 ---
-Hace tres años, las IAs se llamaban asistentes. Hoy se llaman agentes. El cambio de una palabra no es cosmético: **define quién tiene el control, quién lleva la iniciativa y quién se lleva el crédito cuando algo sale mal**. Desempacar esa diferencia semántica es desempacar uno de los debates más importantes sobre el poder en la era de la inteligencia artificial.
+Hace tres años, las IAs se llamaban asistentes. Hoy se llaman [agentes](/articulos/ia-agentica-en-2026-que-es-y-como-cambia-tu-trabajo/). El cambio de una palabra no es cosmético: **define quién tiene el control, quién lleva la iniciativa y quién se lleva el crédito cuando algo sale mal**. Desempacar esa diferencia semántica es desempacar uno de los debates más importantes sobre el poder en la era de la inteligencia artificial.
 
 ## Qué significa técnicamente "agente" y de dónde viene el término
 
