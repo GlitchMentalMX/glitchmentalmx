@@ -4,8 +4,8 @@ resumen: Cinco gigantes tecnológicos invirtieron más de 400 mil millones de d�
 imagen: /images/dato-incomodo/inversion-big-tech.webp
 imagenAlt: 'La IA dejó de ser una startup: hombre compara la maqueta de un centro de datos con una fábrica, junto a un servidor azul'
 enlace: ''
-date: 2026-12-13T07:58
-draft: true
+date: 2026-12-14T05:45
+draft: false
 categoria: Inteligencia Artificial
 punchline: La IA dejó de ser una startup con servidores.
 fuente: International Energy Agency, Key Questions on Energy and AI, 2026.
