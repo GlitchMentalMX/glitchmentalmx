@@ -26,6 +26,7 @@ if (posts.length !== postsDecembrinos.length) {
 }
 
 const ordenados = [...recursos].sort((a, b) => b.fecha.localeCompare(a.fecha));
+const destacados = ordenados.filter((r) => r.destacado);
 const categorias = [...new Set(ordenados.map((r) => r.categoria))];
 const porCategoria = categorias.map((c) => ({ nombre: c, items: ordenados.filter((r) => r.categoria === c) }));
 
@@ -49,9 +50,9 @@ const schema = {
       '@type': 'ListItem',
       position: i + 1,
       item: {
-        '@type': 'ImageObject',
-        contentUrl: abs(v.archivo),
-        encodingFormat: 'image/png',
+        '@type': v.formato === 'PDF' ? 'DigitalDocument' : 'ImageObject',
+        ...(v.formato === 'PDF' ? { url: abs(v.archivo) } : { contentUrl: abs(v.archivo) }),
+        encodingFormat: v.formato === 'PDF' ? 'application/pdf' : 'image/png',
         name: `${v.etiqueta} · ${v.detalle}`,
         isAccessibleForFree: true,
       },
@@ -62,7 +63,7 @@ const schema = {
 
 <Layout
   title="Descargas gratuitas"
-  description="Recursos gratis de glitchMentalMX para descargar sin registro: wallpapers y más. Empezamos con el wallpaper navideño en versión celular y escritorio, en PNG sin compresión."
+  description="Recursos gratis de glitchMentalMX para descargar sin registro: calendario 2027 (celular, escritorio e imprimible) y wallpapers navideños en PNG sin compresión."
   robots="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
 >
   <Breadcrumbs items={[{ name: 'Descargas' }]} />
@@ -72,6 +73,13 @@ const schema = {
     <p class="eyebrow">Descargas</p>
     <h1>Descargas <span class="accent">gratuitas</span></h1>
     <p class="sub">Recursos de glitchMentalMX para llevarte. Sin registro, sin correo, sin trucos.</p>
+    {destacados.length > 0 && (
+      <p class="nuevo">
+        {destacados.map((r) => (
+          <a href={`#${r.slug}`}><span class="tag">Nuevo</span> {r.destacado} <span aria-hidden="true">↓</span></a>
+        ))}
+      </p>
+    )}
     <div class="navidad">
       <h2>Feliz Navidad, de parte de glitchMentalMX</h2>
       <p>Gracias por leernos todo el año, por mandar correcciones, compartir lo que sirve y quedarte hasta el último párrafo. Ojalá estas pantallas le den un poco de luz a tus días de diciembre y que en estas fiestas la tecnología se quede en segundo plano: que sobren las sobremesas, los abrazos y las fotos mal tomadas.</p>
@@ -141,6 +149,17 @@ const schema = {
   .header { padding: 56px 24px 32px; max-width: 700px; }
   .header h1 { font-size: clamp(2rem, 4vw, 2.6rem); margin: 12px 0 10px; }
   .sub { color: var(--text-muted); font-size: 1.05rem; margin: 0 0 18px; }
+  .nuevo { margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .nuevo a {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 14px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--text);
+    font-size: 0.95rem; font-weight: 600; text-decoration: none;
+  }
+  .nuevo a:hover { outline: 1.5px solid var(--accent); }
+  .nuevo .tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent-fill); padding: 2px 8px; border-radius: 999px; }
+  html { scroll-behavior: smooth; }
+  .recurso { scroll-margin-top: 90px; }
   .volver { margin: 0; font-size: 0.95rem; }
   .volver a { color: var(--accent); }
   .volver a:hover { text-decoration: underline; }

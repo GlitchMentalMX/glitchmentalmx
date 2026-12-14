@@ -25,6 +25,8 @@ export interface Recurso {
   descripcion: string;
   /** ISO, YYYY-MM-DD */
   fecha: string;
+  /** Texto corto para destacarlo arriba de la página (aviso "Nuevo" con enlace). Opcional. */
+  destacado?: string;
   variantes: Variante[];
 }
 
@@ -76,6 +78,53 @@ function wallpaper(
 
 // El orden del arreglo es el orden en la página (todos comparten fecha).
 export const recursos: Recurso[] = [
+  {
+    slug: 'calendario-2027',
+    categoria: 'Calendarios',
+    destacado: 'Calendario 2027 de regalo',
+    titulo: 'Calendario 2027',
+    descripcion:
+      'Los 12 meses del año en una sola pantalla, con los días festivos oficiales de México marcados. Wallpaper para celular y escritorio, y una versión en PDF tamaño carta para imprimir.',
+    fecha: '2026-12-14',
+    variantes: [
+      {
+        etiqueta: 'Celular',
+        detalle: 'Vertical · 1290 × 2796',
+        archivo: '/descargas/calendario-2027/glitchmentalmx-calendario-2027-celular.png',
+        vista: {
+          src: '/descargas/calendario-2027/vista-celular.webp',
+          ancho: 640,
+          alto: 1387,
+          alt: 'Vista previa del calendario 2027 para celular: los doce meses del año sobre fondo azul oscuro, con los días festivos marcados en azul.',
+        },
+        formato: 'PNG',
+      },
+      {
+        etiqueta: 'Escritorio',
+        detalle: 'Horizontal · 3840 × 2160',
+        archivo: '/descargas/calendario-2027/glitchmentalmx-calendario-2027-escritorio.png',
+        vista: {
+          src: '/descargas/calendario-2027/vista-escritorio.webp',
+          ancho: 1200,
+          alto: 675,
+          alt: 'Vista previa del calendario 2027 para escritorio: los doce meses del año en cuatro columnas sobre fondo azul oscuro, con los días festivos marcados en azul.',
+        },
+        formato: 'PNG',
+      },
+      {
+        etiqueta: 'Para imprimir',
+        detalle: 'Carta horizontal · fondo blanco',
+        archivo: '/descargas/calendario-2027/glitchmentalmx-calendario-2027-imprimible.pdf',
+        vista: {
+          src: '/descargas/calendario-2027/vista-pdf.webp',
+          ancho: 1200,
+          alto: 927,
+          alt: 'Vista previa del calendario 2027 imprimible: los doce meses del año sobre fondo blanco, con los días festivos marcados en azul.',
+        },
+        formato: 'PDF',
+      },
+    ],
+  },
   wallpaper(
     'wallpaper-navidad',
     'glitchmentalmx-wallpaper-navidad',
