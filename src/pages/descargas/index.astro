@@ -5,7 +5,9 @@ import { statSync } from 'node:fs';
 import path from 'node:path';
 import Layout from '../../layouts/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { recursos } from '../../data/descargas';
+import { getEntry } from 'astro:content';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { recursos, postsDecembrinos } from '../../data/descargas';
 
 const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
 function tamano(ruta: string): string {
@@ -14,6 +16,13 @@ function tamano(ruta: string): string {
 }
 function fechaLarga(iso: string): string {
   return new Date(`${iso}T12:00:00`).toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+// Relacionados: lista manual (src/data/descargas.ts), sin cálculo automático.
+const entradas = await Promise.all(postsDecembrinos.map((id) => getEntry('posts', id)));
+const posts = entradas.filter((p) => p !== undefined);
+if (posts.length !== postsDecembrinos.length) {
+  throw new Error('descargas: algún slug de postsDecembrinos no existe en src/content/posts/');
 }
 
 const ordenados = [...recursos].sort((a, b) => b.fecha.localeCompare(a.fecha));
@@ -63,6 +72,12 @@ const schema = {
     <p class="eyebrow">Descargas</p>
     <h1>Descargas <span class="accent">gratuitas</span></h1>
     <p class="sub">Recursos de glitchMentalMX para llevarte. Sin registro, sin correo, sin trucos.</p>
+    <div class="navidad">
+      <h2>Feliz Navidad, de parte de glitchMentalMX</h2>
+      <p>Gracias por leernos todo el año, por mandar correcciones, compartir lo que sirve y quedarte hasta el último párrafo. Ojalá estas pantallas le den un poco de luz a tus días de diciembre y que en estas fiestas la tecnología se quede en segundo plano: que sobren las sobremesas, los abrazos y las fotos mal tomadas.</p>
+      <p>Que el próximo año traiga buenas noticias, mejores contraseñas y menos suscripciones olvidadas. Feliz Navidad y próspero 2027.</p>
+      <p class="firma">— Jorge, glitchMentalMX</p>
+    </div>
     <p class="volver"><a href="/">← Volver a glitchMentalMX</a></p>
   </section>
 
@@ -96,6 +111,25 @@ const schema = {
       ))}
     </section>
   ))}
+
+  {posts.length > 0 && (
+    <section class="related container" data-blk="descargas-relacionados">
+      <h2>Lecturas para diciembre</h2>
+      <div class="grid">
+        {posts.map((p) => (
+          <ArticleCard
+            slug={p.id}
+            title={p.data.title}
+            description={p.data.description}
+            pubDate={p.data.pubDate}
+            heroImage={p.data.heroImage}
+            heroImageAlt={p.data.heroImageAlt}
+            body={p.body}
+          />
+        ))}
+      </div>
+    </section>
+  )}
 
   <section class="container pie">
     <p class="nota">Gratis para uso personal. Más recursos se irán sumando aquí.</p>
@@ -150,6 +184,17 @@ const schema = {
   }
   .btn:hover { filter: brightness(1.1); }
   .btn:focus-visible, .vista:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .navidad { margin: 0 0 22px; padding: 18px 0 2px; border-top: 1px solid var(--border); }
+  .navidad h2 { font-size: 1.25rem; margin: 0 0 12px; }
+  .navidad p { color: var(--text-muted); line-height: 1.7; margin: 0 0 12px; }
+  .navidad .firma { color: var(--text); font-family: var(--font-display); }
+
+  .related { padding: 48px 24px 32px; border-top: 1px solid var(--border); margin-top: 40px; }
+  .related h2 { font-size: 1.4rem; margin-bottom: 28px; }
+  .related .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 28px; }
+  @media (max-width: 900px) { .related .grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .related .grid { grid-template-columns: 1fr; } }
 
   .pie { padding: 8px 24px 80px; }
   .nota { color: var(--text-muted); font-size: 0.95rem; margin: 0 0 10px; }
