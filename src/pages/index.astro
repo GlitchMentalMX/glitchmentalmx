@@ -79,6 +79,12 @@ const latestDato = (await getCollection('datoIncomodo', ({ data }) => !data.draf
 // Composición del home (2026-12-08). Interruptores para retirar bloques SIN
 // borrar su código, componentes ni rutas: todo sigue accesible desde el menú y
 // el footer. Para devolver un bloque al home basta poner su flag en true.
+// Banner "Regalo navideño" (/descargas/): se muestra hasta esta fecha
+// (inclusive, AAAA-MM-DD). Al pasar, desaparece solo (script en cliente) y
+// en el siguiente build ni se renderiza. Para prorrogarlo: cambia la fecha.
+const REGALO_HASTA = '2027-01-06';
+const regaloVigente = new Date().toISOString().slice(0, 10) <= REGALO_HASTA;
+
 const HOME_BLOQUES = {
   explora: false,      // "Explora el archivo editorial" (mapa de series/colecciones)
   iaEnPanel: false,    // fila destacada de IA sin letra chiquita dentro del Panel de Señales (ya está en el launcher de arriba)
@@ -236,6 +242,25 @@ const homeRows = PANEL_HOME_HREFS
       Escrito para gente que quiere entender qué está pasando de verdad.
     </p>
   </section>
+
+  {regaloVigente && (
+    <section class="container regalo-wrap" data-blk="home-regalo" data-hasta={REGALO_HASTA}>
+      <a class="regalo" href="/descargas/">
+        <img class="regalo-img" src="/descargas/arbol-glitch.webp" alt="" width="360" height="320" loading="eager" decoding="async" />
+        <span class="regalo-txt">
+          <span class="regalo-eyebrow">Regalo navideño</span>
+          <span class="regalo-msg"><strong>Descarga gratis y sin registro</strong> el calendario digital 2027 y varios wallpapers.</span>
+        </span>
+        <span class="regalo-cta"><span class="l-full">Descargar ›</span><span class="l-short">Ver ›</span></span>
+      </a>
+    </section>
+    <script is:inline define:vars={{ hasta: REGALO_HASTA }}>
+      (function () {
+        var w = document.querySelector('[data-blk="home-regalo"]');
+        if (w && new Date().toISOString().slice(0, 10) > hasta) w.remove();
+      })();
+    </script>
+  )}
 
   <section class="container launcher-wrap" data-blk="home-ia">
     <nav class="launcher" aria-label="IA sin letra chiquita">
@@ -583,6 +608,50 @@ const homeRows = PANEL_HOME_HREFS
   @keyframes signalPulse {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.35; }
+  }
+
+  /* Banner "Regalo navideño" — temporal (REGALO_HASTA). Fondo azul noche en
+     ambos temas: el árbol glitch está hecho para fondo oscuro. */
+  .regalo-wrap { padding-top: 4px; padding-bottom: 4px; }
+  .regalo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 18px 8px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid #1d3a8a;
+    background: radial-gradient(120% 220% at 8% 50%, #0d1f52 0%, #050b1f 62%);
+    color: #e8eeff;
+    transition: border-color 0.12s ease;
+  }
+  .regalo:hover, .regalo:focus-visible { border-color: #4f86ff; outline: none; }
+  .regalo-img { flex: 0 0 auto; height: 64px; width: auto; display: block; }
+  .regalo-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .regalo-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffc93c;
+  }
+  .regalo-msg { font-size: 0.95rem; line-height: 1.35; color: #c9d4f2; }
+  .regalo-msg strong { color: #fff; font-weight: 600; }
+  .regalo-cta {
+    flex: 0 0 auto;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #7fb0ff;
+    white-space: nowrap;
+  }
+  .regalo:hover .regalo-cta { text-decoration: underline; }
+  @media (max-width: 960px) {
+    .regalo { gap: 12px; padding: 8px 14px 8px 10px; }
+    .regalo-img { height: 54px; }
+    .regalo-msg { font-size: 0.86rem; }
+  }
+  @media (max-width: 520px) {
+    .regalo-cta { display: none; }
   }
 
   /* Barra lanzadora "IA sin letra chiquita" — estática, sin rotación ni
