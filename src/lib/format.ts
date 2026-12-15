@@ -9,11 +9,11 @@ const MONTHS_ES = [
 ];
 
 export function formatDate(date: Date): string {
-  return `${date.getDate()} de ${MONTHS_ES[date.getMonth()]} de ${date.getFullYear()}`;
+  return `${date.getUTCDate()} de ${MONTHS_ES[date.getUTCMonth()]} de ${date.getUTCFullYear()}`;
 }
 
 export function formatDateShort(date: Date): string {
-  return `${date.getDate()} ${MONTHS_ES[date.getMonth()].slice(0, 3)} ${date.getFullYear()}`;
+  return `${date.getUTCDate()} ${MONTHS_ES[date.getUTCMonth()].slice(0, 3)} ${date.getUTCFullYear()}`;
 }
 
 // Convierte 'Septiembre 2026' (el campo `mes` del Índice glitchMentalMX) en la

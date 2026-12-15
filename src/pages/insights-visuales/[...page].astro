@@ -34,7 +34,7 @@ const title = `Insights Visuales${pageSuffix}`;
 const description =
   page.currentPage > 1
     ? `Una imagen. Una idea. Un momento para pensar — página ${page.currentPage} de ${page.lastPage}.`
-    : 'Una imagen. Una idea. Un momento para pensar.';
+    : 'Una imagen. Una idea. Un momento para pensar. Piezas visuales sobre IA, tecnología y cultura digital, cada una con su propia página.';
 const modifiedTime = page.data.reduce(
   (max, item) => (item.data.date > max ? item.data.date : max),
   page.data[0]?.data.date

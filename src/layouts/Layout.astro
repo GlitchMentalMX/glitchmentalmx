@@ -24,6 +24,23 @@ interface Props {
 const { title, description, image, noIndex = false, type = 'website', publishedTime, modifiedTime, titleSuffix = true, robots, locale, lang = 'es', alternates = [], hideFooterCta = false } = Astro.props;
 
 const siteName = 'glitchMentalMX';
+
+// Descripción de las etiquetas meta/og/twitter: Google corta ~155-160
+// caracteres. Si la descripción de la página es más larga, aquí se acorta
+// solo para esas etiquetas (el texto visible y el JSON-LD no se tocan):
+// primero en el último fin de oración que quepa, si no en palabra con "…".
+function metaDescription(text?: string, max = 160): string | undefined {
+  if (!text) return text;
+  const clean = text.trim().replace(/\s+/g, ' ');
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const sentenceEnd = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  if (sentenceEnd >= 80) return cut.slice(0, sentenceEnd + 1);
+  const cutWord = clean.slice(0, max - 1);
+  const lastSpace = cutWord.lastIndexOf(' ');
+  return cutWord.slice(0, lastSpace > 80 ? lastSpace : max - 1).replace(/[\s,;:.\-—]+$/, '') + '…';
+}
+const metaDesc = metaDescription(description);
 const suffix = ` · ${siteName}`;
 const wantsSuffix = title !== siteName && titleSuffix;
 // El <title> real (lo que trunca Google, ~60 caracteres) solo lleva el
@@ -142,13 +159,13 @@ const personSchema = {
     <meta name="generator" content={Astro.generator} />
 
     <title>{pageTitle}</title>
-    {description && <meta name="description" content={description} />}
+    {metaDesc && <meta name="description" content={metaDesc} />}
     {noIndex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content={robots ?? 'max-image-preview:large'} />}
 
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={fullTitle} />
-    {description && <meta property="og:description" content={description} />}
+    {metaDesc && <meta property="og:description" content={metaDesc} />}
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={ogImage} />
     {locale && <meta property="og:locale" content={locale} />}
@@ -159,7 +176,7 @@ const personSchema = {
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GlitchMentalMX" />
     <meta name="twitter:title" content={fullTitle} />
-    {description && <meta name="twitter:description" content={description} />}
+    {metaDesc && <meta name="twitter:description" content={metaDesc} />}
     <meta name="twitter:image" content={ogImage} />
 
     <meta name="msvalidate.01" content="5994D37EDB0CEB295F053D11D4477FED" />

@@ -295,6 +295,9 @@ export default defineConfig({
         (indiceExposicionPublicado || !page.includes('/indice-exposicion-laboral-ia/')) &&
         !page.includes('/stats/') &&
         !page.includes('/buscar/') &&
+        // Páginas noindex / internas: no deben mandarse a rastrear.
+        !page.includes('/gracias/') &&
+        !page.includes('/prueba-color/') &&
         !page.includes('/umbral20/') &&
         !page.includes('/ceroorganico/') &&
         !page.includes('/entrenadoencorpus/') &&

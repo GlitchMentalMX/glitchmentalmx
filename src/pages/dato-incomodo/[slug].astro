@@ -32,7 +32,7 @@ const { resumen, imagen, imagenAlt, date, categoria, keywords } = item.data;
 // siempre se trunca de todos modos — 70 (vs. el ~60 "de libro" que pide
 // Google) evita cortar la última palabra de los pocos datos que ya vienen
 // cortos por un puñado de caracteres (ver SPEC punto 3, "~60 caracteres").
-const title = truncate(resumen, 70);
+const title = truncate(resumen, 60);
 const description = truncate(resumen, 155);
 const pageURL = new URL(Astro.url.pathname, Astro.site).toString();
 const imageURL = new URL(imagen, Astro.site).toString();

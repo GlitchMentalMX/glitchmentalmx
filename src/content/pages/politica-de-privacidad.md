@@ -1,6 +1,6 @@
 ---
 title: Política de Privacidad
-description: Política de privacidad de glitchMentalMX.
+description: Qué datos recopila glitchMentalMX, cómo funciona su analítica propia sin cookies, cuánto tiempo se conservan y cómo ejercer tus derechos.
 eyebrow: Legal
 headline: Política de Privacidad
 ---

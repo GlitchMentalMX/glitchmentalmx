@@ -9,8 +9,6 @@ heroImageAlt: "IA en educación: mano con pluma roja corrige a mano junto a
   laptop con calificación automática"
 draft: false
 ---
-# La IA no ahorra tiempo al maestro: borra un oficio
-
 La IA no le ahorra tiempo al maestro que arma materiales visuales: le quita el último oficio manual que distinguía a un profesor de otro frente al pizarrón. Docentes de toda **América Latina** ya usan las mismas herramientas — y empiezan a producir el mismo estilo.
 
 ## El dibujo como currículo oculto: de las escuelas normales al pizarrón de hoy
