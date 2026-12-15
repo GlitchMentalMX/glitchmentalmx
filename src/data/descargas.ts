@@ -27,6 +27,10 @@ export interface Recurso {
   fecha: string;
   /** Texto corto para destacarlo arriba de la página (aviso "Nuevo" con enlace). Opcional. */
   destacado?: string;
+  /** Leyenda de colores (puntos de color) que se muestra bajo la descripción. Opcional. */
+  leyenda?: { color: string; texto: string }[];
+  /** Nota aclaratoria en letra chica bajo la descripción. Opcional. */
+  nota?: string;
   variantes: Variante[];
 }
 
@@ -84,7 +88,14 @@ export const recursos: Recurso[] = [
     destacado: 'Calendario 2027 de regalo',
     titulo: 'Calendario 2027',
     descripcion:
-      'Los 12 meses del año en una sola pantalla, con los días festivos oficiales de México marcados. Wallpaper para celular y escritorio, y una versión en PDF tamaño carta para imprimir.',
+      'Los 12 meses del año en una sola pantalla, con los festivos nacionales de México, España, Colombia y Argentina. Cada día festivo lleva un punto del color de su país; si coincide en varios, verás varios puntos. Wallpaper para celular y escritorio, y una versión en PDF tamaño carta para imprimir.',
+    leyenda: [
+      { color: '#2f6fe0', texto: 'México' },
+      { color: '#ef4c55', texto: 'España' },
+      { color: '#f5b301', texto: 'Colombia' },
+      { color: '#1fc2ad', texto: 'Argentina' },
+    ],
+    nota: 'Solo festivos nacionales, ya con los traslados a lunes que aplican en 2027. No incluye festivos estatales, regionales ni de provincia. En Argentina, los días no laborables con fines turísticos de 2027 aún no estaban decretados al hacer este calendario.',
     fecha: '2026-12-14',
     variantes: [
       {
