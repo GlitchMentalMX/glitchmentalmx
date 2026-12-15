@@ -2,12 +2,12 @@
 title: La cena de Navidad y el soporte técnico que nadie te paga
 slug: soporte-tecnico-familiar-verificacion
 category: Cultura Digital
-pubDate: 2026-12-14T08:33
+pubDate: 2026-12-15T06:09
 updatedDate: ''
 description: 'En cada cena navideña alguien termina con el celular de la abuela en la mano. No es un favor: es el soporte técnico que el sistema dejó a tu familia.'
 heroImage: /images/uploads/navidad-soporte-tecnico.webp
 heroImageAlt: 'Soporte técnico familiar: hombre ayudando a su abuela a revisar un celular durante una cena familiar de Navidad'
-draft: true
+draft: false
 ocultarEnHome: false
 ---
 
