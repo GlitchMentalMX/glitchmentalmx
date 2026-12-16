@@ -50,6 +50,11 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev/coll
       var since = document.visibilityState === 'visible' ? Date.now() : 0;
       var maxScroll = 0;
       var beats = 0;
+      var MARKS = [25, 50, 75, 90];
+      var nextMark = 0;
+      var flush = false;
+      var reporting = false;
+      var armed = false;
 
       function tick() {
         if (since) {
@@ -63,6 +68,20 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev/coll
         var total = Math.max(doc.scrollHeight, 1);
         var pct = Math.round(((window.pageYOffset + window.innerHeight) / total) * 100);
         if (pct > maxScroll) maxScroll = Math.min(pct, 100);
+        // Navegadores dentro de apps (X, Instagram, Facebook…) suelen matar la
+        // página sin disparar pagehide/visibilitychange. Por eso, al cruzar
+        // 25/50/75/90 % se manda un latido de inmediato (una vez por umbral,
+        // máx. 4 extra por vista). Mismo endpoint y mismo mensaje: el Worker
+        // ya se queda con el máximo y ya clasifica el navegador por user agent.
+        while (nextMark < MARKS.length && maxScroll >= MARKS[nextMark]) {
+          nextMark++;
+          flush = true;
+        }
+        if (flush && armed && !reporting) {
+          flush = false;
+          reporting = true;
+          try { report(); } finally { reporting = false; }
+        }
       }
       // Clics en enlaces de bloques marcados con data-blk (home, menú, footer,
       // módulos al final del artículo). No hay petición propia: se acumulan aquí
@@ -102,6 +121,7 @@ const WORKER_URL = 'https://glitchmental-analytics.contacto-fbf.workers.dev/coll
       }
 
       measureScroll();
+      flush = false; armed = true; // lo que ya se ve al cargar no cuenta como umbral cruzado
       window.addEventListener('scroll', measureScroll, { passive: true });
       document.addEventListener('visibilitychange', function () {
         if (document.visibilityState === 'hidden') {
