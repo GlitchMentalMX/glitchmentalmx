@@ -4,8 +4,8 @@ resumen: La IA ya participa en publicaciones científicas, pero los mejores agen
 imagen: /images/dato-incomodo/cientifico-artificial.png
 imagenAlt: 'El científico artificial todavía necesita científico: investigadora tacha una gráfica junto a una pila enorme de papers'
 enlace: ''
-date: 2026-12-15T13:04
-draft: true
+date: 2026-12-16T06:28
+draft: false
 categoria: Narrativa de la IA
 punchline: El científico artificial todavía necesita científico.
 fuente: Stanford HAI, The 2026 AI Index Report — Science.
