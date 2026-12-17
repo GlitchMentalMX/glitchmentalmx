@@ -1,19 +1,19 @@
 ---
 title: "¿Cuánto cuesta Suno hoy? Precio en pesos mexicanos actualizado"
-description: "Suno Pro cuesta $10 USD al mes y Premier $30. Aquí en pesos con el FIX de Banxico, y por qué el plan gratis no incluye derechos comerciales."
-metaDescription: "Suno Pro cuesta $10 USD al mes (≈ {mxn} MXN al FIX de Banxico); Premier, $30. Por qué el plan gratis no da derechos comerciales."
+description: "Suno Pro cuesta $190 USD al mes y Premier $580. Aquí en pesos con el FIX de Banxico, y por qué el plan gratis no incluye derechos comerciales."
+metaDescription: "Suno Pro cuesta $190 USD al mes (≈ {mxn} MXN al FIX de Banxico); Premier, $580. Por qué el plan gratis no da derechos comerciales."
 herramienta: "Suno"
 herramientaId: "suno"
 sitioOficial: "https://suno.com/pricing"
 pubDate: 2026-08-20
-updatedDate: 2026-11-17
+updatedDate: 2026-12-17
 heroImage: /images/precios-ia/suno.png
 heroImageAlt: Suno — Precios de IA
 ---
 
 ## Qué cambia el precio final
 
-Suno vende dos niveles de pago, y el que cubre esta calculadora es el de entrada: Pro, a $10 USD al mes. Arriba existe Premier, a $30 USD al mes, con cuatro veces más créditos — si generas música con mucha frecuencia, ese es el que probablemente necesitas, no Pro. Ambos planes tienen descuento por pago anual (20% menos: $8 USD al mes para Pro, $24 USD al mes para Premier, calculado sobre el precio mensual que ves aquí). Un detalle importante que separa a Suno del resto de esta lista: el plan gratuito no incluye derechos de uso comercial sobre lo que generas — apenas entras a Pro es cuando puedes usar tus canciones fuera de uso personal, así que para muchos el salto de gratis a Pro no es opcional si piensan publicar o vender lo que crean.
+Suno subió su precio de entrada de golpe: Pro, el plan que cubre esta calculadora, pasó de $10 a $190 USD al mes. Arriba existen Premier, a $580 USD al mes (con Suno Studio y cuatro veces más créditos que Pro), y Platinum, a $2,200 USD al mes —un plan nuevo, con 15,000 créditos de canción y 20,000 créditos de imágenes al mes, el tope de la oferta—; si generas música con frecuencia o necesitas edición profesional o visuales, uno de esos es el que probablemente necesitas, no Pro. Los tres planes tienen descuento por pago anual (facturado una vez al año): Pro baja a $155 USD al mes, Premier a $460, Platinum a $1,800. Un detalle importante que separa a Suno del resto de esta lista: el plan gratuito no incluye derechos de uso comercial sobre lo que generas — apenas entras a Pro es cuando puedes usar tus canciones fuera de uso personal, así que para muchos el salto de gratis a Pro no es opcional si piensan publicar o vender lo que crean.
 
 ## Qué incluye el plan pagado
 

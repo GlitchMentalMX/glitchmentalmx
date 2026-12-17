@@ -5,13 +5,14 @@ herramienta: "HBO Max"
 herramientaId: "hbo-max"
 sitioOficial: "https://www.hbomax.com/mx/es"
 pubDate: 2026-08-31
+updatedDate: 2026-12-17
 heroImage: /images/precios-digitales/hbo-max.png
 heroImageAlt: HBO Max — Precios Digitales
 ---
 
 ## Qué cambia el precio final
 
-En México, HBO Max cobra directo en pesos mexicanos. Según su sitio oficial para México, el plan Básico con anuncios cuesta $149 MXN al mes (es el que muestra la calculadora de arriba), Estándar $239 MXN al mes y Platino $299 MXN al mes. Si pagas el año completo, el cobro se divide en 12 cuotas: $1,428 MXN al año el Básico con anuncios, $2,148 MXN el Estándar y $2,868 MXN el Platino. Son precios fijados para México, sin relación con el tipo de cambio.
+En México, HBO Max cobra directo en pesos mexicanos. Según su sitio oficial para México, el plan Básico con anuncios cuesta $179 MXN al mes (es el que muestra la calculadora de arriba), Estándar $269 MXN al mes y Platino $339 MXN al mes. Si pagas el año completo, el cobro se divide en 12 cuotas: $1,608 MXN al año el Básico con anuncios, $2,388 MXN el Estándar y $3,048 MXN el Platino. Son precios fijados para México, sin relación con el tipo de cambio.
 
 ## Qué incluye el plan pagado
 
