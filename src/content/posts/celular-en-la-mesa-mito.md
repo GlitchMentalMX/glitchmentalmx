@@ -2,12 +2,12 @@
 title: 'Cena de Navidad: el celular en la mesa no es el villano'
 slug: celular-en-la-mesa-mito
 category: Cultura Digital
-pubDate: 2026-12-16T11:38
+pubDate: 2026-12-17T07:52
 updatedDate: ''
 description: La regla de "nada de celulares en la mesa" viene de un experimento que no salió igual al repetirse. Lo que sí resiste la evidencia es usarlo.
 heroImage: /images/uploads/cena-celular.webp
 heroImageAlt: 'Cena de Navidad: mujer comparte su celular en la mesa durante una reunión familiar iluminada con velas.'
-draft: true
+draft: false
 ocultarEnHome: false
 ---
 
