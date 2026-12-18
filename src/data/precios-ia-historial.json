@@ -340,6 +340,10 @@
   {
    "fecha": "2026-12-16",
    "valor": 19.966
+  },
+  {
+   "fecha": "2026-12-17",
+   "valor": 19.9257
   }
  ],
  "precios": {
@@ -1121,6 +1125,11 @@
    {
     "desde": "2026-11-17",
     "precioUSD": 10,
+    "periodo": "mensual"
+   },
+   {
+    "desde": "2026-12-17",
+    "precioUSD": 190,
     "periodo": "mensual"
    }
   ],
