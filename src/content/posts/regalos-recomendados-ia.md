@@ -63,4 +63,4 @@ Lo que hace bueno un regalo es justo lo que la IA no tiene: **recordar que tu ma
 
 Eso no vuelve inútil a la IA. Puede servir para comparar precios o para desatorarte a las once de la noche, pero **la idea tiene que salir de ti**. Y todavía hay tiempo: en México y en España quedan los Reyes Magos; en Colombia, el amigo secreto, y en Argentina, el amigo invisible de fin de año. Y cuando llegue la cena, deja que el celular haga lo suyo, que [tampoco es el villano de la mesa](/articulos/celular-en-la-mesa-mito/).
 
-Ojalá estas fiestas te alcance el tiempo para **regalar algo que solo tú sabrías regalar**. Felices fiestas.
+Ojalá que esta temporada navideña y de Año Nuevo te alcance el tiempo para \*\*regalar algo que solo tú sabrías regalar\*\*. Felices fiestas.
