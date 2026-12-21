@@ -6,8 +6,8 @@ resumen: |-
 imagen: /images/dato-incomodo/ia-comprar-regalos.webp
 imagenAlt: 'IA para comprar regalos: mujer sonriente sostiene una tarjeta roja junto a la barbilla mientras una laptop compara audífonos y un reloj'
 enlace: ''
-date: 2026-12-20T07:52
-draft: true
+date: 2026-12-21T06:29
+draft: false
 categoria: Cultura Digital
 punchline: La IA también quiere comprar tus regalos.
 fuente: Visa, 2026 Holiday Spending Shift Survey, realizada por Morning Consult.
