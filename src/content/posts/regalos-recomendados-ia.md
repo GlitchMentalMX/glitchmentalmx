@@ -2,12 +2,12 @@
 title: El regalo navideño que eligió un algoritmo (y sus sesgos)
 slug: regalos-recomendados-ia
 category: Cultura Digital
-pubDate: 2026-12-20T08:17
+pubDate: 2026-12-22T05:41
 updatedDate: ''
 description: 'Cada vez más gente le pide a la IA ideas de regalo, pero la IA no conoce a tu mamá: conoce a las mamás. Y eso se nota en la lista.'
 heroImage: /images/uploads/regalos-ia.webp
 heroImageAlt: Mujer envuelve regalos con listón azul y chat de IA en el móvil frente a un árbol de Navidad iluminado, en una escena sobre regalos con IA
-draft: true
+draft: false
 ocultarEnHome: false
 ---
 
