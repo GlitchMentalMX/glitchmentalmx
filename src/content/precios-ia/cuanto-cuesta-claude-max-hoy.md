@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánto cuesta Claude Max hoy? Precio en pesos mexicanos actualizado"
-description: "Claude Max cuesta desde $100 USD al mes (5x) y $200 USD (20x). Aquí el de entrada en pesos con el FIX de Banxico y qué cambia frente a Pro."
+description: "Claude Max cuesta $100 USD al mes y Ultra $200 USD. Aquí Max en pesos con el FIX de Banxico, el precio en la App Store y qué cambia frente a Pro."
 herramienta: "Claude Max"
 herramientaId: "claude-max"
 sitioOficial: "https://claude.com/pricing"
@@ -26,7 +26,7 @@ Conviene saber que Max no es uso infinito: el límite se reinicia en ventanas de
 
 ## Para quién sí alcanza este plan, y para quién se queda corto
 
-Max está pensado para quien trabaja con Claude todo el día: sesiones largas de programación con Claude Code, tareas encadenadas, documentos extensos. Si con Pro ya llegas seguido al límite de cinco horas, Max 5x es el siguiente paso lógico; el de 20x solo vale la pena si con 5x todavía te quedas sin uso.
+Max está pensado para quien trabaja con Claude todo el día: sesiones largas de programación con Claude Code, tareas encadenadas, documentos extensos. Si con Pro ya llegas seguido al límite de cinco horas, Max es el siguiente paso lógico; Ultra solo vale la pena si con Max todavía te quedas sin uso.
 
 Se queda corto, o sobra, si tu uso es de unas cuantas conversaciones al día. Ahí Pro cubre lo mismo por una quinta parte del costo. Y Anthropic no ofrece descuentos estándar en Max, solo promociones temporales.
 

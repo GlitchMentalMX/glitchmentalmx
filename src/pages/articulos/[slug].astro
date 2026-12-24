@@ -6,6 +6,8 @@ import SeriesCallout from '../../components/SeriesCallout.astro';
 import BookPromo from '../../components/BookPromo.astro';
 import ToolPromo from '../../components/ToolPromo.astro';
 import TipoCambioCalculadora from '../../components/TipoCambioCalculadora.astro';
+import PreciosAppStoreMX from '../../components/PreciosAppStoreMX.astro';
+import appStoreMX from '../../data/precios-appstore-mx.json';
 import HistorialPrecioIA from '../../components/HistorialPrecioIA.astro';
 import VeredictoBadge from '../../components/VeredictoBadge.astro';
 import PruebaGratisBadge from '../../components/PruebaGratisBadge.astro';
@@ -302,8 +304,23 @@ const precioBaseUSD =
     : kind === 'preciosDigitales'
       ? (preciosDigitalesUSD as Record<string, { precioUSD?: number }>)[(post.data as any).herramientaId]?.precioUSD
       : undefined;
+// Fichas con precio verificado en la App Store de México: la descripción abre
+// con la cifra en pesos que cobra la tienda, y la fecha de modificación solo se
+// mueve con cambios reales (contenido o nueva verificación), no con el tipo de cambio.
+const tiendaMX =
+  kind === 'preciosIA' || kind === 'preciosDigitales'
+    ? (appStoreMX as Record<string, { verificado: string; principal: number; sinWeb?: boolean; planes: { plan: string; mxn: number[] }[] }>)[(post.data as any).herramientaId]
+    : undefined;
+const planTienda = tiendaMX?.planes[tiendaMX.principal];
+const textoTienda = planTienda
+  ? `En la App Store de México, ${planTienda.plan} aparece en ${planTienda.mxn.map((n) => `$${n.toLocaleString('es-MX')}`).join(' y ')} MXN.`
+  : undefined;
 const description =
-  metaDescripcionTpl && precioBaseUSD !== undefined
+  textoTienda && tiendaMX?.sinWeb
+    ? `${textoTienda} Verificado en la tienda, con lo que cambia frente a la web.`
+    : textoTienda && precioBaseUSD !== undefined
+    ? `${textoTienda} En la web: $${precioBaseUSD} USD (≈ $${Math.round(precioBaseUSD * tipoCambio.valor).toLocaleString('es-MX')} MXN) antes de IVA.`
+    : metaDescripcionTpl && precioBaseUSD !== undefined
     ? metaDescripcionTpl.replace(
         '{mxn}',
         `$${new Intl.NumberFormat('es-MX', { maximumFractionDigits: 0 }).format(Math.round(precioBaseUSD * tipoCambio.valor))}`,
@@ -328,8 +345,10 @@ const precioEntrada = precioFuenteUSD
   : undefined;
 const fechaTipoCambio = new Date(`${tipoCambio.fecha}T12:00:00-06:00`);
 const fechaBase = updatedDate ?? pubDate;
-const modifiedDate =
-  precioEntrada?.precioUSD !== undefined && fechaTipoCambio > fechaBase ? fechaTipoCambio : fechaBase;
+const fechaTienda = tiendaMX ? new Date(`${tiendaMX.verificado}T12:00:00-06:00`) : undefined;
+const modifiedDate = fechaTienda
+  ? (fechaTienda > fechaBase ? fechaTienda : fechaBase)
+  : precioEntrada?.precioUSD !== undefined && fechaTipoCambio > fechaBase ? fechaTipoCambio : fechaBase;
 const heroImage = post.data.heroImage;
 const heroImageAlt = (post.data as any).heroImageAlt;
 
@@ -929,7 +948,9 @@ if (toolKinds.includes(kind) && herramienta) {
               ) : (
                 <>Cuánto cuesta {herramienta} hoy: {precioMXN.toLocaleString('es-MX', { style: 'currency', currency: 'MXN' })} MXN en México ({precio.precioUSD.toLocaleString('en-US', { style: 'currency', currency: 'USD' })} USD al tipo de cambio FIX de Banxico del {formatDate(fechaDato)}), antes de IVA — muchas empresas ya lo incluyen en el precio que cobran directo en pesos en México — y antes de la comisión que tu banco pueda sumar por ser una transacción en el extranjero.</>
               )}
+              {textoTienda && <> <strong>{textoTienda}</strong></>}
             </p>
+            <PreciosAppStoreMX herramientaId={herramientaId} herramienta={herramienta} />
             <TipoCambioCalculadora herramientaId={herramientaId} herramienta={herramienta} />
             <p class="otros-precios"><a href="/precios-ia/">¿Quieres consultar otros precios? →</a></p>
           </>
@@ -944,7 +965,9 @@ if (toolKinds.includes(kind) && herramienta) {
               ) : (
                 <>Cuánto cuesta {herramienta} hoy: {precioMXN.toLocaleString('es-MX', { style: 'currency', currency: 'MXN' })} MXN en México ({precio.precioUSD!.toLocaleString('en-US', { style: 'currency', currency: 'USD' })} USD al tipo de cambio FIX de Banxico del {formatDate(fechaDato)}), antes de IVA — muchas empresas ya lo incluyen en el precio que cobran directo en pesos en México — y antes de la comisión que tu banco pueda sumar por ser una transacción en el extranjero.</>
               )}
+              {textoTienda && <> <strong>{textoTienda}</strong></>}
             </p>
+            <PreciosAppStoreMX herramientaId={herramientaId} herramienta={herramienta} fuente="digitales" />
             <TipoCambioCalculadora herramientaId={herramientaId} herramienta={herramienta} fuente="digitales" />
             <p class="otros-precios"><a href="/precios-digitales/">¿Quieres consultar otros precios? →</a></p>
           </>

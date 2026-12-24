@@ -11,7 +11,7 @@ heroImageAlt: Perplexity — Precios de IA
 
 ## Qué cambia el precio final
 
-En este momento, la propia página de Perplexity muestra un precio promocional de $17 USD al mes con facturación anual, marcado explícitamente como oferta por tiempo limitado — no el precio de lista. El precio estándar del plan Pro, sin promoción y sin compromiso anual, es de $20 USD mensuales, que es la cifra que usa esta calculadora porque es la que se mantiene vigente una vez que la promoción termina. Si ves un precio distinto al entrar directamente a perplexity.ai, es casi seguro que estás viendo esa oferta activa — conviene revisarla, porque puede convenirte más que pagar mes a mes. Otro detalle que cambia el total: si suscribes desde la app de iPhone, Apple solo ofrece la facturación mensual a $20 USD — la opción de plan anual con descuento únicamente está disponible si suscribes desde el sitio web, no desde la App Store.
+En este momento, la propia página de Perplexity muestra un precio promocional de $17 USD al mes con facturación anual, marcado explícitamente como oferta por tiempo limitado — no el precio de lista. El precio estándar del plan Pro, sin promoción y sin compromiso anual, es de $20 USD mensuales, que es la cifra que usa esta calculadora porque es la que se mantiene vigente una vez que la promoción termina. Si ves un precio distinto al entrar directamente a perplexity.ai, es casi seguro que estás viendo esa oferta activa — conviene revisarla, porque puede convenirte más que pagar mes a mes. Otro detalle que cambia el total: la App Store de México cobra en pesos y muestra para Perplexity Pro dos precios, $399 y $3,999 MXN. Compara contra el precio en dólares de la web antes de elegir dónde suscribirte.
 
 ## Qué incluye el plan pagado
 

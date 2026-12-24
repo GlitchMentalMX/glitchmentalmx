@@ -149,6 +149,20 @@ try {
   // Igual que el resto: si falta el archivo, se omite el lastmod.
 }
 
+// Fichas con precio de la App Store de México: su lastmod es la última
+// verificación o edición real, igual que su dateModified (no el tipo de cambio).
+const lastmodTienda = new Map();
+const appStoreMX = JSON.parse(readFileSync(new URL('./src/data/precios-appstore-mx.json', import.meta.url), 'utf-8'));
+for (const dir of [preciosDir, preciosDigitalesDir]) {
+  for (const archivo of readdirSync(dir).filter((a) => a.endsWith('.md'))) {
+    const texto = readFileSync(new URL(archivo, dir), 'utf-8');
+    const tienda = appStoreMX[texto.match(/^herramientaId:\s*"?([\w.-]+)/m)?.[1]];
+    if (!tienda) continue;
+    const fechas = [tienda.verificado, texto.match(/^updatedDate:\s*(\S+)/m)?.[1]].filter(Boolean).sort();
+    lastmodTienda.set(archivo.replace(/\.md$/, ''), new Date(`${fechas.at(-1).slice(0, 10)}T12:00:00Z`));
+  }
+}
+
 let fechaTipoCambio;
 try {
   const tipoCambio = JSON.parse(
@@ -316,6 +330,7 @@ export default defineConfig({
         const matchArticulo = pathname.match(/^\/articulos\/([^/]+)\/$/);
         if (matchArticulo) {
           const slug = matchArticulo[1];
+          if (lastmodTienda.has(slug)) return conFecha(lastmodTienda.get(slug));
           if ((slugsPreciosIA.has(slug) || slugsPreciosDigitales.has(slug)) && fechaTipoCambio) {
             return conFecha(fechaTipoCambio);
           }

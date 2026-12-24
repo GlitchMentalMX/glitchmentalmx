@@ -1142,11 +1142,6 @@
     "desde": "2026-11-17",
     "precioUSD": 10,
     "periodo": "mensual"
-   },
-   {
-    "desde": "2026-12-17",
-    "precioUSD": 190,
-    "periodo": "mensual"
    }
   ],
   "supergrok-heavy": [

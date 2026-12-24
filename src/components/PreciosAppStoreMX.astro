@@ -1,0 +1,41 @@
+---
+// Precios en pesos que publica la App Store de México, junto al cálculo web.
+// Datos en data/precios-appstore-mx.json (se verifican a mano; ver "verificado").
+import appStore from '../data/precios-appstore-mx.json';
+import preciosUSD from '../data/precios-ia-usd.json';
+import preciosDigitalesUSD from '../data/precios-digitales-usd.json';
+import tipoCambio from '../data/tipo-cambio.json';
+import { formatDate } from '../lib/format';
+
+const { herramientaId, herramienta, fuente = 'ia' } = Astro.props;
+const tienda = (appStore as Record<string, any>)[herramientaId];
+const usd = ((fuente === 'digitales' ? preciosDigitalesUSD : preciosUSD) as Record<string, { precioUSD?: number }>)[herramientaId]?.precioUSD;
+const pesos = (n: number) => `$${n.toLocaleString('es-MX', { maximumFractionDigits: 0 })}`;
+const base = usd ? usd * tipoCambio.valor : undefined;
+---
+{tienda && (
+  <section class="appstore-mx">
+    <h2>{herramienta} en pesos: App Store de México y web</h2>
+    <table>
+      <thead><tr><th>Plan en la App Store de México</th><th>Precio (MXN)</th></tr></thead>
+      <tbody>
+        {tienda.planes.map((p: { plan: string; mxn: number[] }) => (
+          <tr><td>{p.plan}</td><td>{p.mxn.map(pesos).join(' · ')}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    <p>
+      Precios publicados en <a href={tienda.url} target="_blank" rel="noopener noreferrer">la ficha de {tienda.app} en la App Store</a>, revisados el {formatDate(new Date(`${tienda.verificado}T12:00:00-06:00`))}.
+      Cuando un plan muestra varios precios, la tienda lista varias modalidades con el mismo nombre (por ejemplo, mensual y anual): confirma cuál es antes de pagar.
+    </p>
+    {base && !tienda.sinWeb && (
+      <p>
+        Pagando en la web, ${usd} USD equivalen hoy a {pesos(base)} MXN. Si al pagar te suman 16 % de IVA, serían {pesos(base * 1.16)} MXN, sin contar la comisión de tu banco.
+      </p>
+    )}
+  </section>
+)}
+
+<style>
+  .appstore-mx h2 { margin-bottom: 0.8em; }
+</style>

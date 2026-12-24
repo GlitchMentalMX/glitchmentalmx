@@ -1,0 +1,417 @@
+{
+  "claude": {
+    "app": "Claude by Anthropic",
+    "url": "https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Claude Pro mensual",
+        "mxn": [
+          399
+        ]
+      },
+      {
+        "plan": "Claude Pro anual",
+        "mxn": [
+          4999
+        ]
+      },
+      {
+        "plan": "Claude Max mensual",
+        "mxn": [
+          2499
+        ]
+      },
+      {
+        "plan": "Claude Ultra mensual",
+        "mxn": [
+          4999
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "claude-code": {
+    "app": "Claude by Anthropic",
+    "url": "https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Claude Pro mensual",
+        "mxn": [
+          399
+        ]
+      },
+      {
+        "plan": "Claude Pro anual",
+        "mxn": [
+          4999
+        ]
+      },
+      {
+        "plan": "Claude Max mensual",
+        "mxn": [
+          2499
+        ]
+      },
+      {
+        "plan": "Claude Ultra mensual",
+        "mxn": [
+          4999
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "claude-max": {
+    "app": "Claude by Anthropic",
+    "url": "https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Claude Pro mensual",
+        "mxn": [
+          399
+        ]
+      },
+      {
+        "plan": "Claude Pro anual",
+        "mxn": [
+          4999
+        ]
+      },
+      {
+        "plan": "Claude Max mensual",
+        "mxn": [
+          2499
+        ]
+      },
+      {
+        "plan": "Claude Ultra mensual",
+        "mxn": [
+          4999
+        ]
+      }
+    ],
+    "principal": 2
+  },
+  "chatgpt": {
+    "app": "ChatGPT",
+    "url": "https://apps.apple.com/mx/app/chatgpt/id6448311069",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "ChatGPT Go",
+        "mxn": [
+          129
+        ]
+      },
+      {
+        "plan": "ChatGPT Plus",
+        "mxn": [
+          399,
+          3999
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 100",
+        "mxn": [
+          1989
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 200",
+        "mxn": [
+          3999
+        ]
+      }
+    ],
+    "principal": 1
+  },
+  "chatgpt-go": {
+    "app": "ChatGPT",
+    "url": "https://apps.apple.com/mx/app/chatgpt/id6448311069",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "ChatGPT Go",
+        "mxn": [
+          129
+        ]
+      },
+      {
+        "plan": "ChatGPT Plus",
+        "mxn": [
+          399,
+          3999
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 100",
+        "mxn": [
+          1989
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 200",
+        "mxn": [
+          3999
+        ]
+      }
+    ],
+    "principal": 0,
+    "sinWeb": true
+  },
+  "chatgpt-pro": {
+    "app": "ChatGPT",
+    "url": "https://apps.apple.com/mx/app/chatgpt/id6448311069",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "ChatGPT Go",
+        "mxn": [
+          129
+        ]
+      },
+      {
+        "plan": "ChatGPT Plus",
+        "mxn": [
+          399,
+          3999
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 100",
+        "mxn": [
+          1989
+        ]
+      },
+      {
+        "plan": "ChatGPT Pro 200",
+        "mxn": [
+          3999
+        ]
+      }
+    ],
+    "principal": 2,
+    "sinWeb": true
+  },
+  "perplexity": {
+    "app": "Perplexity - Búsqueda con IA",
+    "url": "https://apps.apple.com/mx/app/perplexity-b%C3%BAsqueda-con-ia/id1668000334",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Perplexity Pro",
+        "mxn": [
+          399,
+          3999
+        ]
+      },
+      {
+        "plan": "Perplexity Max",
+        "mxn": [
+          3999
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "grok": {
+    "app": "Grok",
+    "url": "https://apps.apple.com/mx/app/grok/id6670324846",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "SuperGrok Lite",
+        "mxn": [
+          199
+        ]
+      },
+      {
+        "plan": "SuperGrok",
+        "mxn": [
+          599,
+          5999
+        ]
+      },
+      {
+        "plan": "SuperGrok Plus",
+        "mxn": [
+          1999
+        ]
+      },
+      {
+        "plan": "SuperGrok Heavy",
+        "mxn": [
+          5999
+        ]
+      }
+    ],
+    "principal": 1
+  },
+  "linkedin": {
+    "app": "LinkedIn: Red profesional",
+    "url": "https://apps.apple.com/mx/app/linkedin-red-profesional/id288429040",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Premium Career",
+        "mxn": [
+          599,
+          899
+        ]
+      },
+      {
+        "plan": "Premium Business",
+        "mxn": [
+          1040,
+          1199,
+          1499
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "duolingo": {
+    "app": "Duolingo - Aprende idiomas",
+    "url": "https://apps.apple.com/mx/app/duolingo-aprende-idiomas/id570060128",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Super Duolingo",
+        "mxn": [
+          161,
+          999,
+          1149,
+          1439
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "canva": {
+    "app": "Canva: editor de fotos y video",
+    "url": "https://apps.apple.com/mx/app/canva-editor-de-fotos-y-video/id897446215",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Canva Pro mensual",
+        "mxn": [
+          149,
+          150
+        ]
+      },
+      {
+        "plan": "Canva Pro anual",
+        "mxn": [
+          1209,
+          1210
+        ]
+      },
+      {
+        "plan": "Canva Negocios mensual",
+        "mxn": [
+          210
+        ]
+      }
+    ],
+    "principal": 0,
+    "sinWeb": true
+  },
+  "capcut": {
+    "app": "CapCut: edita videos y fotos",
+    "url": "https://apps.apple.com/mx/app/capcut-edita-videos-y-fotos/id1500855883",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "CapCut Standard mensual",
+        "mxn": [
+          165
+        ]
+      },
+      {
+        "plan": "CapCut Standard anual",
+        "mxn": [
+          1499
+        ]
+      },
+      {
+        "plan": "CapCut Pro mensual",
+        "mxn": [
+          330
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "telegram-premium": {
+    "app": "Telegram Messenger",
+    "url": "https://apps.apple.com/mx/app/telegram-messenger/id686449807",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Telegram Premium",
+        "mxn": [
+          74
+        ]
+      },
+      {
+        "plan": "Telegram Premium anual",
+        "mxn": [
+          559
+        ]
+      }
+    ],
+    "principal": 0,
+    "sinWeb": true
+  },
+  "suno": {
+    "app": "Suno: Crear Música y Canciones",
+    "url": "https://apps.apple.com/mx/app/suno-crear-m%C3%BAsica-y-canciones/id6480136315",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Suno Pro",
+        "mxn": [
+          199,
+          1999
+        ]
+      },
+      {
+        "plan": "Suno Premier",
+        "mxn": [
+          599,
+          5999
+        ]
+      }
+    ],
+    "principal": 0
+  },
+  "discord": {
+    "app": "Discord - Conversa y juega",
+    "url": "https://apps.apple.com/mx/app/discord-conversa-y-juega/id985746746",
+    "verificado": "2026-12-24",
+    "planes": [
+      {
+        "plan": "Nitro Basic mensual",
+        "mxn": [
+          49
+        ]
+      },
+      {
+        "plan": "Nitro mensual",
+        "mxn": [
+          159
+        ]
+      },
+      {
+        "plan": "Nitro anual",
+        "mxn": [
+          1549
+        ]
+      }
+    ],
+    "principal": 1
+  }
+}
