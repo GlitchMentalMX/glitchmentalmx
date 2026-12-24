@@ -1,0 +1,137 @@
+---
+// Nevada de temporada (diciembre 2026). Es temporal: para quitarla basta con
+// borrar este archivo y sus dos líneas en Layout.astro.
+// Empieza encendida; el botón la apaga y la elección se recuerda (gm-nieve).
+---
+
+<canvas id="nevada" aria-hidden="true"></canvas>
+<button id="nevada-toggle" type="button" aria-pressed="true" hidden>
+  <span aria-hidden="true">❄</span> <span class="nevada-label">Apagar nieve</span>
+</button>
+
+<style>
+  /* z-index 90: sobre el header (50-70), bajo el juego a pantalla completa
+     (100) y el lightbox (300). */
+  #nevada {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 90;
+  }
+  #nevada-toggle {
+    position: fixed;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    z-index: 95;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-elevated);
+    color: var(--text-muted);
+    box-shadow: var(--shadow);
+    font: 500 0.8rem var(--font-body);
+    cursor: pointer;
+  }
+  #nevada-toggle:hover { color: var(--text); border-color: var(--accent-line); }
+  #nevada-toggle[hidden] { display: none; }
+  @media print {
+    #nevada, #nevada-toggle { display: none; }
+  }
+</style>
+
+<script>
+  const canvas = document.getElementById('nevada') as HTMLCanvasElement | null;
+  const button = document.getElementById('nevada-toggle') as HTMLButtonElement | null;
+  const ctx = canvas?.getContext('2d');
+
+  if (canvas && button && ctx) {
+    const label = button.querySelector('.nevada-label')!;
+    type Flake = { x: number; y: number; r: number; speed: number; phase: number; alpha: number };
+    let flakes: Flake[] = [];
+    let width = 0;
+    let height = 0;
+    let frame = 0;
+    let last = 0;
+    let color = '';
+
+    // En tema claro un copo blanco no se ve: se usa un azul grisáceo.
+    const readColor = () => {
+      color = document.documentElement.dataset.theme === 'light' ? '#8ea6c8' : '#ffffff';
+    };
+
+    const newFlake = (y: number): Flake => {
+      const r = 0.8 + Math.random() * 2.2;
+      return {
+        x: Math.random() * width,
+        y,
+        r,
+        speed: 14 + r * 14, // px por segundo; los grandes caen más rápido
+        phase: Math.random() * Math.PI * 2,
+        alpha: 0.35 + Math.random() * 0.5,
+      };
+    };
+
+    const resize = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = canvas.clientWidth;
+      height = canvas.clientHeight;
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = Math.min(140, Math.round((width * height) / 11000));
+      flakes = flakes.slice(0, count);
+      while (flakes.length < count) flakes.push(newFlake(Math.random() * height));
+    };
+
+    const draw = (now: number) => {
+      const dt = Math.min((now - last) / 1000, 0.05);
+      last = now;
+      ctx.clearRect(0, 0, width, height);
+      ctx.fillStyle = color;
+      for (let i = 0; i < flakes.length; i++) {
+        const f = flakes[i];
+        f.y += f.speed * dt;
+        f.x += Math.sin(now / 1400 + f.phase) * 12 * dt;
+        if (f.y > height + f.r) flakes[i] = newFlake(-f.r);
+        ctx.globalAlpha = f.alpha;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      frame = requestAnimationFrame(draw);
+    };
+
+    const setSnow = (on: boolean) => {
+      cancelAnimationFrame(frame);
+      canvas.style.display = on ? '' : 'none';
+      button.setAttribute('aria-pressed', String(on));
+      label.textContent = on ? 'Apagar nieve' : 'Encender nieve';
+      if (!on) return;
+      resize();
+      last = performance.now();
+      frame = requestAnimationFrame(draw);
+    };
+
+    let stored: string | null = null;
+    try { stored = localStorage.getItem('gm-nieve'); } catch {}
+
+    readColor();
+    setSnow(stored !== 'off');
+    button.hidden = false;
+
+    button.addEventListener('click', () => {
+      const on = button.getAttribute('aria-pressed') !== 'true';
+      setSnow(on);
+      try { localStorage.setItem('gm-nieve', on ? 'on' : 'off'); } catch {}
+    });
+    window.addEventListener('resize', () => {
+      if (button.getAttribute('aria-pressed') === 'true') resize();
+    });
+    document.addEventListener('glitchmental:theme-change', readColor);
+  }
+</script>
