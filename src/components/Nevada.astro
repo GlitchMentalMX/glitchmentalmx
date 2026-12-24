@@ -5,8 +5,8 @@
 ---
 
 <canvas id="nevada" aria-hidden="true"></canvas>
-<button id="nevada-toggle" type="button" aria-pressed="true" hidden>
-  <span aria-hidden="true">❄</span> <span class="nevada-label">Apagar nieve</span>
+<button id="nevada-toggle" type="button" aria-label="Nieve" aria-pressed="true" title="Apagar nieve" hidden>
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.2 10.4l3.4-.9-.9-3.4M20.8 13.6l-3.4.9.9 3.4M5.7 17.9l.9-3.4-3.4-.9M18.3 6.1l-.9 3.4 3.4.9"/></svg>
 </button>
 
 <style>
@@ -27,17 +27,19 @@
     z-index: 95;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 8px 14px;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
     border-radius: 999px;
     border: 1px solid var(--border-strong);
     background: var(--bg-elevated);
     color: var(--text-muted);
     box-shadow: var(--shadow);
-    font: 500 0.8rem var(--font-body);
     cursor: pointer;
   }
   #nevada-toggle:hover { color: var(--text); border-color: var(--accent-line); }
+  #nevada-toggle[aria-pressed='false'] { opacity: 0.5; }
   #nevada-toggle[hidden] { display: none; }
   @media print {
     #nevada, #nevada-toggle { display: none; }
@@ -50,7 +52,6 @@
   const ctx = canvas?.getContext('2d');
 
   if (canvas && button && ctx) {
-    const label = button.querySelector('.nevada-label')!;
     type Flake = { x: number; y: number; r: number; speed: number; phase: number; alpha: number };
     let flakes: Flake[] = [];
     let width = 0;
@@ -110,7 +111,7 @@
       cancelAnimationFrame(frame);
       canvas.style.display = on ? '' : 'none';
       button.setAttribute('aria-pressed', String(on));
-      label.textContent = on ? 'Apagar nieve' : 'Encender nieve';
+      button.title = on ? 'Apagar nieve' : 'Encender nieve';
       if (!on) return;
       resize();
       last = performance.now();
