@@ -15,7 +15,7 @@ heroImageAlt: >-
 
 ## El problema con el nombre
 
-El término "inteligencia artificial" es, técnicamente, un mal nombre. Como señalan investigadores de la Universidad de Minnesota en un análisis de mitos comunes sobre la tecnología, **uno de los errores más frecuentes es equiparar la IA con modelos específicos como ChatGPT**, cuando en realidad ese término cubre un campo vastísimo que incluye tecnologías con décadas de antigüedad y enfoques radicalmente distintos entre sí.
+El término "inteligencia artificial" es, técnicamente, un mal nombre. Como señalan investigadores de la Universidad de Minnesota en un [análisis de mitos comunes sobre la tecnología](https://carlsonschool.umn.edu/graduate/resources/debunking-5-artificial-intelligence-myths), **uno de los errores más frecuentes es equiparar la IA con modelos específicos como ChatGPT**, cuando en realidad ese término cubre un campo vastísimo que incluye tecnologías con décadas de antigüedad y enfoques radicalmente distintos entre sí.
 
 La IA, en términos generales, es el esfuerzo por hacer que las máquinas realicen tareas que normalmente requerirían inteligencia humana. Eso incluye reconocer imágenes, traducir idiomas, detectar fraudes financieros, recomendar canciones o conducir vehículos. **Ninguna de esas aplicaciones implica que la máquina "piense" en ningún sentido filosófico del término.** Implica que la máquina aplica instrucciones matemáticas sobre datos para producir una predicción.
 
@@ -23,13 +23,13 @@ La IA, en términos generales, es el esfuerzo por hacer que las máquinas realic
 
 Tres términos que el periodismo tecnológico usa indistintamente y que, en realidad, tienen una relación jerárquica precisa. La IA es el campo más amplio: el objetivo general de construir máquinas que operen con rasgos de inteligencia. El _machine learning_ (aprendizaje automático) es una subdisciplina de la IA: **la capacidad de una máquina para mejorar su rendimiento en una tarea a partir de datos, sin ser programada explícitamente para cada caso.** Las _redes neuronales_, a su vez, son un tipo específico de machine learning inspirado en la estructura del cerebro biológico — aunque la analogía es, en términos rigurosos, bastante superficial.
 
-Como lo explica la plataforma de análisis 365 Data Science, una máquina que aprende a reconocer gatos en fotografías no está aprendiendo el concepto de gato: está aprendiendo a identificar patrones de píxeles asociados a una categoría. **La diferencia entre reconocer un patrón y comprender un concepto es exactamente la distancia que separa la IA actual de la inteligencia humana.**
+Como explica la plataforma de análisis [365 Data Science](https://365datascience.com/trending/what-is-deep-learning/), una red neuronal recibe una fotografía como valores de píxeles y, cuando confunde un gato con un perro, ajusta sus parámetros internos para equivocarse menos. Por eso sostengo que una máquina que aprende a reconocer gatos en fotografías no está aprendiendo el concepto de gato: está aprendiendo a identificar patrones de píxeles asociados a una categoría. **La diferencia entre reconocer un patrón y comprender un concepto es exactamente la distancia que separa la IA actual de la inteligencia humana.**
 
 > La IA no sabe lo que hace. Solo sabe hacerlo muy bien.
 
 ## Los tres mitos que más daño hacen
 
-El primero es el mito de la conciencia: la creencia de que los sistemas de IA actuales tienen algo parecido a la experiencia subjetiva. No la tienen. Como señalan investigadores en un análisis publicado por el _National Institutes of Health_, lo que los algoritmos manipulan son símbolos sin contenido: tienen sintaxis pero no semántica. Un modelo de lenguaje produce texto coherente porque aprendió patrones estadísticos de texto humano, no porque comprenda lo que dice.
+El primero es el mito de la conciencia: la creencia de que los sistemas de IA actuales tienen algo parecido a la experiencia subjetiva. No la tienen. Como argumenta el filósofo John Searle en un [ensayo disponible en PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3690608/), el archivo de los _National Institutes of Health_, un programa de computadora solo manipula símbolos: tiene sintaxis, y la sintaxis por sí sola no basta para producir semántica. Un modelo de lenguaje produce texto coherente porque aprendió patrones estadísticos de texto humano, no porque comprenda lo que dice.
 
 El segundo mito es el de la neutralidad: la idea de que la IA produce resultados objetivos, libres de sesgo. **Los sistemas de IA aprenden de datos generados por humanos, y esos datos contienen todos los sesgos históricos, culturales y sociales de las personas que los produjeron.** Un algoritmo de contratación entrenado con datos de empresas que históricamente contrataron más hombres que mujeres aprenderá a favorecer candidatos masculinos. La máquina no inventó el sesgo: lo codificó con mayor eficiencia.
 
