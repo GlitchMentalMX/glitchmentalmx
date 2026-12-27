@@ -1,0 +1,14 @@
+---
+// Firma visible del autor. Mismo aspecto que la de los artículos
+// (src/pages/articulos/[slug].astro).
+---
+
+<p class="eyebrow firma">
+  Por <a href="/acerca-de/" rel="author">Jorge A. Diaz Elizondo</a>
+</p>
+
+<style>
+  .firma { margin: 0 0 24px; }
+  .firma a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
+  .firma a:hover { color: var(--accent); }
+</style>

@@ -7,6 +7,7 @@
 // data-permalink en [...page].astro y src/components/Lightbox.astro).
 import Layout from '../../layouts/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Firma from '../../components/Firma.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import { getCollection } from 'astro:content';
@@ -95,6 +96,7 @@ const imageSchema = {
       <img src={imagen} alt={imagenAlt} width="1200" height="675" data-lightbox />
     </div>
     <h1 class="text">{resumen}</h1>
+    <Firma />
     <div class="links">
       {categoryHref && <a class="btn btn-ghost" href={categoryHref}>Explorar {categoria} →</a>}
       <a class="btn btn-ghost" href="/dato-incomodo/">Ver todos los Datos Incómodos →</a>

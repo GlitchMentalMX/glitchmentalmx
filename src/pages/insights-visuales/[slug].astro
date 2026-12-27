@@ -10,6 +10,7 @@
 import InsightFuente from '../../components/InsightFuente.astro';
 import Layout from '../../layouts/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Firma from '../../components/Firma.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import { getCollection } from 'astro:content';
@@ -100,6 +101,7 @@ const imageSchema = {
     <h1>{titulo}</h1>
     <p class="text">{resumen}</p>
     <InsightFuente fuente={fuente} fuenteUrl={fuenteUrl} />
+    <Firma />
     <div class="links">
       {categoryHref && <a class="btn btn-ghost" href={categoryHref}>Explorar {categoria} →</a>}
       <a class="btn btn-ghost" href="/insights-visuales/">Ver todos los Insights Visuales →</a>

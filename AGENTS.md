@@ -20,3 +20,7 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Voz editorial
+
+En contenido nuevo, redactar en primera persona singular ("yo"), no en "nosotros": quien escribe y firma es Jorge A. Diaz Elizondo. No reescribir el "nosotros" de artículos o posts ya publicados.
