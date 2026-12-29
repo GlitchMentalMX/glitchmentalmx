@@ -2,12 +2,12 @@
 title: El año en que tuvimos que elegir la palabra «humano»
 slug: palabras-del-ano-ia
 category: Cultura Digital
-pubDate: 2026-12-26T06:50
+pubDate: 2026-12-29T05:57
 updatedDate: ''
 description: En 2023, un diccionario eligió «IA». En 2026, otro eligió «humano». Lo que cuentan cuatro años de palabras del año sobre nosotros.
 heroImage: /images/uploads/palabra-humano.webp
 heroImageAlt: 'Mujer observando a cuatro frascos que representan la evolución de la cultura digital entre 2023 y 2026: IA, agotamiento digital, slop y humanidad'
-draft: true
+draft: false
 ocultarEnHome: false
 ---
 
