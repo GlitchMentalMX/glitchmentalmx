@@ -347,6 +347,7 @@ export default defineConfig({
         if (pathname === '/codigos-descuento-ia/') return conFecha(fechaCodigosDescuento);
         if (pathname === '/prueba-gratis-sin-tarjeta/') return conFecha(fechaPruebaGratis);
         if (pathname === '/quien-entrena-con-tus-datos/') return conFecha(fechaEntrenaIA);
+        if (pathname === '/recibo-privacidad-ia/') return conFecha(fechaEntrenaIA);
         if (pathname === '/descuentos-para-estudiantes-ia/') return conFecha(fechaEstudiantes);
         if (pathname === '/datos/') {
           const fechas = [fechaTipoCambio, fechaEntrenaIA, fechaPruebaGratis, fechaCodigosDescuento, fechaEstudiantes].filter(Boolean);
