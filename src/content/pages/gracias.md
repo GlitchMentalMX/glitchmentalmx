@@ -11,7 +11,8 @@ noIndex: true
 
 _Ensayo mensual sobre tecnología y cultura digital._
 
-* [Diciembre 2026 — El Regalo Sin Nadie Detrás **Nuevo**  ↗ ](https://drive.google.com/file/d/10lxg4a4_4KJQaPw5vI_VAnAjM_VT2inY/view?usp=sharing)
+* [Enero 2027 — Tu IA no es tuya **Nuevo**  ↗ ](https://drive.google.com/file/d/1XDMagzihYMXP5lVjvh8A6RTrP0jCcUoU/view?usp=sharing)
+* [Diciembre 2026 — El Regalo Sin Nadie Detrás ↗ ](https://drive.google.com/file/d/10lxg4a4_4KJQaPw5vI_VAnAjM_VT2inY/view?usp=sharing)
 * [Noviembre 2026 — Delegación silenciosa ↗ ](https://drive.google.com/file/d/1ZjuCF5ZB6u0b_MME4n4_MaCKhvjjshnw/view?usp=sharing)
 * [Octubre 2026 — Muse: el agente de Meta que ya vive en tu WhatsApp ↗ ](https://drive.google.com/file/d/1znGnST-dKKcLp8-hAjGQotQZrJK-GqvX/view?usp=sharing)
 * [Septiembre 2026 — Los Foros y el Vacío: quién está regulando la IA de tus hijos ↗ ](https://drive.google.com/file/d/1qjFD7m4g580mtH8uR5waYPs0Q5hIlpLp/view?usp=sharing)
@@ -29,7 +30,8 @@ _Ensayo mensual sobre tecnología y cultura digital._
 
 _Versión ejecutiva — ranking mensual de tecnologías._
 
-* [Diciembre 2026 ↗  · **Nuevo** ](https://drive.google.com/file/d/1j6--lyCm_9p9_RncuELnXBxa7_uMJCCw/view?usp=sharing)
+* [Enero 2027 ↗  · **Nuevo** ](https://drive.google.com/file/d/1zb9c_k8PBwHuZS8xb3eHEGvVIbrecVi4/view?usp=sharing)
+* [Diciembre 2026 ↗](https://drive.google.com/file/d/1j6--lyCm_9p9_RncuELnXBxa7_uMJCCw/view?usp=sharing)
 * [Noviembre 2026 ↗](https://drive.google.com/file/d/1vjgCY1FHdON6o7XrG4rSbZdbrzQFuP5y/view?usp=sharing)
 * [Octubre 2026 ↗](https://drive.google.com/file/d/1VozsMWh96peMc0D5ITEMQa91vyzXNoKd/view?usp=sharing)
 * [Septiembre 2026 ↗](https://drive.google.com/file/d/1IC-j9K-J28KSVTfbOrGOfmTMxYcvaqbc/view?usp=sharing)

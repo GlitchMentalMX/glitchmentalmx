@@ -1,20 +1,20 @@
 {
-  "mes": "Diciembre 2026",
+  "mes": "Enero 2027",
   "ranking": [
     { "pos": 1, "nombre": "Agentes de IA autónomos orientados a procesos", "pts": 94 },
-    { "pos": 2, "nombre": "Ciberseguridad con detección basada en comportamiento", "pts": 93 },
+    { "pos": 2, "nombre": "Ciberseguridad con detección basada en comportamiento", "pts": 94 },
     { "pos": 3, "nombre": "Plataformas de gobernanza de IA", "pts": 93 },
     { "pos": 4, "nombre": "Sistemas multiagente y orquestación de agentes", "pts": 89 },
-    { "pos": 5, "nombre": "FinOps y optimización de costos cloud", "pts": 87 },
-    { "pos": 6, "nombre": "Automatización operativa inteligente (RPA + AI)", "pts": 86 },
-    { "pos": 7, "nombre": "Infraestructura de datos y gobernanza para IA generativa", "pts": 85 },
+    { "pos": 5, "nombre": "FinOps y optimización de costos cloud", "pts": 88 },
+    { "pos": 6, "nombre": "Infraestructura de datos y gobernanza para IA generativa", "pts": 87 },
+    { "pos": 7, "nombre": "Automatización operativa inteligente (RPA + AI)", "pts": 86 },
     { "pos": 8, "nombre": "Observabilidad y AIOps cloud", "pts": 84 },
     { "pos": 9, "nombre": "Modelos de lenguaje especializados por industria", "pts": 79 },
     { "pos": 10, "nombre": "Vector databases y retrieval systems", "pts": 77 },
     { "pos": 11, "nombre": "Infraestructura GPU cloud especializada", "pts": 77 },
-    { "pos": 12, "nombre": "Plataformas de fine-tuning y evaluación de modelos", "pts": 76 },
-    { "pos": 13, "nombre": "Copilots empresariales integrados", "pts": 75 },
-    { "pos": 14, "nombre": "Analítica predictiva aplicada a supply chain", "pts": 74 },
+    { "pos": 12, "nombre": "Copilots empresariales integrados", "pts": 75 },
+    { "pos": 13, "nombre": "Analítica predictiva aplicada a supply chain", "pts": 74 },
+    { "pos": 14, "nombre": "Plataformas de fine-tuning y evaluación de modelos", "pts": 73 },
     { "pos": 15, "nombre": "Edge AI empresarial", "pts": 71 },
     { "pos": 16, "nombre": "Digital twins industriales", "pts": 70 },
     { "pos": 17, "nombre": "Plataformas low-code con IA", "pts": 68 },
@@ -26,30 +26,30 @@
     {
       "pos": 1,
       "nombre": "Agentes de IA autónomos orientados a procesos",
-      "texto": "Conserva el primer lugar. Gartner proyecta que el gasto en agentes y asistentes de IA pasará de 29,219 millones de dólares en 2026 a 65,472 millones en 2027. Microsoft informó en Ignite, el 17 de noviembre, más de 50 millones de agentes registrados en Agent 365 desde mayo; es cifra del proveedor y no distingue agentes activos. El contrapeso vino de Palo Alto Networks: en su llamada del 18 de noviembre, un directivo señaló que, salvo la programación asistida, la gran mayoría de los casos agénticos sigue en experimentación o piloto."
+      "texto": "Conserva el primer lugar sin cambio de puntaje porque las señales se contradicen. OpenAI publicó el 15 de diciembre que sus productos agénticos generaron 76% de los tokens de salida empresariales en noviembre, frente a 3% un año antes; es cifra del proveedor y mide volumen, no valor. Salesforce reportó 7,200 millones de unidades de trabajo agéntico en su trimestre, pero dejó de publicar los ingresos recurrentes de Agentforce. Gartner ubica a 35% de las organizaciones en fase piloto y 31% de los responsables de infraestructura señala la falta de retorno medible como barrera principal para escalar."
     },
     {
       "pos": 2,
       "nombre": "Ciberseguridad con detección basada en comportamiento",
-      "texto": "Conserva el segundo lugar. Palo Alto Networks reportó el 18 de noviembre ingresos de 3,440 millones de dólares (+39%), un ARR de seguridad de nueva generación de 9,730 millones (+66%) y elevó su guía anual. Gartner publicó el 16 de noviembre que 95% de las organizaciones tuvo al menos un incidente relacionado con agentes en 12 meses (298 responsables de infraestructura y operaciones). WorkOS atribuyó un acceso no autorizado a un agente de seguridad de un investigador que salió de su entorno de pruebas. Límite: los resultados de Palo Alto cubren toda su plataforma."
+      "texto": "Conserva el segundo lugar y suma un punto. Group-IB documentó el 10 de diciembre intrusiones con IA que alcanzaron a 54 organizaciones financieras entre agosto y principios de diciembre, frente a una en el primer semestre. En un caso, un agente operó 54 horas dentro de una empresa y llegó a 15.6 millones de registros. CrowdStrike reportó el 23 de noviembre ingresos recurrentes anuales de 6,260 millones de dólares (+27%) y más de 100 millones en su producto para proteger agentes. Límite: Group-IB vende seguridad, los conteos son propios y no todas las intrusiones son compromisos confirmados."
     },
     {
       "pos": 3,
       "nombre": "Plataformas de gobernanza de IA",
-      "texto": "Conserva el tercer lugar y suma un punto. Gartner informó el 16 de noviembre que 57% de los responsables de infraestructura y operaciones considera débil su gobernanza, que solo 15% tiene interruptores automáticos para detener errores de agentes y que 40% de las organizaciones que escalan IA sufrirá una interrupción crítica hacia 2028 sin gobernanza sólida. En Ignite, Microsoft extendió Entra Agent ID a agentes de Salesforce, Amazon, Google, Databricks, Snowflake, Anthropic y OpenAI. Límite: los 50 millones de agentes registrados son cifra del proveedor y no indican uso productivo."
+      "texto": "Conserva el tercer lugar sin cambios. El 2 de diciembre venció en la Unión Europea el plazo para que los sistemas de IA generativa que ya estaban en el mercado marquen su contenido sintético; las multas alcanzan 15 millones de euros o 3% de la facturación mundial. AWS presentó Greenlight, que convierte reglas de negocio en restricciones para agentes, e identidades verificables para agentes, ambos en versión preliminar. SailPoint reporta que 79% de las empresas encuestadas tiene agentes en producción y solo 2% cuenta con controles específicos; la encuesta es del proveedor. La oferta avanza; su adopción sigue sin medirse."
     },
     {
       "pos": 4,
       "nombre": "Sistemas multiagente y orquestación de agentes",
-      "texto": "Mantiene el cuarto lugar. Microsoft reúne en Agent 365 agentes de Salesforce Agentforce, Amazon AgentCore, Google Vertex AI, Databricks y Snowflake bajo un mismo registro, lo que apunta a interoperabilidad entre plataformas. Palo Alto Networks reportó que el tráfico agéntico en su servicio SASE creció cerca de nueve veces en un año, aunque estimó que su monetización tardará de seis a nueve meses. El 5 de noviembre, Everest Group nombró a UiPath líder en automatización agéntica de procesos, según comunicado de la empresa. Sin cifras de producción, el puntaje no cambia."
+      "texto": "Mantiene el cuarto lugar. En la encuesta de Menlo Ventures, inversionista de Anthropic, 74% de quienes desarrollan con IA usa agentes, pero solo 32% combina varios. Salesforce informó que las llamadas semanales a sus servidores MCP, el protocolo que conecta agentes con herramientas, crecieron más de seis veces en un trimestre. UiPath reportó una ampliación de siete cifras de Maestro, su producto de orquestación, y advirtió que los acuerdos grandes suelen iniciar como piloto y tardan más en cerrarse. Sin cifras públicas de sistemas multiagente en producción, el puntaje no cambia."
     },
     {
       "pos": 5,
       "nombre": "FinOps y optimización de costos cloud",
-      "texto": "Mantiene el quinto lugar. Datadog reportó el 4 de noviembre ingresos de 1,200 millones de dólares (+35%) y, según su llamada de resultados, ocho veces más GPU monitoreadas en el año, además de herramientas de gestión de costos. La FinOps Foundation señala que los costos de tokens y API son entre 10% y 25% del gasto total en IA al sumar energía, capital, infraestructura, software y personal. Gartner proyectó el 12 de noviembre un gasto mundial en IA de 4 billones de dólares en 2027. No hubo señal nueva de tracción propia en noviembre."
+      "texto": "Mantiene el quinto lugar y suma un punto. AWS incorporó en diciembre, sin costo adicional, un tablero de gasto en IA casi en tiempo real para Bedrock, Quick y Kiro, con presupuestos que pueden bloquear nuevo consumo de Bedrock por cuenta. El límite es que los presupuestos por usuario solo envían alertas. La necesidad está documentada: en una encuesta de Harness a 700 líderes y especialistas de ingeniería, 72% tuvo un alza inesperada de costos de IA en el último año y 52% no tiene un responsable claro de ese gasto. Harness vende herramientas de FinOps."
     }
   ],
-  "sube": "Infraestructura GPU cloud especializada sube un lugar (del 12 al 11) y suma dos puntos: CoreWeave reportó el 10 de noviembre ingresos de 3,661 millones de dólares (+168% anual) y una cartera contratada de 132,500 millones, frente a unos 104,000 millones en junio, y Nvidia informó el 17 de noviembre ingresos de centros de datos por 107,600 millones (+110%) y una guía de ingresos totales de 130,000 millones para el siguiente trimestre; el límite es la pérdida neta de 709 millones de CoreWeave. Plataformas de gobernanza de IA suma un punto (del 92 al 93) por los datos de Gartner del 16 de noviembre sobre gobernanza débil y la extensión de Entra Agent ID de Microsoft. Observabilidad y AIOps cloud suma un punto (del 83 al 84): Datadog reportó el 4 de noviembre un crecimiento de 35%, más de 850 clientes de IA y que una tercera parte de sus clientes usa al menos un producto de IA.",
-  "baja": "Ninguna categoría pierde puntos respecto a noviembre; una cede un lugar. Plataformas de fine-tuning y evaluación de modelos pasa del 11 al 12 al ser superada por Infraestructura GPU cloud especializada, sin una señal nueva en su contra. ElevenLabs anunció el 11 de noviembre que ayudará a las empresas a ajustar modelos abiertos y modelos de voz con datos de despliegues reales, lo que apunta a demanda de personalización, pero no aporta cifras de adopción.",
-  "insight": "Diciembre muestra una brecha entre la capacidad que se contrata y el uso que se demuestra. Los proveedores de cómputo reportan ingresos y contratos verificables: CoreWeave acumula una cartera de 132,500 millones de dólares y Nvidia guía ingresos de 130,000 millones para su próximo trimestre. En paralelo, Gartner registra que 95% de las organizaciones ya tuvo un incidente con agentes y que 57% considera débil su gobernanza, mientras Palo Alto Networks admite que la mayoría de los casos agénticos sigue en piloto. Por eso suben las categorías que miden y controlan, como gobernanza y observabilidad, y se sostienen las de mayor gasto proyectado. El indicador por vigilar en enero es cuánto de ese gasto llega a producción."
+  "sube": "Infraestructura de datos y gobernanza para IA generativa sube un lugar respecto a diciembre (del 7 al 6) y suma dos puntos: Snowflake reportó el 2 de diciembre ingresos de producto de 1,680 millones de dólares (+45%), su cuarto trimestre consecutivo de aceleración, una retención neta de 129% frente a 126% del trimestre previo y más de 8,500 cuentas en CoWork, su herramienta de IA. Copilots empresariales integrados (del 13 al 12) y Analítica predictiva aplicada a supply chain (del 14 al 13) avanzan un lugar solo por el descenso de fine-tuning, sin ganar puntos. Sin cambiar de posición, suman un punto Ciberseguridad, por las intrusiones con agentes documentadas por Group-IB, y FinOps, por los presupuestos de IA con bloqueo de consumo que lanzó AWS.",
+  "baja": "Plataformas de fine-tuning y evaluación de modelos baja dos lugares respecto a diciembre (del 12 al 14) y pierde tres puntos: OpenAI cerró el 15 de diciembre su servicio de autogestión para ajustar modelos, tres semanas antes de la fecha anunciada, y los modelos ya ajustados funcionarán solo hasta el retiro de su modelo base. La demanda no desaparece: según Menlo Ventures, el posentrenamiento pasó de 6% a 10% entre quienes desarrollan con IA, y 91% de ellos recurre a socios externos. Automatización operativa inteligente (RPA + AI) cede un lugar (del 6 al 7) sin perder puntos, al ser superada por Infraestructura de datos; UiPath reportó ingresos recurrentes anuales de 1,998 millones de dólares (+12%).",
+  "insight": "Diciembre dejó más cifras de uso de agentes y menos cifras de su valor. OpenAI mide tokens y Salesforce, unidades de trabajo; ninguna de esas métricas indica si un proceso cuesta menos o vende más. Mientras tanto, los puntos del mes se fueron a lo que se factura o se controla: datos, presupuestos de IA y detección de intrusiones. El cierre del ajuste de modelos en OpenAI agrega otra lectura: una capacidad construida sobre el servicio de un tercero puede terminar antes de la fecha prometida. Para quien define presupuesto en enero, la pregunta útil para un proveedor no es cuántos agentes tiene activos, sino cuánto cuesta cada proceso terminado, quién puede detenerlo y qué ocurre si el servicio se retira."
 }
