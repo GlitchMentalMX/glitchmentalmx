@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: '¿Qué significan los colores?',
-    a: 'Rojo: entrena con tus datos y no encontré una salida clara. Amarillo: depende de tu plan o tu región, o tienes que apagarlo tú. Verde: no entrena, o no lo hace por default.',
+    a: 'Rojo: entrena con tus datos y no encontré una salida clara. Amarillo: depende de tu plan, tu país o de que lo apagues. Verde: no entrena, o no lo hace por default.',
   },
   {
     q: '¿Se guarda lo que marco?',
@@ -137,7 +137,7 @@ const faqSchema = {
       var URL_PAGINA = 'https://' + DIR + '/';
       var C = { r: '#d64545', a: '#d98a06', v: '#189a5a' };
       var TXT = { r: '#b73232', a: '#8a5300', v: '#0f7040' };
-      var TAG = { r: 'SIN SALIDA', a: 'REVÍSALO', v: 'NO ENTRENA' };
+      var TAG = { r: 'SIN SALIDA', a: 'DEPENDE', v: 'NO ENTRENA' };
       var CORTO = { 'microsoft-copilot': 'Copilot' };
       var by = {};
       D.forEach(function (x) { by[x.id] = x; });
@@ -179,7 +179,7 @@ const faqSchema = {
         return { s: s, show: s.slice(0, full ? 4 : 10), full: full, r: r, a: a, v: v, fin: fin, fecha: d ? fecha(d) : '' };
       }
       function totales(t) {
-        return [['Sin salida clara', t.r, TXT.r], ['Revísalo tú', t.a, TXT.a], ['No entrena por default', t.v, TXT.v]];
+        return [['Sin salida clara', t.r, TXT.r], ['Depende de ti o de tu plan', t.a, TXT.a], ['No entrena por default', t.v, TXT.v]];
       }
 
       function ticket() {
