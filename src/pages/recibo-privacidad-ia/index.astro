@@ -95,8 +95,8 @@ const faqSchema = {
     <h1>¿Cuánto cuesta lo «gratis»?</h1>
     <p class="rc-sub">Podrías estar pagando con lo que escribes</p>
     <p class="rc-exp">Marca las IAs que usas sin pagar suscripción. No te cobran en dinero; mira cuáles pueden cobrarte en especie, aprendiendo con lo que les escribes.</p>
-    <p class="rc-pago">¿Sí pagas? Eso no siempre impide que entrenen con lo que escribes.</p>
-    <p class="rc-priv">No guardamos tus selecciones.</p>
+    <p class="rc-pago">¿Y si pagas? Eso no siempre impide que entrenen con tus conversaciones.</p>
+    <p class="rc-priv">No guardo tus selecciones.</p>
     <noscript><p>Necesitas JavaScript para armar el recibo. Puedes consultar <a href="/quien-entrena-con-tus-datos/">las fichas una por una</a>.</p></noscript>
 
     <div class="rc-pop" id="rc-pop" role="group" aria-label="IAs más usadas"></div>
@@ -197,7 +197,7 @@ const faqSchema = {
           totales(t).forEach(function (f) { h += '<div class="tot" style="color:' + f[2] + '"><span>' + f[0] + '</span><span>' + f[1] + '</span></div>'; });
           h += '<hr><div class="c fin">' + t.fin + '</div>';
         }
-        h += '<hr><div class="c m">' + (t.fecha ? 'Última revisión: ' + t.fecha + '<br>' : '') + 'No guardamos tus selecciones.</div>' +
+        h += '<hr><div class="c m">' + (t.fecha ? 'Última revisión: ' + t.fecha + '<br>' : '') + 'No guardo tus selecciones.</div>' +
           '<div class="c url">' + DIR + '</div><img class="logo" src="' + LOGO + '" alt="glitchMentalMX">';
         $('rc-ticket').innerHTML = h;
         $('rc-salir').hidden = !(t.r + t.a);
@@ -272,7 +272,7 @@ const faqSchema = {
         totales(t).forEach(function (f) { txt(f[0], 70, { c: f[2], s: 34 }); txt(String(f[1]), W - 70, { c: f[2], al: 'right', s: 34 }); y += 48; });
         hr(); envolver(t.fin, W / 2, W - 140, { al: 'center', w: 700, s: 32 }, 44); hr();
         txt('Última revisión: ' + t.fecha, W / 2, { al: 'center', c: '#565e6d', s: 26 }); y += 50;
-        txt('No guardamos tus selecciones.', W / 2, { al: 'center', c: '#565e6d', s: 26 }); y += 62;
+        txt('No guardo tus selecciones.', W / 2, { al: 'center', c: '#565e6d', s: 26 }); y += 62;
         txt(DIR, W / 2, { al: 'center', w: 700, s: 32 }); y += 14;
         var logo = img(LOGO);
         if (logo.complete && logo.naturalWidth) g.drawImage(logo, (W - 540) / 2, y, 540, 105);
