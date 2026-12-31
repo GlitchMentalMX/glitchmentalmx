@@ -180,6 +180,7 @@ type PanelRow = {
 
 const panelRows: PanelRow[] = [
   { href: '/que-ia-me-conviene/', title: '¿Qué IA me conviene?', desc: 'Responde unas preguntas y te decimos qué IA se adapta a lo que necesitas.', stat: `${queIACount} comparadas`, icon: 'compass' },
+  { href: '/recibo-privacidad-ia/', title: '¿Cuánto cuesta lo «gratis»?', desc: 'Marca las IAs que usas y mira cuáles pueden aprender con lo que les escribes.', stat: `${entrenaCount} herramientas`, icon: 'tag' },
   {
     href: IA_SIN_LETRA_CHIQUITA_HREF,
     title: 'IA sin letra chiquita',
@@ -213,11 +214,12 @@ const iconSvg: Record<PanelRow['icon'], string> = {
 // Panel maestro: la herramienta destacada va aparte, arriba; el resto, en la lista.
 const masterRow = panelRows.find((r) => r.featured);
 const listRows = panelRows.filter((r) => !r.featured);
-// En el home solo van cuatro herramientas bandera, en este orden; el resto vive
+// En el home solo van cinco herramientas bandera, en este orden; el resto vive
 // en el landing /herramientas/ ("Ver todas las herramientas"). Para cambiar la
 // selección basta editar esta lista de rutas.
 const PANEL_HOME_HREFS = [
   '/que-ia-me-conviene/',
+  '/recibo-privacidad-ia/',
   '/calculadora-de-riesgo-de-reemplazo-por-ia/',
   '/indice-exposicion-laboral-ia/',
   '/detox-de-ia/',
