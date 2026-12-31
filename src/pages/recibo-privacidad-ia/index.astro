@@ -94,7 +94,8 @@ const faqSchema = {
   <div class="rc">
     <h1>¿Cuánto cuesta lo «gratis»?</h1>
     <p class="rc-sub">Podrías estar pagando con lo que escribes</p>
-    <p class="rc-exp">Marca las IAs que usas y mira cuáles pueden aprender con lo que les escribes.</p>
+    <p class="rc-exp">Marca las IAs que usas sin pagar suscripción. No te cobran en dinero; mira cuáles pueden cobrarte en especie, aprendiendo con lo que les escribes.</p>
+    <p class="rc-pago">¿Sí pagas? Eso no siempre impide que entrenen con lo que escribes.</p>
     <p class="rc-priv">No guardamos tus selecciones.</p>
     <noscript><p>Necesitas JavaScript para armar el recibo. Puedes consultar <a href="/quien-entrena-con-tus-datos/">las fichas una por una</a>.</p></noscript>
 
@@ -117,6 +118,7 @@ const faqSchema = {
     <p class="rc-msg" id="rc-msg" aria-live="polite"></p>
     <div class="rc-acts"><button type="button" class="rc-b rc-main" id="rc-salir">Cómo salirte</button></div>
     <div class="rc-how" id="rc-how" aria-live="polite"></div>
+    <div class="rc-acts"><button type="button" class="rc-b" id="rc-reset">↺ Volver a empezar</button></div>
 
     <section class="rc-faq">
       {faqs.map((f) => (<><h2>{f.q}</h2><p>{f.a}</p></>))}
@@ -199,7 +201,7 @@ const faqSchema = {
           '<div class="c url">' + DIR + '</div><img class="logo" src="' + LOGO + '" alt="glitchMentalMX">';
         $('rc-ticket').innerHTML = h;
         $('rc-salir').hidden = !(t.r + t.a);
-        $('rc-save').hidden = $('rc-share').hidden = !t.s.length;
+        $('rc-save').hidden = $('rc-share').hidden = $('rc-reset').hidden = !t.s.length;
       }
 
       function populares() {
@@ -303,6 +305,13 @@ const faqSchema = {
         if (abrir) { lista(); $('rc-q').focus(); }
       };
       $('rc-q').oninput = lista;
+      $('rc-reset').onclick = function () {
+        sel.clear(); cerrar();
+        $('rc-q').value = ''; $('rc-how').innerHTML = ''; $('rc-msg').textContent = '';
+        populares(); lista(); ticket();
+        $('rc-pop').scrollIntoView({ block: 'center' });
+        $('rc-pop').querySelector('button').focus({ preventScroll: true });
+      };
       $('rc-salir').onclick = function () {
         $('rc-how').innerHTML = info().s.filter(function (x) { return x.v !== 'v'; }).map(function (x) {
           return '<p><strong>' + esc(x.n) + '.</strong> ' + esc(x.h) + ' <a href="/articulos/' + x.slug + '/">Ver la ficha de ' + esc(x.n) + ' →</a></p>';
@@ -350,6 +359,7 @@ const faqSchema = {
   .rc h1 { font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.12; margin: 0; }
   .rc-sub { font-size: 1.15rem; margin: 10px 0 6px; }
   .rc-exp { color: var(--text-muted); margin: 0 auto; max-width: 440px; line-height: 1.55; }
+  .rc-pago { color: var(--text-muted); font-size: 0.82rem; margin: 10px 0 0; }
   .rc-priv { color: var(--text-muted); font-size: 0.82rem; margin: 10px 0 26px; }
   .rc button { font-family: inherit; color: var(--text); cursor: pointer; }
   .rc-pop { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 8px; }
