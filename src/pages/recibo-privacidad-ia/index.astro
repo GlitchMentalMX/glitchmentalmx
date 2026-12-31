@@ -182,6 +182,7 @@ const faqSchema = {
         return [['Sin salida clara', t.r, TXT.r], ['Depende de ti o de tu plan', t.a, TXT.a], ['No entrena por default', t.v, TXT.v]];
       }
 
+      var RETENCION = 'Esto mide si aprenden de ti, no cuánto tiempo guardan lo que escribes.';
       function ticket() {
         var t = info();
         var h = '<div class="c big">¿CUÁNTO CUESTA LO «GRATIS»?</div><div class="c m">Recibo de tus IAs</div><hr>';
@@ -195,6 +196,7 @@ const faqSchema = {
           if (t.s.length > t.show.length) h += '<div class="c">+ ' + (t.s.length - t.show.length) + ' más</div>';
           h += '<hr><div class="tot big"><span>TOTAL EN PESOS</span><span>$0.00</span></div><hr><div>TOTAL EN DATOS</div>';
           totales(t).forEach(function (f) { h += '<div class="tot" style="color:' + f[2] + '"><span>' + f[0] + '</span><span>' + f[1] + '</span></div>'; });
+          h += '<div class="c m">' + RETENCION + '</div>';
           h += '<hr><div class="c fin">' + t.fin + '</div>';
         }
         h += '<hr><div class="c m">' + (t.fecha ? 'Última revisión: ' + t.fecha + '<br>' : '') + 'No guardo tus selecciones.</div>' +
@@ -270,6 +272,7 @@ const faqSchema = {
         txt('TOTAL EN PESOS', 70, { w: 700, s: 42 }); txt('$0.00', W - 70, { al: 'right', w: 700, s: 42 }); y += 20; hr();
         txt('TOTAL EN DATOS', 70); y += 52;
         totales(t).forEach(function (f) { txt(f[0], 70, { c: f[2], s: 34 }); txt(String(f[1]), W - 70, { c: f[2], al: 'right', s: 34 }); y += 48; });
+        y += 8; envolver(RETENCION, W / 2, W - 140, { al: 'center', c: '#565e6d', s: 26 }, 36);
         hr(); envolver(t.fin, W / 2, W - 140, { al: 'center', w: 700, s: 32 }, 44); hr();
         txt('Última revisión: ' + t.fecha, W / 2, { al: 'center', c: '#565e6d', s: 26 }); y += 50;
         txt('No guardo tus selecciones.', W / 2, { al: 'center', c: '#565e6d', s: 26 }); y += 62;
