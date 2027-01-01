@@ -42,7 +42,7 @@ const POPULARES = ['chatgpt', 'gemini', 'meta-ai', 'whatsapp', 'claude', 'micros
 
 const title = '¿Cuánto cuesta lo «gratis»? Tu recibo de IA';
 const description =
-  'Marca las IAs que usas y saca tu recibo: cuáles pueden entrenar con lo que les escribes y cómo salirte. Gratis, sin registro.';
+  `Marca las IAs que usas y saca tu recibo: cuáles pueden entrenar con lo que les escribes y cómo salirte. ${HERRAMIENTAS.length} herramientas, gratis y sin registro.`;
 const url = new URL('/recibo-privacidad-ia/', Astro.site).toString();
 const ultima = HERRAMIENTAS.map((h) => h.d).sort().at(-1);
 
