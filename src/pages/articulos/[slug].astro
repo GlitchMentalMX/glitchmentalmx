@@ -155,6 +155,16 @@ const INDICE_SLUGS = new Set([
 // colección, pero mismo argumento central: abstinencia vs. diseño
 // intencional) — enlazado en ambas direcciones, ver RELATED_SLUGS en
 // src/pages/detox-de-ia/index.astro.
+// Recibo de privacidad (/recibo-privacidad-ia/): artículos sobre pagar con datos.
+// Lote fijo, con la misma regla: ningún artículo carga dos tarjetas. La página
+// de la herramienta enlaza de vuelta a algunos en su sección final.
+const RECIBO_SLUGS = new Set([
+  'amazon-mete-ia-en-tu-salud-y-tus-datos-van-con-ella',
+  'pokemon-go-entreno-robots-de-reparto-sin-decirte-nada',
+  'privacidad-en-mensajeria-las-mejores-apps-de-2026',
+  'el-truco-del-lock-in-te-atrapan-gratis-te-cobran-despues',
+]);
+
 const DETOX_DE_IA_SLUGS = new Set([
   'dopamina-y-diseno-por-que-las-apps-son-adictivas',
   'ansiedad-digital-que-le-hacen-las-notificaciones-al-cerebro',
@@ -446,7 +456,14 @@ const toolPromo =
                   'Una sala de espera, un chatbot que quiere retenerte y una puerta escondida tras una planta. El juego gratis de glitchMentalMX, en tu navegador, sin registro.',
                 href: '/juego/',
               }
-            : undefined;
+            : kind === 'posts' && RECIBO_SLUGS.has(post.id)
+              ? {
+                  title: '¿Cuánto cuesta lo «gratis»?',
+                  description:
+                    'Marca las IAs que usas y saca tu recibo: cuáles pueden entrenar con lo que les escribes y cómo salirte. Gratis, sin registro.',
+                  href: '/recibo-privacidad-ia/',
+                }
+              : undefined;
 
 const articleImage = heroImage ? new URL(heroImage, Astro.site).toString() : undefined;
 const articleSchema =
@@ -1109,6 +1126,16 @@ if (toolKinds.includes(kind) && herramienta) {
           <li><a href={`/articulos/${a.id}/`}>{a.title} →</a></li>
         ))}
       </ul>
+    </section>
+  )}
+
+  {kind === 'entrenaIA' && (
+    <section class="container book-section" data-blk="articulo-recibo">
+      <ToolPromo
+        title="¿Y las demás IAs que usas?"
+        description="Márcalas junto con esta y saca tu recibo: cuáles pueden entrenar con lo que les escribes y cómo salirte."
+        href="/recibo-privacidad-ia/"
+      />
     </section>
   )}
 

@@ -11,6 +11,7 @@
 // archivo, sin tocar esta página — la ficha y el quiz leen la colección
 // dinámicamente.
 import NewsletterCta from '../../components/NewsletterCta.astro';
+import ToolPromo from '../../components/ToolPromo.astro';
 import Layout from '../../layouts/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
@@ -321,6 +322,14 @@ const faqSchema = {
   </section>
 
   <section class="container resultado" id="resultado" hidden></section>
+
+  <section class="container" style="max-width: 760px; padding: 0 24px 32px;">
+    <ToolPromo
+      title="Antes de elegir: ¿cuánto cuesta lo «gratis»?"
+      description="Marca las IAs que usas y saca tu recibo: cuáles pueden entrenar con lo que les escribes y cómo salirte."
+      href="/recibo-privacidad-ia/"
+    />
+  </section>
 
   <section class="container" style="max-width: 760px; padding: 0 24px 40px;">
     <NewsletterCta />
