@@ -82,8 +82,11 @@ const latestDato = (await getCollection('datoIncomodo', ({ data }) => !data.draf
 // Banner "Regalo navideño" (/descargas/): se muestra hasta esta fecha
 // (inclusive, AAAA-MM-DD). Al pasar, desaparece solo (script en cliente) y
 // en el siguiente build ni se renderiza. Para prorrogarlo: cambia la fecha.
+// Oculto desde 2027-01-02: vuelve cuando haya descargas nuevas (pon
+// REGALO_VISIBLE en true, una REGALO_HASTA futura y actualiza el texto).
+const REGALO_VISIBLE = false;
 const REGALO_HASTA = '2027-01-06';
-const regaloVigente = new Date().toISOString().slice(0, 10) <= REGALO_HASTA;
+const regaloVigente = REGALO_VISIBLE && new Date().toISOString().slice(0, 10) <= REGALO_HASTA;
 
 const HOME_BLOQUES = {
   explora: false,      // "Explora el archivo editorial" (mapa de series/colecciones)
